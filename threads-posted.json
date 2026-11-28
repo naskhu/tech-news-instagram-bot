@@ -119623,10 +119623,15 @@
     },
     "output/2026-11-28/openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendor.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b0b207b5d4376bde3cc7fb9",
+      "buffer_post_id": "6b0b208b64285fb3372a7874",
       "caption_file": "output/2026-11-28/openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendor.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b0b208b64285fb3372a7874",
+          "published_at_utc": "2026-11-28T18:42:30Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b0b207b5d4376bde3cc7fb9",
@@ -119635,7 +119640,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-28/openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendor.png",
       "metadata_file": "output/2026-11-28/openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendor.json",
-      "published_at_utc": "2026-11-28T18:42:14Z",
+      "published_at_utc": "2026-11-28T18:42:30Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-28/sony-s-1000xm4c-headphones-are-a-black-friday-bargain-at-198.png": {
