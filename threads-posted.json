@@ -119964,10 +119964,15 @@
     },
     "output/2026-11-28/you-can-save-20-on-nimble-s-splittable-10-000mah-power-bank-right-now.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b0b20da6deb644351cdc77e",
+      "buffer_post_id": "6b0b20e71a50ad40505ad5c8",
       "caption_file": "output/2026-11-28/you-can-save-20-on-nimble-s-splittable-10-000mah-power-bank-right-now.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b0b20e71a50ad40505ad5c8",
+          "published_at_utc": "2026-11-28T18:44:01Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b0b20da6deb644351cdc77e",
@@ -119976,7 +119981,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-28/you-can-save-20-on-nimble-s-splittable-10-000mah-power-bank-right-now.png",
       "metadata_file": "output/2026-11-28/you-can-save-20-on-nimble-s-splittable-10-000mah-power-bank-right-now.json",
-      "published_at_utc": "2026-11-28T18:43:46Z",
+      "published_at_utc": "2026-11-28T18:44:01Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-28/you-might-lose-your-oura-health-data-if-you-re-still-using-an-old-andr.png": {
