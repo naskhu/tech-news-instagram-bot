@@ -120135,12 +120135,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/people-are-pissed-about-shrek-5-s-new-look.png": {
-      "buffer_due_at_utc": "2026-11-29T07:09:20.000Z",
+      "buffer_due_at_utc": "2026-11-29T07:11:20.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0bc6af1a50ad40509c80cc",
+      "buffer_post_id": "6b0bc6b55d4376bde30d128b",
       "caption_file": "output/2026-11-29/people-are-pissed-about-shrek-5-s-new-look.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-29T07:11:20.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0bc6b55d4376bde30d128b",
+          "published_at_utc": "2026-11-29T06:31:17Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-29T07:09:20.000Z",
           "buffer_mode": "customScheduled",
@@ -120150,7 +120156,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/people-are-pissed-about-shrek-5-s-new-look.png",
       "metadata_file": "output/2026-11-29/people-are-pissed-about-shrek-5-s-new-look.json",
-      "published_at_utc": "2026-11-29T06:31:11Z",
+      "published_at_utc": "2026-11-29T06:31:17Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/the-ableton-push-controller-is-getting-custom-graphics-and-animations.png": {
