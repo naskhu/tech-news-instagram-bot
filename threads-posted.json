@@ -120358,6 +120358,25 @@
       "metadata_file": "output/2026-11-30/is-the-newsletter-business-slowing-down-techcrunch.json",
       "published_at_utc": "2026-11-29T22:29:48Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-11-30/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-t.png": {
+      "buffer_due_at_utc": "2026-11-29T23:08:04.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0ca763f3fb620256722760",
+      "caption_file": "output/2026-11-30/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-t.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-11-29T23:08:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0ca763f3fb620256722760",
+          "published_at_utc": "2026-11-29T22:29:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-t.png",
+      "metadata_file": "output/2026-11-30/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-t.json",
+      "published_at_utc": "2026-11-29T22:29:55Z",
+      "publisher": "buffer_threads"
     }
   }
 }
