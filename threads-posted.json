@@ -120160,12 +120160,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-a.png": {
-      "buffer_due_at_utc": "2026-11-29T07:28:15.000Z",
+      "buffer_due_at_utc": "2026-11-29T07:30:15.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0bc6bb5d4376bde30d1434",
+      "buffer_post_id": "6b0bc6c164285fb3376b8555",
       "caption_file": "output/2026-11-29/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-a.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-29T07:30:15.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0bc6c164285fb3376b8555",
+          "published_at_utc": "2026-11-29T06:31:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-29T07:28:15.000Z",
           "buffer_mode": "customScheduled",
@@ -120175,7 +120181,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-a.png",
       "metadata_file": "output/2026-11-29/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-a.json",
-      "published_at_utc": "2026-11-29T06:31:23Z",
+      "published_at_utc": "2026-11-29T06:31:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/the-ableton-push-controller-is-getting-custom-graphics-and-animations.png": {
