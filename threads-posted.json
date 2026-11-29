@@ -120210,12 +120210,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/samsung-might-debut-its-first-humanoid-robot-at-ces.png": {
-      "buffer_due_at_utc": "2026-11-29T16:13:57.000Z",
+      "buffer_due_at_utc": "2026-11-29T16:15:57.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0c4ab43e3c740122c40ecd",
+      "buffer_post_id": "6b0c4ab93e3c740122c40fd8",
       "caption_file": "output/2026-11-29/samsung-might-debut-its-first-humanoid-robot-at-ces.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-29T16:15:57.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0c4ab93e3c740122c40fd8",
+          "published_at_utc": "2026-11-29T15:54:33Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-29T16:13:57.000Z",
           "buffer_mode": "customScheduled",
@@ -120225,7 +120231,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/samsung-might-debut-its-first-humanoid-robot-at-ces.png",
       "metadata_file": "output/2026-11-29/samsung-might-debut-its-first-humanoid-robot-at-ces.json",
-      "published_at_utc": "2026-11-29T15:54:28Z",
+      "published_at_utc": "2026-11-29T15:54:33Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/the-ableton-push-controller-is-getting-custom-graphics-and-animations.png": {
