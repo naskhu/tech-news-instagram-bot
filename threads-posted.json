@@ -120159,6 +120159,25 @@
       "published_at_utc": "2026-11-29T06:31:17Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-11-29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.png": {
+      "buffer_due_at_utc": "2026-11-29T15:55:02.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0c4aa9fdca5b4894dfd73b",
+      "caption_file": "output/2026-11-29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-11-29T15:55:02.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0c4aa9fdca5b4894dfd73b",
+          "published_at_utc": "2026-11-29T15:54:17Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.png",
+      "metadata_file": "output/2026-11-29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.json",
+      "published_at_utc": "2026-11-29T15:54:17Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-11-29/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-a.png": {
       "buffer_due_at_utc": "2026-11-29T07:30:15.000Z",
       "buffer_mode": "customScheduled",
