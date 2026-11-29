@@ -120058,6 +120058,25 @@
       "metadata_file": "output/2026-11-29/govee-s-smart-outdoor-lights-are-30-percent-off-just-in-time-for-the-h.json",
       "published_at_utc": "2026-11-29T00:03:38Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-11-29/iran-reportedly-used-starlink-in-military-operations-against-u-s-techc.png": {
+      "buffer_due_at_utc": "2026-11-29T00:41:56.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0b6be0c2c05b6cf4b1a8fa",
+      "caption_file": "output/2026-11-29/iran-reportedly-used-starlink-in-military-operations-against-u-s-techc.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-11-29T00:41:56.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0b6be0c2c05b6cf4b1a8fa",
+          "published_at_utc": "2026-11-29T00:03:44Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/iran-reportedly-used-starlink-in-military-operations-against-u-s-techc.png",
+      "metadata_file": "output/2026-11-29/iran-reportedly-used-starlink-in-military-operations-against-u-s-techc.json",
+      "published_at_utc": "2026-11-29T00:03:44Z",
+      "publisher": "buffer_threads"
     }
   }
 }
