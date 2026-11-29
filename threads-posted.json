@@ -120035,12 +120035,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/govee-s-smart-outdoor-lights-are-30-percent-off-just-in-time-for-the-h.png": {
-      "buffer_due_at_utc": "2026-11-29T00:23:01.000Z",
+      "buffer_due_at_utc": "2026-11-29T00:25:01.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0b6bd56deb644351ed483f",
+      "buffer_post_id": "6b0b6bda6deb644351ed4e8e",
       "caption_file": "output/2026-11-29/govee-s-smart-outdoor-lights-are-30-percent-off-just-in-time-for-the-h.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-29T00:25:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0b6bda6deb644351ed4e8e",
+          "published_at_utc": "2026-11-29T00:03:38Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-29T00:23:01.000Z",
           "buffer_mode": "customScheduled",
@@ -120050,7 +120056,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/govee-s-smart-outdoor-lights-are-30-percent-off-just-in-time-for-the-h.png",
       "metadata_file": "output/2026-11-29/govee-s-smart-outdoor-lights-are-30-percent-off-just-in-time-for-the-h.json",
-      "published_at_utc": "2026-11-29T00:03:33Z",
+      "published_at_utc": "2026-11-29T00:03:38Z",
       "publisher": "buffer_threads"
     }
   }
