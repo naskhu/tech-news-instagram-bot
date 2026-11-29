@@ -120285,12 +120285,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-29/the-tech-blogger-s-portable-espresso-grinder-of-choice-is-on-sale.png": {
-      "buffer_due_at_utc": "2026-11-29T16:51:47.000Z",
+      "buffer_due_at_utc": "2026-11-29T16:53:47.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0c4ac97409e3e8628d5776",
+      "buffer_post_id": "6b0c4acfccd886702809e165",
       "caption_file": "output/2026-11-29/the-tech-blogger-s-portable-espresso-grinder-of-choice-is-on-sale.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-29T16:53:47.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0c4acfccd886702809e165",
+          "published_at_utc": "2026-11-29T15:54:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-29T16:51:47.000Z",
           "buffer_mode": "customScheduled",
@@ -120300,7 +120306,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-29/the-tech-blogger-s-portable-espresso-grinder-of-choice-is-on-sale.png",
       "metadata_file": "output/2026-11-29/the-tech-blogger-s-portable-espresso-grinder-of-choice-is-on-sale.json",
-      "published_at_utc": "2026-11-29T15:54:49Z",
+      "published_at_utc": "2026-11-29T15:54:55Z",
       "publisher": "buffer_threads"
     }
   }
