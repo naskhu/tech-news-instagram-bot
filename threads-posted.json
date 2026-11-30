@@ -120435,12 +120435,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation-techcrunch.png": {
-      "buffer_due_at_utc": "2026-11-30T15:29:44.000Z",
+      "buffer_due_at_utc": "2026-11-30T15:31:44.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0d8d78bf72170de702bbbb",
+      "buffer_post_id": "6b0d8d7e172e3352b505f59a",
       "caption_file": "output/2026-11-30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-30T15:31:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0d8d7e172e3352b505f59a",
+          "published_at_utc": "2026-11-30T14:51:43Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-30T15:29:44.000Z",
           "buffer_mode": "customScheduled",
@@ -120450,7 +120456,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation-techcrunch.png",
       "metadata_file": "output/2026-11-30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation-techcrunch.json",
-      "published_at_utc": "2026-11-30T14:51:36Z",
+      "published_at_utc": "2026-11-30T14:51:43Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surroundin.png": {
