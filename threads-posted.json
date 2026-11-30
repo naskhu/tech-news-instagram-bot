@@ -120385,12 +120385,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surroundin.png": {
-      "buffer_due_at_utc": "2026-11-30T04:06:02.000Z",
+      "buffer_due_at_utc": "2026-11-30T04:08:02.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0cf19a3e3c74012212dd32",
+      "buffer_post_id": "6b0cf19f29c771e72004c89a",
       "caption_file": "output/2026-11-30/quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surroundin.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-30T04:08:02.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0cf19f29c771e72004c89a",
+          "published_at_utc": "2026-11-30T03:46:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-30T04:06:02.000Z",
           "buffer_mode": "customScheduled",
@@ -120400,7 +120406,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surroundin.png",
       "metadata_file": "output/2026-11-30/quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surroundin.json",
-      "published_at_utc": "2026-11-30T03:46:34Z",
+      "published_at_utc": "2026-11-30T03:46:39Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-t.png": {
