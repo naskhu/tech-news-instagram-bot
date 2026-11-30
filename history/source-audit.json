@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-11-30T03:43:09.582236+00:00",
+  "run_utc": "2026-11-30T14:48:03.484684+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-11-29T03:43:09.582393+00:00",
-  "eligible_story_count": 255,
+  "cutoff_utc": "2026-11-29T14:48:03.484810+00:00",
+  "eligible_story_count": 317,
   "sources": [
     {
       "source": "TechCrunch",
@@ -20,15 +20,15 @@
         {
           "url": "https://techcrunch.com/latest/",
           "status": 200,
-          "links": 24,
+          "links": 25,
           "error": ""
         }
       ],
       "rss_candidates": 20,
-      "page_links": 24,
-      "page_articles": 24,
+      "page_links": 25,
+      "page_articles": 25,
       "eligible_new": 5,
-      "already_processed": 20,
+      "already_processed": 21,
       "older_than_window": 0,
       "metadata_errors": {}
     },
@@ -54,13 +54,11 @@
       ],
       "rss_candidates": 10,
       "page_links": 30,
-      "page_articles": 29,
+      "page_articles": 30,
       "eligible_new": 14,
-      "already_processed": 3,
-      "older_than_window": 14,
-      "metadata_errors": {
-        "missing_title": 1
-      }
+      "already_processed": 0,
+      "older_than_window": 16,
+      "metadata_errors": {}
     },
     {
       "source": "Ars Technica",
@@ -85,9 +83,9 @@
       "rss_candidates": 20,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 1,
+      "eligible_new": 3,
       "already_processed": 0,
-      "older_than_window": 29,
+      "older_than_window": 27,
       "metadata_errors": {}
     },
     {
@@ -113,9 +111,9 @@
       "rss_candidates": 10,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 0,
+      "eligible_new": 3,
       "already_processed": 0,
-      "older_than_window": 35,
+      "older_than_window": 32,
       "metadata_errors": {}
     },
     {
@@ -145,8 +143,8 @@
       "already_processed": 0,
       "older_than_window": 24,
       "metadata_errors": {
-        "missing_title": 9,
-        "no_article_metadata": 1
+        "no_article_metadata": 1,
+        "missing_title": 9
       }
     },
     {
@@ -192,7 +190,7 @@
           "url": "https://www.engadget.com/rss.xml",
           "status": 200,
           "content_type": "text/xml; charset=UTF-8",
-          "entries": 0,
+          "entries": 20,
           "error": "",
           "redirected_to": "https://www.engadget.com/rss.xml"
         }
@@ -201,14 +199,20 @@
         {
           "url": "https://www.engadget.com/",
           "status": 200,
-          "links": 40,
+          "links": 39,
+          "error": ""
+        },
+        {
+          "url": "https://www.engadget.com/latest/",
+          "status": 200,
+          "links": 1,
           "error": ""
         }
       ],
-      "rss_candidates": 0,
+      "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 19,
+      "eligible_new": 21,
       "already_processed": 1,
       "older_than_window": 20,
       "metadata_errors": {}
@@ -244,9 +248,9 @@
       "rss_candidates": 200,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 68,
+      "eligible_new": 66,
       "already_processed": 0,
-      "older_than_window": 52,
+      "older_than_window": 54,
       "metadata_errors": {}
     },
     {
@@ -254,34 +258,30 @@
       "rss_attempts": [
         {
           "url": "https://gizmodo.com/feed",
-          "status": 403,
-          "content_type": "text/html; charset=UTF-8",
-          "entries": 0,
-          "error": "HTTPError:403 Client Error: Forbidden for url: https://gizmodo.com/feed",
+          "status": 200,
+          "content_type": "application/rss+xml; charset=UTF-8",
+          "entries": 20,
+          "error": "",
           "redirected_to": "https://gizmodo.com/feed"
         }
       ],
       "page_attempts": [
         {
           "url": "https://gizmodo.com/",
-          "status": 403,
-          "links": 0,
-          "error": "HTTPError:403 Client Error: Forbidden for url: https://gizmodo.com/"
-        },
-        {
-          "url": "https://gizmodo.com/latest",
-          "status": 403,
-          "links": 0,
-          "error": "HTTPError:403 Client Error: Forbidden for url: https://gizmodo.com/latest"
+          "status": 200,
+          "links": 40,
+          "error": ""
         }
       ],
-      "rss_candidates": 0,
-      "page_links": 0,
+      "rss_candidates": 20,
+      "page_links": 40,
       "page_articles": 0,
-      "eligible_new": 0,
+      "eligible_new": 12,
       "already_processed": 0,
-      "older_than_window": 0,
-      "metadata_errors": {}
+      "older_than_window": 8,
+      "metadata_errors": {
+        "http_403": 40
+      }
     },
     {
       "source": "The Information",
@@ -303,12 +303,12 @@
           "error": "HTTPError:403 Client Error: Forbidden for url: https://www.theinformation.com/"
         }
       ],
-      "rss_candidates": 12,
+      "rss_candidates": 11,
       "page_links": 0,
       "page_articles": 0,
-      "eligible_new": 3,
+      "eligible_new": 4,
       "already_processed": 0,
-      "older_than_window": 9,
+      "older_than_window": 7,
       "metadata_errors": {}
     },
     {
@@ -335,16 +335,16 @@
         {
           "url": "https://thenextweb.com/latest",
           "status": 200,
-          "links": 11,
+          "links": 10,
           "error": ""
         }
       ],
       "rss_candidates": 10,
-      "page_links": 11,
-      "page_articles": 11,
-      "eligible_new": 5,
+      "page_links": 10,
+      "page_articles": 10,
+      "eligible_new": 10,
       "already_processed": 0,
-      "older_than_window": 6,
+      "older_than_window": 0,
       "metadata_errors": {}
     },
     {
@@ -371,25 +371,25 @@
         {
           "url": "https://www.techradar.com/news",
           "status": 200,
-          "links": 44,
+          "links": 45,
           "error": ""
         },
         {
           "url": "https://www.techradar.com/",
           "status": 200,
-          "links": 6,
+          "links": 5,
           "error": ""
         }
       ],
       "rss_candidates": 100,
       "page_links": 50,
-      "page_articles": 44,
-      "eligible_new": 54,
+      "page_articles": 45,
+      "eligible_new": 70,
       "already_processed": 0,
-      "older_than_window": 56,
+      "older_than_window": 47,
       "metadata_errors": {
-        "no_article_metadata": 5,
-        "missing_title": 1
+        "missing_title": 1,
+        "no_article_metadata": 4
       }
     },
     {
@@ -425,7 +425,7 @@
       "rss_candidates": 0,
       "page_links": 25,
       "page_articles": 25,
-      "eligible_new": 20,
+      "eligible_new": 19,
       "already_processed": 0,
       "older_than_window": 5,
       "metadata_errors": {}
@@ -453,9 +453,9 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 7,
-      "already_processed": 4,
-      "older_than_window": 56,
+      "eligible_new": 10,
+      "already_processed": 3,
+      "older_than_window": 51,
       "metadata_errors": {}
     },
     {
@@ -482,22 +482,22 @@
         {
           "url": "https://www.cnet.com/news/",
           "status": 200,
-          "links": 19,
+          "links": 21,
           "error": ""
         },
         {
           "url": "https://www.cnet.com/",
           "status": 200,
-          "links": 21,
+          "links": 19,
           "error": ""
         }
       ],
-      "rss_candidates": 28,
+      "rss_candidates": 27,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 9,
+      "eligible_new": 7,
       "already_processed": 5,
-      "older_than_window": 36,
+      "older_than_window": 39,
       "metadata_errors": {}
     },
     {
@@ -556,18 +556,18 @@
         {
           "url": "https://www.bleepingcomputer.com/news/",
           "status": 200,
-          "links": 24,
+          "links": 20,
           "error": ""
         }
       ],
       "rss_candidates": 15,
-      "page_links": 24,
+      "page_links": 20,
       "page_articles": 8,
-      "eligible_new": 2,
+      "eligible_new": 6,
       "already_processed": 0,
-      "older_than_window": 17,
+      "older_than_window": 10,
       "metadata_errors": {
-        "http_429": 16
+        "http_429": 12
       }
     },
     {
@@ -586,22 +586,22 @@
         {
           "url": "https://9to5mac.com/",
           "status": 200,
-          "links": 30,
+          "links": 24,
           "error": ""
         },
         {
           "url": "https://9to5mac.com/guides/news/",
           "status": 200,
-          "links": 10,
+          "links": 16,
           "error": ""
         }
       ],
-      "rss_candidates": 97,
+      "rss_candidates": 96,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 2,
+      "eligible_new": 7,
       "already_processed": 0,
-      "older_than_window": 107,
+      "older_than_window": 106,
       "metadata_errors": {}
     },
     {
@@ -630,12 +630,12 @@
           "error": ""
         }
       ],
-      "rss_candidates": 95,
+      "rss_candidates": 94,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 3,
+      "eligible_new": 5,
       "already_processed": 1,
-      "older_than_window": 106,
+      "older_than_window": 103,
       "metadata_errors": {}
     },
     {
@@ -667,9 +667,9 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 38,
-      "eligible_new": 32,
+      "eligible_new": 34,
       "already_processed": 0,
-      "older_than_window": 35,
+      "older_than_window": 32,
       "metadata_errors": {
         "no_article_metadata": 2
       }
@@ -696,16 +696,16 @@
         {
           "url": "https://bgr.com/tech/",
           "status": 200,
-          "links": 13,
+          "links": 12,
           "error": ""
         }
       ],
       "rss_candidates": 20,
-      "page_links": 33,
-      "page_articles": 33,
-      "eligible_new": 26,
+      "page_links": 32,
+      "page_articles": 32,
+      "eligible_new": 25,
       "already_processed": 0,
-      "older_than_window": 9,
+      "older_than_window": 8,
       "metadata_errors": {}
     }
   ]
