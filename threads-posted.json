@@ -120434,6 +120434,25 @@
       "published_at_utc": "2026-11-29T22:30:01Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-11-30/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long-.png": {
+      "buffer_due_at_utc": "2026-11-30T04:24:57.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0cf1a5f3fb62025694aa1b",
+      "caption_file": "output/2026-11-30/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-11-30T04:24:57.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0cf1a5f3fb62025694aa1b",
+          "published_at_utc": "2026-11-30T03:46:45Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long-.png",
+      "metadata_file": "output/2026-11-30/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long-.json",
+      "published_at_utc": "2026-11-30T03:46:45Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-11-30/whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates-tec.png": {
       "buffer_due_at_utc": "2026-11-29T23:28:59.000Z",
       "buffer_mode": "customScheduled",
