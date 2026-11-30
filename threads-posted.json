@@ -120534,6 +120534,25 @@
       "published_at_utc": "2026-11-30T03:46:50Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-11-30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-spa.png": {
+      "buffer_due_at_utc": "2026-11-30T15:48:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0d8d85b4dc369814f4a571",
+      "caption_file": "output/2026-11-30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-spa.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-11-30T15:48:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0d8d85b4dc369814f4a571",
+          "published_at_utc": "2026-11-30T14:51:49Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-spa.png",
+      "metadata_file": "output/2026-11-30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-spa.json",
+      "published_at_utc": "2026-11-30T14:51:49Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-11-30/trump-backed-crypto-token-takes-another-dive-techcrunch.png": {
       "buffer_due_at_utc": "2026-11-30T04:45:52.000Z",
       "buffer_mode": "customScheduled",
