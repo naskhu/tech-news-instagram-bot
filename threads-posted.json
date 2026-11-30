@@ -120310,12 +120310,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsof.png": {
-      "buffer_due_at_utc": "2026-11-30T14:51:54.000Z",
+      "buffer_due_at_utc": "2026-11-30T14:53:54.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b0d8d5e172e3352b505e761",
+      "buffer_post_id": "6b0d8d647790e89b7648b87e",
       "caption_file": "output/2026-11-30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsof.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-11-30T14:53:54.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0d8d647790e89b7648b87e",
+          "published_at_utc": "2026-11-30T14:51:16Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-11-30T14:51:54.000Z",
           "buffer_mode": "customScheduled",
@@ -120325,7 +120331,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-11-30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsof.png",
       "metadata_file": "output/2026-11-30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsof.json",
-      "published_at_utc": "2026-11-30T14:51:10Z",
+      "published_at_utc": "2026-11-30T14:51:16Z",
       "publisher": "buffer_threads"
     },
     "output/2026-11-30/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-.png": {
