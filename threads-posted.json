@@ -120833,6 +120833,25 @@
       "metadata_file": "output/2026-12-03/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congres.json",
       "published_at_utc": "2026-12-02T21:45:29Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-03/flock-to-lay-off-28-of-its-staff-techcrunch.png": {
+      "buffer_due_at_utc": "2026-12-02T22:05:01.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b10918036b5ba7dbfec768c",
+      "caption_file": "output/2026-12-03/flock-to-lay-off-28-of-its-staff-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-02T22:05:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b10918036b5ba7dbfec768c",
+          "published_at_utc": "2026-12-02T21:45:36Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-03/flock-to-lay-off-28-of-its-staff-techcrunch.png",
+      "metadata_file": "output/2026-12-03/flock-to-lay-off-28-of-its-staff-techcrunch.json",
+      "published_at_utc": "2026-12-02T21:45:36Z",
+      "publisher": "buffer_threads"
     }
   }
 }
