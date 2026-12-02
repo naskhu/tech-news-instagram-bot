@@ -120808,6 +120808,25 @@
       "metadata_file": "output/2026-12-02/you-can-now-use-claude-by-talking-to-your-apple-watch-techcrunch.json",
       "published_at_utc": "2026-12-02T00:21:05Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-03/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congres.png": {
+      "buffer_due_at_utc": "2026-12-02T21:46:06.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b10917236b5ba7dbfec6aa5",
+      "caption_file": "output/2026-12-03/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congres.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-02T21:46:06.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b10917236b5ba7dbfec6aa5",
+          "published_at_utc": "2026-12-02T21:45:22Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-03/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congres.png",
+      "metadata_file": "output/2026-12-03/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congres.json",
+      "published_at_utc": "2026-12-02T21:45:22Z",
+      "publisher": "buffer_threads"
     }
   }
 }
