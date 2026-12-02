@@ -120885,12 +120885,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-03/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twi.png": {
-      "buffer_due_at_utc": "2026-12-02T22:42:51.000Z",
+      "buffer_due_at_utc": "2026-12-02T22:44:51.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b10919bda76287ecbc3334b",
+      "buffer_post_id": "6b1091a2bc894017f4cc0f06",
       "caption_file": "output/2026-12-03/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twi.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-02T22:44:51.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1091a2bc894017f4cc0f06",
+          "published_at_utc": "2026-12-02T21:46:10Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-02T22:42:51.000Z",
           "buffer_mode": "customScheduled",
@@ -120900,7 +120906,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-03/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twi.png",
       "metadata_file": "output/2026-12-03/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twi.json",
-      "published_at_utc": "2026-12-02T21:46:04Z",
+      "published_at_utc": "2026-12-02T21:46:10Z",
       "publisher": "buffer_threads"
     }
   }
