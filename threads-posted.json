@@ -120733,6 +120733,25 @@
       "metadata_file": "output/2026-12-02/exclusive-bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities.json",
       "published_at_utc": "2026-12-02T00:20:26Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-02/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-techcr.png": {
+      "buffer_due_at_utc": "2026-12-02T00:39:58.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b0f6451667b9591ecf5420c",
+      "caption_file": "output/2026-12-02/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-techcr.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-02T00:39:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b0f6451667b9591ecf5420c",
+          "published_at_utc": "2026-12-02T00:20:33Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-02/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-techcr.png",
+      "metadata_file": "output/2026-12-02/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-techcr.json",
+      "published_at_utc": "2026-12-02T00:20:33Z",
+      "publisher": "buffer_threads"
     }
   }
 }
