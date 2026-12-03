@@ -120908,6 +120908,25 @@
       "metadata_file": "output/2026-12-03/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twi.json",
       "published_at_utc": "2026-12-02T21:46:10Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.png": {
+      "buffer_due_at_utc": "2026-12-03T21:15:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b11dbcfe68d7d88b9f2d1b3",
+      "caption_file": "output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-03T21:15:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b11dbcfe68d7d88b9f2d1b3",
+          "published_at_utc": "2026-12-03T21:14:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.png",
+      "metadata_file": "output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.json",
+      "published_at_utc": "2026-12-03T21:14:55Z",
+      "publisher": "buffer_threads"
     }
   }
 }
