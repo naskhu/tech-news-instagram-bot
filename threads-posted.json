@@ -120985,12 +120985,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-04/youtube-tv-s-base-plan-price-is-increasing-by-7-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-03T22:12:24.000Z",
+      "buffer_due_at_utc": "2026-12-03T22:14:24.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b11dbf2e68d7d88b9f2ebc6",
+      "buffer_post_id": "6b11dbf7002cc6624da47fd6",
       "caption_file": "output/2026-12-04/youtube-tv-s-base-plan-price-is-increasing-by-7-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-03T22:14:24.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b11dbf7002cc6624da47fd6",
+          "published_at_utc": "2026-12-03T21:15:35Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-03T22:12:24.000Z",
           "buffer_mode": "customScheduled",
@@ -121000,7 +121006,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-04/youtube-tv-s-base-plan-price-is-increasing-by-7-techcrunch.png",
       "metadata_file": "output/2026-12-04/youtube-tv-s-base-plan-price-is-increasing-by-7-techcrunch.json",
-      "published_at_utc": "2026-12-03T21:15:30Z",
+      "published_at_utc": "2026-12-03T21:15:35Z",
       "publisher": "buffer_threads"
     }
   }
