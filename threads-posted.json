@@ -121185,12 +121185,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-05/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-04T20:34:56.000Z",
+      "buffer_due_at_utc": "2026-12-04T20:36:56.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b13169ceeb274c85c015458",
+      "buffer_post_id": "6b1316a2d295acd3383354ae",
       "caption_file": "output/2026-12-05/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-04T20:36:56.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1316a2d295acd3383354ae",
+          "published_at_utc": "2026-12-04T19:38:11Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-04T20:34:56.000Z",
           "buffer_mode": "customScheduled",
@@ -121200,7 +121206,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute-techcrunch.png",
       "metadata_file": "output/2026-12-05/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute-techcrunch.json",
-      "published_at_utc": "2026-12-04T19:38:05Z",
+      "published_at_utc": "2026-12-04T19:38:11Z",
       "publisher": "buffer_threads"
     }
   }
