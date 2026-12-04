@@ -121160,12 +121160,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-05/no-amazon-didn-t-lay-off-goodreads-entire-engineering-team-just-some-o.png": {
-      "buffer_due_at_utc": "2026-12-04T20:16:01.000Z",
+      "buffer_due_at_utc": "2026-12-04T20:18:01.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1316901925655da3bb0387",
+      "buffer_post_id": "6b131696e6d8f4e4b9a235c4",
       "caption_file": "output/2026-12-05/no-amazon-didn-t-lay-off-goodreads-entire-engineering-team-just-some-o.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-04T20:18:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b131696e6d8f4e4b9a235c4",
+          "published_at_utc": "2026-12-04T19:37:58Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-04T20:16:01.000Z",
           "buffer_mode": "customScheduled",
@@ -121175,7 +121181,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/no-amazon-didn-t-lay-off-goodreads-entire-engineering-team-just-some-o.png",
       "metadata_file": "output/2026-12-05/no-amazon-didn-t-lay-off-goodreads-entire-engineering-team-just-some-o.json",
-      "published_at_utc": "2026-12-04T19:37:52Z",
+      "published_at_utc": "2026-12-04T19:37:58Z",
       "publisher": "buffer_threads"
     }
   }
