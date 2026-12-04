@@ -120934,6 +120934,25 @@
       "published_at_utc": "2026-12-04T10:44:33Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-04/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says-tec.png": {
+      "buffer_due_at_utc": "2026-12-04T11:04:06.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b129997a70c372f940c6f75",
+      "caption_file": "output/2026-12-04/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says-tec.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-04T11:04:06.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b129997a70c372f940c6f75",
+          "published_at_utc": "2026-12-04T10:44:39Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-04/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says-tec.png",
+      "metadata_file": "output/2026-12-04/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says-tec.json",
+      "published_at_utc": "2026-12-04T10:44:39Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.png": {
       "buffer_due_at_utc": "2026-12-03T21:17:39.000Z",
       "buffer_mode": "customScheduled",
