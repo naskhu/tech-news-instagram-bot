@@ -120909,6 +120909,25 @@
       "published_at_utc": "2026-12-02T21:46:10Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-04/a-former-textile-factory-in-lithuania-aims-to-become-europe-s-largest-.png": {
+      "buffer_due_at_utc": "2026-12-04T10:45:11.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b12998b12ffb28ae13c9bfb",
+      "caption_file": "output/2026-12-04/a-former-textile-factory-in-lithuania-aims-to-become-europe-s-largest-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-04T10:45:11.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b12998b12ffb28ae13c9bfb",
+          "published_at_utc": "2026-12-04T10:44:27Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-04/a-former-textile-factory-in-lithuania-aims-to-become-europe-s-largest-.png",
+      "metadata_file": "output/2026-12-04/a-former-textile-factory-in-lithuania-aims-to-become-europe-s-largest-.json",
+      "published_at_utc": "2026-12-04T10:44:27Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-04/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smugglin.png": {
       "buffer_due_at_utc": "2026-12-03T21:17:39.000Z",
       "buffer_mode": "customScheduled",
