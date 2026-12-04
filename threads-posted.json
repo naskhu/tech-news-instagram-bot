@@ -120984,6 +120984,25 @@
       "published_at_utc": "2026-12-03T21:15:00Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-04/nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-senate-te.png": {
+      "buffer_due_at_utc": "2026-12-04T11:23:01.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1299a4a70c372f940c72da",
+      "caption_file": "output/2026-12-04/nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-senate-te.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-04T11:23:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1299a4a70c372f940c72da",
+          "published_at_utc": "2026-12-04T10:44:52Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-04/nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-senate-te.png",
+      "metadata_file": "output/2026-12-04/nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-senate-te.json",
+      "published_at_utc": "2026-12-04T10:44:52Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-04/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-custo.png": {
       "buffer_due_at_utc": "2026-12-03T21:36:34.000Z",
       "buffer_mode": "customScheduled",
