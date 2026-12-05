@@ -121334,6 +121334,25 @@
       "published_at_utc": "2026-12-04T19:38:11Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.png": {
+      "buffer_due_at_utc": "2026-12-05T11:50:17.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b13ed221a3bc28f858b3f70",
+      "caption_file": "output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-05T11:50:17.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b13ed221a3bc28f858b3f70",
+          "published_at_utc": "2026-12-05T10:53:22Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.png",
+      "metadata_file": "output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.json",
+      "published_at_utc": "2026-12-05T10:53:22Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-05/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chip.png": {
       "buffer_due_at_utc": "2026-12-05T02:47:47.000Z",
       "buffer_mode": "customScheduled",
