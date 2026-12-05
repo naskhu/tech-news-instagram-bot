@@ -121209,6 +121209,25 @@
       "published_at_utc": "2026-12-04T19:37:58Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-05/openai-s-annualized-revenue-reportedly-hovers-at-50b-techcrunch.png": {
+      "buffer_due_at_utc": "2026-12-05T02:26:52.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1371de791eaf0af241e537",
+      "caption_file": "output/2026-12-05/openai-s-annualized-revenue-reportedly-hovers-at-50b-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-05T02:26:52.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1371de791eaf0af241e537",
+          "published_at_utc": "2026-12-05T02:07:26Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/openai-s-annualized-revenue-reportedly-hovers-at-50b-techcrunch.png",
+      "metadata_file": "output/2026-12-05/openai-s-annualized-revenue-reportedly-hovers-at-50b-techcrunch.json",
+      "published_at_utc": "2026-12-05T02:07:26Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-05/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-04T20:36:56.000Z",
       "buffer_mode": "customScheduled",
