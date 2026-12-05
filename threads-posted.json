@@ -121260,12 +121260,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-05/openai-is-restricting-its-independent-evaluators-apollo-research-exec-.png": {
-      "buffer_due_at_utc": "2026-12-05T11:31:22.000Z",
+      "buffer_due_at_utc": "2026-12-05T11:33:22.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b13ed17ef6176db34ec4575",
+      "buffer_post_id": "6b13ed1d1a3bc28f858b3d87",
       "caption_file": "output/2026-12-05/openai-is-restricting-its-independent-evaluators-apollo-research-exec-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-05T11:33:22.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b13ed1d1a3bc28f858b3d87",
+          "published_at_utc": "2026-12-05T10:53:17Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-05T11:31:22.000Z",
           "buffer_mode": "customScheduled",
@@ -121275,7 +121281,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/openai-is-restricting-its-independent-evaluators-apollo-research-exec-.png",
       "metadata_file": "output/2026-12-05/openai-is-restricting-its-independent-evaluators-apollo-research-exec-.json",
-      "published_at_utc": "2026-12-05T10:53:11Z",
+      "published_at_utc": "2026-12-05T10:53:17Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-05/openai-s-annualized-revenue-reportedly-hovers-at-50b-techcrunch.png": {
