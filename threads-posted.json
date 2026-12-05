@@ -121410,12 +121410,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-05T19:05:29.000Z",
+      "buffer_due_at_utc": "2026-12-05T19:07:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b14604d1c202fc1dc14fd16",
+      "buffer_post_id": "6b1460536f7991d6c5d36365",
       "caption_file": "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-05T19:07:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1460536f7991d6c5d36365",
+          "published_at_utc": "2026-12-05T19:04:51Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-05T19:05:29.000Z",
           "buffer_mode": "customScheduled",
@@ -121425,7 +121431,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/jensen-huang-does-not-recall-techcrunch.png",
       "metadata_file": "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.json",
-      "published_at_utc": "2026-12-05T19:04:45Z",
+      "published_at_utc": "2026-12-05T19:04:51Z",
       "publisher": "buffer_threads"
     }
   }
