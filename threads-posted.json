@@ -121285,12 +121285,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-05/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-05T03:04:42.000Z",
+      "buffer_due_at_utc": "2026-12-05T03:06:42.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1371f8eaa13026b62e6469",
+      "buffer_post_id": "6b1371fe791eaf0af241f43b",
       "caption_file": "output/2026-12-05/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-05T03:06:42.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1371fe791eaf0af241f43b",
+          "published_at_utc": "2026-12-05T02:07:58Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-05T03:04:42.000Z",
           "buffer_mode": "customScheduled",
@@ -121300,7 +121306,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-techcrunch.png",
       "metadata_file": "output/2026-12-05/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-techcrunch.json",
-      "published_at_utc": "2026-12-05T02:07:52Z",
+      "published_at_utc": "2026-12-05T02:07:58Z",
       "publisher": "buffer_threads"
     }
   }
