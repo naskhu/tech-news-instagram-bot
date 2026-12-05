@@ -121460,12 +121460,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-c.png": {
-      "buffer_due_at_utc": "2026-12-05T19:43:19.000Z",
+      "buffer_due_at_utc": "2026-12-05T19:45:19.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1460661835e1e9e9d8aeb7",
+      "buffer_post_id": "6b14606c917a597feb4c5f97",
       "caption_file": "output/2026-12-06/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-c.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-05T19:45:19.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b14606c917a597feb4c5f97",
+          "published_at_utc": "2026-12-05T19:05:16Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-05T19:43:19.000Z",
           "buffer_mode": "customScheduled",
@@ -121475,7 +121481,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-c.png",
       "metadata_file": "output/2026-12-06/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-c.json",
-      "published_at_utc": "2026-12-05T19:05:10Z",
+      "published_at_utc": "2026-12-05T19:05:16Z",
       "publisher": "buffer_threads"
     }
   }
