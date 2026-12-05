@@ -1,0 +1,23 @@
+{
+  "title": "The transcript of Jensen Huang’s House hearing has been released.",
+  "summary": "The government’s Scribd embed in that release isn’t working for me, and when I try to download the PDF from the embed, I see a message that it’s been deleted.",
+  "source": "The Verge",
+  "url": "https://theverge.com/tech/1050897/the-transcript-of-jensen-huangs-house-hearing-has-been-released",
+  "published_utc": "2026-12-05T00:52:15+00:00",
+  "output_day": "2026-12-05",
+  "date_source": "meta",
+  "generated_utc": "2026-12-05T10:50:57.421594+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/JAY_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 12,
+  "theme_accent_rgb": [
+    226,
+    42,
+    166
+  ],
+  "image": "output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.png",
+  "caption": "output/2026-12-05/the-transcript-of-jensen-huang-s-house-hearing-has-been-released.txt"
+}

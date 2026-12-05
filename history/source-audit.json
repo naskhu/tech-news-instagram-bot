@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-05T02:04:17.816664+00:00",
+  "run_utc": "2026-12-05T10:49:55.212095+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-04T02:04:17.816812+00:00",
-  "eligible_story_count": 267,
+  "cutoff_utc": "2026-12-04T10:49:55.212215+00:00",
+  "eligible_story_count": 247,
   "sources": [
     {
       "source": "TechCrunch",
@@ -27,8 +27,8 @@
       "rss_candidates": 20,
       "page_links": 25,
       "page_articles": 25,
-      "eligible_new": 6,
-      "already_processed": 11,
+      "eligible_new": 2,
+      "already_processed": 15,
       "older_than_window": 9,
       "metadata_errors": {}
     },
@@ -110,11 +110,13 @@
       ],
       "rss_candidates": 10,
       "page_links": 30,
-      "page_articles": 30,
-      "eligible_new": 3,
+      "page_articles": 0,
+      "eligible_new": 1,
       "already_processed": 0,
-      "older_than_window": 33,
-      "metadata_errors": {}
+      "older_than_window": 9,
+      "metadata_errors": {
+        "http_403": 30
+      }
     },
     {
       "source": "Google Blog",
@@ -206,9 +208,9 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 10,
+      "eligible_new": 8,
       "already_processed": 1,
-      "older_than_window": 29,
+      "older_than_window": 31,
       "metadata_errors": {}
     },
     {
@@ -242,7 +244,7 @@
       "rss_candidates": 200,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 12,
+      "eligible_new": 13,
       "already_processed": 3,
       "older_than_window": 102,
       "metadata_errors": {}
@@ -369,22 +371,22 @@
         {
           "url": "https://www.techradar.com/news",
           "status": 200,
-          "links": 18,
+          "links": 20,
           "error": ""
         },
         {
           "url": "https://www.techradar.com/",
           "status": 200,
-          "links": 32,
+          "links": 30,
           "error": ""
         }
       ],
       "rss_candidates": 100,
       "page_links": 50,
       "page_articles": 45,
-      "eligible_new": 54,
+      "eligible_new": 48,
       "already_processed": 0,
-      "older_than_window": 42,
+      "older_than_window": 45,
       "metadata_errors": {
         "no_article_metadata": 4,
         "missing_title": 1
@@ -451,9 +453,9 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 10,
+      "eligible_new": 8,
       "already_processed": 16,
-      "older_than_window": 38,
+      "older_than_window": 40,
       "metadata_errors": {}
     },
     {
@@ -480,17 +482,17 @@
         {
           "url": "https://www.cnet.com/news/",
           "status": 200,
-          "links": 22,
+          "links": 21,
           "error": ""
         },
         {
           "url": "https://www.cnet.com/",
           "status": 200,
-          "links": 18,
+          "links": 19,
           "error": ""
         }
       ],
-      "rss_candidates": 37,
+      "rss_candidates": 36,
       "page_links": 40,
       "page_articles": 40,
       "eligible_new": 17,
@@ -554,18 +556,18 @@
         {
           "url": "https://www.bleepingcomputer.com/news/",
           "status": 200,
-          "links": 24,
+          "links": 21,
           "error": ""
         }
       ],
       "rss_candidates": 15,
-      "page_links": 24,
+      "page_links": 21,
       "page_articles": 8,
-      "eligible_new": 10,
+      "eligible_new": 7,
       "already_processed": 0,
-      "older_than_window": 7,
+      "older_than_window": 10,
       "metadata_errors": {
-        "http_429": 16
+        "http_429": 13
       }
     },
     {
@@ -597,9 +599,9 @@
       "rss_candidates": 99,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 21,
+      "eligible_new": 20,
       "already_processed": 1,
-      "older_than_window": 92,
+      "older_than_window": 93,
       "metadata_errors": {}
     },
     {
@@ -631,9 +633,9 @@
       "rss_candidates": 94,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 13,
+      "eligible_new": 12,
       "already_processed": 2,
-      "older_than_window": 95,
+      "older_than_window": 96,
       "metadata_errors": {}
     },
     {
@@ -665,9 +667,9 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 38,
-      "eligible_new": 17,
+      "eligible_new": 14,
       "already_processed": 0,
-      "older_than_window": 42,
+      "older_than_window": 45,
       "metadata_errors": {
         "no_article_metadata": 2
       }
@@ -694,14 +696,14 @@
         {
           "url": "https://bgr.com/tech/",
           "status": 200,
-          "links": 11,
+          "links": 12,
           "error": ""
         }
       ],
       "rss_candidates": 20,
-      "page_links": 31,
-      "page_articles": 31,
-      "eligible_new": 27,
+      "page_links": 32,
+      "page_articles": 32,
+      "eligible_new": 28,
       "already_processed": 0,
       "older_than_window": 4,
       "metadata_errors": {}
