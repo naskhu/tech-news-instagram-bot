@@ -121134,6 +121134,25 @@
       "published_at_utc": "2026-12-04T19:37:33Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continue.png": {
+      "buffer_due_at_utc": "2026-12-05T02:07:57.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1371d1791eaf0af241dce4",
+      "caption_file": "output/2026-12-05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continue.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-05T02:07:57.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1371d1791eaf0af241dce4",
+          "published_at_utc": "2026-12-05T02:07:14Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continue.png",
+      "metadata_file": "output/2026-12-05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continue.json",
+      "published_at_utc": "2026-12-05T02:07:14Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-05/jensen-huang-s-testimony-has-made-nvidia-s-mess-a-lot-bigger-techcrunc.png": {
       "buffer_due_at_utc": "2026-12-04T19:59:06.000Z",
       "buffer_mode": "customScheduled",
