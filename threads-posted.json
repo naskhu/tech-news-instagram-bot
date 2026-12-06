@@ -121750,6 +121750,23 @@
       "published_at_utc": "2026-12-06T01:04:37Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-06/youtube-is-demonetizing-ai-music.png": {
+      "buffer_mode": "shareNow",
+      "buffer_post_id": "6b159c0053f3e69d92d47bab",
+      "caption_file": "output/2026-12-06/youtube-is-demonetizing-ai-music.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b159c0053f3e69d92d47bab",
+          "published_at_utc": "2026-12-06T17:31:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/youtube-is-demonetizing-ai-music.png",
+      "metadata_file": "output/2026-12-06/youtube-is-demonetizing-ai-music.json",
+      "published_at_utc": "2026-12-06T17:31:55Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-06/youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-payout.png": {
       "buffer_due_at_utc": "2026-12-05T20:04:14.000Z",
       "buffer_mode": "customScheduled",
