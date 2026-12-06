@@ -121485,12 +121485,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/hallmark-s-playstation-ornament-is-a-great-console-replica-for-just-20.png": {
-      "buffer_due_at_utc": "2026-12-06T09:01:28.000Z",
+      "buffer_due_at_utc": "2026-12-06T09:03:28.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b151fd9b4760ec00e5f4146",
+      "buffer_post_id": "6b151fdfb4760ec00e5f423e",
       "caption_file": "output/2026-12-06/hallmark-s-playstation-ornament-is-a-great-console-replica-for-just-20.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-06T09:03:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b151fdfb4760ec00e5f423e",
+          "published_at_utc": "2026-12-06T08:42:07Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-06T09:01:28.000Z",
           "buffer_mode": "customScheduled",
@@ -121500,7 +121506,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/hallmark-s-playstation-ornament-is-a-great-console-replica-for-just-20.png",
       "metadata_file": "output/2026-12-06/hallmark-s-playstation-ornament-is-a-great-console-replica-for-just-20.json",
-      "published_at_utc": "2026-12-06T08:42:01Z",
+      "published_at_utc": "2026-12-06T08:42:07Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.png": {
