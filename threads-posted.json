@@ -121535,12 +121535,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.png": {
-      "buffer_due_at_utc": "2026-12-06T09:20:23.000Z",
+      "buffer_due_at_utc": "2026-12-06T09:22:23.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b151fe5b4760ec00e5f444f",
+      "buffer_post_id": "6b151feb6f7991d6c529adaa",
       "caption_file": "output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-06T09:22:23.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b151feb6f7991d6c529adaa",
+          "published_at_utc": "2026-12-06T08:42:19Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-06T09:20:23.000Z",
           "buffer_mode": "customScheduled",
@@ -121550,7 +121556,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.png",
       "metadata_file": "output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.json",
-      "published_at_utc": "2026-12-06T08:42:13Z",
+      "published_at_utc": "2026-12-06T08:42:19Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-.png": {
