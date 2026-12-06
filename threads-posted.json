@@ -121485,12 +121485,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-.png": {
-      "buffer_due_at_utc": "2026-12-06T01:42:29.000Z",
+      "buffer_due_at_utc": "2026-12-06T01:44:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b14b4931835e1e9e9020fed",
+      "buffer_post_id": "6b14b4981c202fc1dc3df2d3",
       "caption_file": "output/2026-12-06/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-06T01:44:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b14b4981c202fc1dc3df2d3",
+          "published_at_utc": "2026-12-06T01:04:25Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-06T01:42:29.000Z",
           "buffer_mode": "customScheduled",
@@ -121500,7 +121506,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-.png",
       "metadata_file": "output/2026-12-06/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-.json",
-      "published_at_utc": "2026-12-06T01:04:19Z",
+      "published_at_utc": "2026-12-06T01:04:25Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/pebble-s-75-ring-puts-ai-agents-at-your-fingertips-techcrunch.png": {
