@@ -121823,12 +121823,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/godzilla-minus-team-won-t-turn-to-generative-ai.png": {
-      "buffer_due_at_utc": "2026-12-07T00:01:52.000Z",
+      "buffer_due_at_utc": "2026-12-07T00:03:52.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b15f2e2ae5ec0475a7930e5",
+      "buffer_post_id": "6b15f2e7e73672f5f7cff119",
       "caption_file": "output/2026-12-07/godzilla-minus-team-won-t-turn-to-generative-ai.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-07T00:03:52.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b15f2e7e73672f5f7cff119",
+          "published_at_utc": "2026-12-06T23:42:32Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-07T00:01:52.000Z",
           "buffer_mode": "customScheduled",
@@ -121838,7 +121844,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/godzilla-minus-team-won-t-turn-to-generative-ai.png",
       "metadata_file": "output/2026-12-07/godzilla-minus-team-won-t-turn-to-generative-ai.json",
-      "published_at_utc": "2026-12-06T23:42:26Z",
+      "published_at_utc": "2026-12-06T23:42:32Z",
       "publisher": "buffer_threads"
     }
   }
