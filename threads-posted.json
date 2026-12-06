@@ -121846,6 +121846,25 @@
       "metadata_file": "output/2026-12-07/godzilla-minus-team-won-t-turn-to-generative-ai.json",
       "published_at_utc": "2026-12-06T23:42:32Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.png": {
+      "buffer_due_at_utc": "2026-12-07T00:20:47.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b15f2ee16d4a81b5afee4bf",
+      "caption_file": "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-07T00:20:47.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b15f2ee16d4a81b5afee4bf",
+          "published_at_utc": "2026-12-06T23:42:38Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.png",
+      "metadata_file": "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.json",
+      "published_at_utc": "2026-12-06T23:42:38Z",
+      "publisher": "buffer_threads"
     }
   }
 }
