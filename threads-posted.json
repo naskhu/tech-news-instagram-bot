@@ -121410,12 +121410,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-techcr.png": {
-      "buffer_due_at_utc": "2026-12-06T01:04:39.000Z",
+      "buffer_due_at_utc": "2026-12-06T01:06:39.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b14b47a917a597feb755008",
+      "buffer_post_id": "6b14b4808f3fff7d72a6c422",
       "caption_file": "output/2026-12-06/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-techcr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-06T01:06:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b14b4808f3fff7d72a6c422",
+          "published_at_utc": "2026-12-06T01:04:01Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-06T01:04:39.000Z",
           "buffer_mode": "customScheduled",
@@ -121425,7 +121431,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-techcr.png",
       "metadata_file": "output/2026-12-06/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-techcr.json",
-      "published_at_utc": "2026-12-06T01:03:55Z",
+      "published_at_utc": "2026-12-06T01:04:01Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.png": {
