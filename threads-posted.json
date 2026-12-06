@@ -121460,12 +121460,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/fortnite-launches-its-next-era-with-a-new-way-to-play.png": {
-      "buffer_due_at_utc": "2026-12-06T08:42:33.000Z",
+      "buffer_due_at_utc": "2026-12-06T08:44:33.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b151fcd1c202fc1dc6bae5f",
+      "buffer_post_id": "6b151fd31c202fc1dc6baf39",
       "caption_file": "output/2026-12-06/fortnite-launches-its-next-era-with-a-new-way-to-play.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-06T08:44:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b151fd31c202fc1dc6baf39",
+          "published_at_utc": "2026-12-06T08:41:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-06T08:42:33.000Z",
           "buffer_mode": "customScheduled",
@@ -121475,7 +121481,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/fortnite-launches-its-next-era-with-a-new-way-to-play.png",
       "metadata_file": "output/2026-12-06/fortnite-launches-its-next-era-with-a-new-way-to-play.json",
-      "published_at_utc": "2026-12-06T08:41:49Z",
+      "published_at_utc": "2026-12-06T08:41:55Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/jensen-huang-does-not-recall-techcrunch.png": {
