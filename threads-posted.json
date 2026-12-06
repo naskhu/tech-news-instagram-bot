@@ -121871,6 +121871,25 @@
       "metadata_file": "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.json",
       "published_at_utc": "2026-12-06T23:42:44Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.png": {
+      "buffer_due_at_utc": "2026-12-07T00:39:42.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b15f2faae5ec0475a7937b6",
+      "caption_file": "output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-07T00:39:42.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b15f2faae5ec0475a7937b6",
+          "published_at_utc": "2026-12-06T23:42:50Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.png",
+      "metadata_file": "output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.json",
+      "published_at_utc": "2026-12-06T23:42:50Z",
+      "publisher": "buffer_threads"
     }
   }
 }
