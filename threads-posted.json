@@ -121655,10 +121655,15 @@
     },
     "output/2026-12-06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-in-scal.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b159be053f3e69d92d46f5a",
+      "buffer_post_id": "6b159bf053f3e69d92d4753c",
       "caption_file": "output/2026-12-06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-in-scal.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b159bf053f3e69d92d4753c",
+          "published_at_utc": "2026-12-06T17:31:38Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b159be053f3e69d92d46f5a",
@@ -121667,7 +121672,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-in-scal.png",
       "metadata_file": "output/2026-12-06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-in-scal.json",
-      "published_at_utc": "2026-12-06T17:31:22Z",
+      "published_at_utc": "2026-12-06T17:31:38Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/telepathic-instruments-co-founder-charl-laubscher-feels-gross-about-ho.png": {
