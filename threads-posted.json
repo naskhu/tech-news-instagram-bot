@@ -121461,10 +121461,15 @@
     },
     "output/2026-12-06/done-obsessing-over-spotify-wrapped-meet-the-copycats-techcrunch.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b159b9e1c3199c0f2b67ca6",
+      "buffer_post_id": "6b159bae1c3199c0f2b69729",
       "caption_file": "output/2026-12-06/done-obsessing-over-spotify-wrapped-meet-the-copycats-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b159bae1c3199c0f2b69729",
+          "published_at_utc": "2026-12-06T17:30:33Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b159b9e1c3199c0f2b67ca6",
@@ -121473,7 +121478,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-06/done-obsessing-over-spotify-wrapped-meet-the-copycats-techcrunch.png",
       "metadata_file": "output/2026-12-06/done-obsessing-over-spotify-wrapped-meet-the-copycats-techcrunch.json",
-      "published_at_utc": "2026-12-06T17:30:16Z",
+      "published_at_utc": "2026-12-06T17:30:33Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-06/fortnite-launches-its-next-era-with-a-new-way-to-play.png": {
