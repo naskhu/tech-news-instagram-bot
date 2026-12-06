@@ -1,0 +1,23 @@
+{
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "summary": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+  "source": "The Verge",
+  "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "published_utc": "2026-12-05T19:49:32+00:00",
+  "output_day": "2026-12-06",
+  "date_source": "meta",
+  "generated_utc": "2026-12-06T08:40:11.113909+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 12,
+  "theme_accent_rgb": [
+    226,
+    42,
+    166
+  ],
+  "image": "output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.png",
+  "caption": "output/2026-12-06/openai-and-anthropic-found-weaknesses-in-internet-cryptography.txt"
+}
