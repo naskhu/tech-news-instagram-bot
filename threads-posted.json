@@ -121923,12 +121923,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/lg-s-battery-business-resumes-partial-production-after-cyberattack-tec.png": {
-      "buffer_due_at_utc": "2026-12-07T16:33:58.000Z",
+      "buffer_due_at_utc": "2026-12-07T16:35:58.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b16db68b0836c702c0042f5",
+      "buffer_post_id": "6b16db6e6e5e5c39660c6128",
       "caption_file": "output/2026-12-07/lg-s-battery-business-resumes-partial-production-after-cyberattack-tec.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-07T16:35:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b16db6e6e5e5c39660c6128",
+          "published_at_utc": "2026-12-07T16:14:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-07T16:33:58.000Z",
           "buffer_mode": "customScheduled",
@@ -121938,7 +121944,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/lg-s-battery-business-resumes-partial-production-after-cyberattack-tec.png",
       "metadata_file": "output/2026-12-07/lg-s-battery-business-resumes-partial-production-after-cyberattack-tec.json",
-      "published_at_utc": "2026-12-07T16:14:32Z",
+      "published_at_utc": "2026-12-07T16:14:39Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.png": {
