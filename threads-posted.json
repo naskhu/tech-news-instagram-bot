@@ -121971,6 +121971,25 @@
       "metadata_file": "output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.json",
       "published_at_utc": "2026-12-06T23:42:56Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-07/what-was-your-most-played-album-and-song-of-the-year.png": {
+      "buffer_due_at_utc": "2026-12-07T05:37:41.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1638d0e32eb2caf21591bc",
+      "caption_file": "output/2026-12-07/what-was-your-most-played-album-and-song-of-the-year.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-07T05:37:41.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1638d0e32eb2caf21591bc",
+          "published_at_utc": "2026-12-07T04:40:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/what-was-your-most-played-album-and-song-of-the-year.png",
+      "metadata_file": "output/2026-12-07/what-was-your-most-played-album-and-song-of-the-year.json",
+      "published_at_utc": "2026-12-07T04:40:48Z",
+      "publisher": "buffer_threads"
     }
   }
 }
