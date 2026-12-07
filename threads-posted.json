@@ -121948,12 +121948,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-b.png": {
-      "buffer_due_at_utc": "2026-12-07T16:52:53.000Z",
+      "buffer_due_at_utc": "2026-12-07T16:54:53.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b16db756adf7a9748bc6872",
+      "buffer_post_id": "6b16db7cd9995ed1b152f104",
       "caption_file": "output/2026-12-07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-b.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-07T16:54:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b16db7cd9995ed1b152f104",
+          "published_at_utc": "2026-12-07T16:14:52Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-07T16:52:53.000Z",
           "buffer_mode": "customScheduled",
@@ -121963,7 +121969,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-b.png",
       "metadata_file": "output/2026-12-07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-b.json",
-      "published_at_utc": "2026-12-07T16:14:45Z",
+      "published_at_utc": "2026-12-07T16:14:52Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing-.png": {
