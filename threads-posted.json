@@ -121923,12 +121923,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-p.png": {
-      "buffer_due_at_utc": "2026-12-07T05:18:46.000Z",
+      "buffer_due_at_utc": "2026-12-07T05:20:46.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1638c4c54b0ff2c98583ea",
+      "buffer_post_id": "6b1638cac54b0ff2c985851c",
       "caption_file": "output/2026-12-07/trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-p.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-07T05:20:46.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1638cac54b0ff2c985851c",
+          "published_at_utc": "2026-12-07T04:40:42Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-07T05:18:46.000Z",
           "buffer_mode": "customScheduled",
@@ -121938,7 +121944,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-07/trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-p.png",
       "metadata_file": "output/2026-12-07/trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-p.json",
-      "published_at_utc": "2026-12-07T04:40:36Z",
+      "published_at_utc": "2026-12-07T04:40:42Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-07/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-afte.png": {
