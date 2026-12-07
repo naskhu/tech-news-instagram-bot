@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-06T23:39:12.547972+00:00",
+  "run_utc": "2026-12-07T04:36:17.067443+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-05T23:39:12.548120+00:00",
-  "eligible_story_count": 139,
+  "cutoff_utc": "2026-12-06T04:36:17.067593+00:00",
+  "eligible_story_count": 133,
   "sources": [
     {
       "source": "TechCrunch",
@@ -27,8 +27,8 @@
       "rss_candidates": 20,
       "page_links": 26,
       "page_articles": 26,
-      "eligible_new": 3,
-      "already_processed": 18,
+      "eligible_new": 0,
+      "already_processed": 21,
       "older_than_window": 6,
       "metadata_errors": {}
     },
@@ -56,8 +56,8 @@
       "page_links": 30,
       "page_articles": 30,
       "eligible_new": 8,
-      "already_processed": 6,
-      "older_than_window": 16,
+      "already_processed": 7,
+      "older_than_window": 17,
       "metadata_errors": {}
     },
     {
@@ -143,8 +143,8 @@
       "already_processed": 0,
       "older_than_window": 28,
       "metadata_errors": {
-        "missing_title": 9,
-        "no_article_metadata": 1
+        "no_article_metadata": 1,
+        "missing_title": 9
       }
     },
     {
@@ -301,10 +301,10 @@
           "error": "HTTPError:403 Client Error: Forbidden for url: https://www.theinformation.com/"
         }
       ],
-      "rss_candidates": 9,
+      "rss_candidates": 10,
       "page_links": 0,
       "page_articles": 0,
-      "eligible_new": 3,
+      "eligible_new": 4,
       "already_processed": 0,
       "older_than_window": 6,
       "metadata_errors": {}
@@ -382,9 +382,9 @@
       "rss_candidates": 100,
       "page_links": 50,
       "page_articles": 45,
-      "eligible_new": 31,
+      "eligible_new": 30,
       "already_processed": 0,
-      "older_than_window": 64,
+      "older_than_window": 63,
       "metadata_errors": {
         "no_article_metadata": 4,
         "missing_title": 1
@@ -416,14 +416,14 @@
         {
           "url": "https://www.pcmag.com/news",
           "status": 200,
-          "links": 26,
+          "links": 25,
           "error": ""
         }
       ],
       "rss_candidates": 0,
-      "page_links": 26,
-      "page_articles": 26,
-      "eligible_new": 8,
+      "page_links": 25,
+      "page_articles": 25,
+      "eligible_new": 7,
       "already_processed": 0,
       "older_than_window": 18,
       "metadata_errors": {}
@@ -631,9 +631,9 @@
       "rss_candidates": 94,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 2,
+      "eligible_new": 1,
       "already_processed": 2,
-      "older_than_window": 106,
+      "older_than_window": 107,
       "metadata_errors": {}
     },
     {
@@ -694,16 +694,16 @@
         {
           "url": "https://bgr.com/tech/",
           "status": 200,
-          "links": 13,
+          "links": 12,
           "error": ""
         }
       ],
       "rss_candidates": 20,
-      "page_links": 33,
-      "page_articles": 33,
-      "eligible_new": 28,
+      "page_links": 32,
+      "page_articles": 32,
+      "eligible_new": 26,
       "already_processed": 0,
-      "older_than_window": 5,
+      "older_than_window": 6,
       "metadata_errors": {}
     }
   ]
