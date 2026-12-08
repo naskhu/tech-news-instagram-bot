@@ -122222,6 +122222,25 @@
       "published_at_utc": "2026-12-08T16:53:53Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists-techcru.png": {
+      "buffer_due_at_utc": "2026-12-08T17:50:52.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1836274790432f48bccd7b",
+      "caption_file": "output/2026-12-08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists-techcru.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-08T17:50:52.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1836274790432f48bccd7b",
+          "published_at_utc": "2026-12-08T16:53:59Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists-techcru.png",
+      "metadata_file": "output/2026-12-08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists-techcru.json",
+      "published_at_utc": "2026-12-08T16:53:59Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-08/nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-ca.png": {
       "buffer_due_at_utc": "2026-12-08T05:50:36.000Z",
       "buffer_mode": "customScheduled",
