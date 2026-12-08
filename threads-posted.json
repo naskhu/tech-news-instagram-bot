@@ -122098,12 +122098,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamen.png": {
-      "buffer_due_at_utc": "2026-12-08T16:54:07.000Z",
+      "buffer_due_at_utc": "2026-12-08T16:56:07.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b183603618abf9020bc9b1b",
+      "buffer_post_id": "6b18360955ae989b3c7e8612",
       "caption_file": "output/2026-12-08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamen.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-08T16:56:07.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b18360955ae989b3c7e8612",
+          "published_at_utc": "2026-12-08T16:53:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-08T16:54:07.000Z",
           "buffer_mode": "customScheduled",
@@ -122113,7 +122119,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamen.png",
       "metadata_file": "output/2026-12-08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamen.json",
-      "published_at_utc": "2026-12-08T16:53:23Z",
+      "published_at_utc": "2026-12-08T16:53:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-08/exclusive-allstate-ceo-says-widespread-tech-outage-was-necessary-and-i.png": {
