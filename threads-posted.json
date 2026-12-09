@@ -122321,6 +122321,25 @@
       "metadata_file": "output/2026-12-09/elon-musk-s-tesla-spacex-mega-merger-was-never-going-to-add-up-techcru.json",
       "published_at_utc": "2026-12-09T02:19:05Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for.png": {
+      "buffer_due_at_utc": "2026-12-09T02:38:37.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b18baa16c8b830c75ec57a1",
+      "caption_file": "output/2026-12-09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-09T02:38:37.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b18baa16c8b830c75ec57a1",
+          "published_at_utc": "2026-12-09T02:19:13Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for.png",
+      "metadata_file": "output/2026-12-09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for.json",
+      "published_at_utc": "2026-12-09T02:19:13Z",
+      "publisher": "buffer_threads"
     }
   }
 }
