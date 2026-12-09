@@ -122346,6 +122346,25 @@
       "metadata_file": "output/2026-12-09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for.json",
       "published_at_utc": "2026-12-09T02:19:20Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-09/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-aft.png": {
+      "buffer_due_at_utc": "2026-12-09T02:57:32.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b18baaeee4647a4ea4a8e16",
+      "caption_file": "output/2026-12-09/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-aft.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-09T02:57:32.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b18baaeee4647a4ea4a8e16",
+          "published_at_utc": "2026-12-09T02:19:26Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-09/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-aft.png",
+      "metadata_file": "output/2026-12-09/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-aft.json",
+      "published_at_utc": "2026-12-09T02:19:26Z",
+      "publisher": "buffer_threads"
     }
   }
 }
