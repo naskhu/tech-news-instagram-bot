@@ -122373,12 +122373,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-09T03:16:27.000Z",
+      "buffer_due_at_utc": "2026-12-09T03:18:27.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b18baba9deff8d778d97273",
+      "buffer_post_id": "6b18bac06c8b830c75ec662e",
       "caption_file": "output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-09T03:18:27.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b18bac06c8b830c75ec662e",
+          "published_at_utc": "2026-12-09T02:19:44Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-09T03:16:27.000Z",
           "buffer_mode": "customScheduled",
@@ -122388,7 +122394,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.png",
       "metadata_file": "output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.json",
-      "published_at_utc": "2026-12-09T02:19:38Z",
+      "published_at_utc": "2026-12-09T02:19:44Z",
       "publisher": "buffer_threads"
     }
   }
