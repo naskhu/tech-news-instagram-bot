@@ -122448,12 +122448,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-09/this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-fou.png": {
-      "buffer_due_at_utc": "2026-12-09T15:58:53.000Z",
+      "buffer_due_at_utc": "2026-12-09T16:00:53.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b196d6ca925a3fa980f937f",
+      "buffer_post_id": "6b196d73a925a3fa980f987e",
       "caption_file": "output/2026-12-09/this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-fou.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-09T16:00:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b196d73a925a3fa980f987e",
+          "published_at_utc": "2026-12-09T15:02:11Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-09T15:58:53.000Z",
           "buffer_mode": "customScheduled",
@@ -122463,7 +122469,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-09/this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-fou.png",
       "metadata_file": "output/2026-12-09/this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-fou.json",
-      "published_at_utc": "2026-12-09T15:02:04Z",
+      "published_at_utc": "2026-12-09T15:02:11Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.png": {
