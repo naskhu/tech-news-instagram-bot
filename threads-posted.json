@@ -122422,6 +122422,25 @@
       "published_at_utc": "2026-12-09T02:19:32Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise-te.png": {
+      "buffer_due_at_utc": "2026-12-09T15:39:58.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b196d5ea925a3fa980f8639",
+      "caption_file": "output/2026-12-09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise-te.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-09T15:39:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b196d5ea925a3fa980f8639",
+          "published_at_utc": "2026-12-09T15:01:50Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise-te.png",
+      "metadata_file": "output/2026-12-09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise-te.json",
+      "published_at_utc": "2026-12-09T15:01:50Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-09/vevo-is-shutting-down-in-2027-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-09T03:18:27.000Z",
       "buffer_mode": "customScheduled",
