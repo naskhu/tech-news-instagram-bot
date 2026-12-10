@@ -122673,12 +122673,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.png": {
-      "buffer_due_at_utc": "2026-12-10T22:19:53.000Z",
+      "buffer_due_at_utc": "2026-12-10T22:21:53.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1b1834a4c9558fa2ed2c7b",
+      "buffer_post_id": "6b1b183a299f10b829f074b1",
       "caption_file": "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-10T22:21:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1b183a299f10b829f074b1",
+          "published_at_utc": "2026-12-10T21:23:06Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-10T22:19:53.000Z",
           "buffer_mode": "customScheduled",
@@ -122688,7 +122694,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.png",
       "metadata_file": "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.json",
-      "published_at_utc": "2026-12-10T21:23:00Z",
+      "published_at_utc": "2026-12-10T21:23:06Z",
       "publisher": "buffer_threads"
     }
   }
