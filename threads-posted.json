@@ -122648,12 +122648,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-11/fbi-data-breach-exposed-personal-information-of-100-000-people-lawmake.png": {
-      "buffer_due_at_utc": "2026-12-10T22:00:58.000Z",
+      "buffer_due_at_utc": "2026-12-10T22:02:58.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1b182877b2a2a4c5fdf13f",
+      "buffer_post_id": "6b1b182ea4c9558fa2ed2b27",
       "caption_file": "output/2026-12-11/fbi-data-breach-exposed-personal-information-of-100-000-people-lawmake.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-10T22:02:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1b182ea4c9558fa2ed2b27",
+          "published_at_utc": "2026-12-10T21:22:54Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-10T22:00:58.000Z",
           "buffer_mode": "customScheduled",
@@ -122663,7 +122669,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-11/fbi-data-breach-exposed-personal-information-of-100-000-people-lawmake.png",
       "metadata_file": "output/2026-12-11/fbi-data-breach-exposed-personal-information-of-100-000-people-lawmake.json",
-      "published_at_utc": "2026-12-10T21:22:48Z",
+      "published_at_utc": "2026-12-10T21:22:54Z",
       "publisher": "buffer_threads"
     }
   }
