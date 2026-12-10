@@ -122671,6 +122671,25 @@
       "metadata_file": "output/2026-12-11/fbi-data-breach-exposed-personal-information-of-100-000-people-lawmake.json",
       "published_at_utc": "2026-12-10T21:22:54Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.png": {
+      "buffer_due_at_utc": "2026-12-10T22:19:53.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1b1834a4c9558fa2ed2c7b",
+      "caption_file": "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-10T22:19:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1b1834a4c9558fa2ed2c7b",
+          "published_at_utc": "2026-12-10T21:23:00Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.png",
+      "metadata_file": "output/2026-12-11/google-engineer-resigns-over-reckless-pace-of-ai-development.json",
+      "published_at_utc": "2026-12-10T21:23:00Z",
+      "publisher": "buffer_threads"
     }
   }
 }
