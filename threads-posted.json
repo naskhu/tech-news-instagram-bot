@@ -122521,6 +122521,25 @@
       "metadata_file": "output/2026-12-10/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from.json",
       "published_at_utc": "2026-12-10T05:31:53Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-10/former-product-chief-at-x-launches-trust-infrastructure-startup-called.png": {
+      "buffer_due_at_utc": "2026-12-10T05:51:26.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1a3951daef79825d7dd7c1",
+      "caption_file": "output/2026-12-10/former-product-chief-at-x-launches-trust-infrastructure-startup-called.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-10T05:51:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1a3951daef79825d7dd7c1",
+          "published_at_utc": "2026-12-10T05:32:02Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-10/former-product-chief-at-x-launches-trust-infrastructure-startup-called.png",
+      "metadata_file": "output/2026-12-10/former-product-chief-at-x-launches-trust-infrastructure-startup-called.json",
+      "published_at_utc": "2026-12-10T05:32:02Z",
+      "publisher": "buffer_threads"
     }
   }
 }
