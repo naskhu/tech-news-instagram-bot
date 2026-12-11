@@ -122598,12 +122598,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-11/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal-tech.png": {
-      "buffer_due_at_utc": "2026-12-11T11:01:03.000Z",
+      "buffer_due_at_utc": "2026-12-11T11:03:03.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1bd7ce829a22c579aa86c0",
+      "buffer_post_id": "6b1bd7d7b3df1db4e3f5cff5",
       "caption_file": "output/2026-12-11/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal-tech.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-11T11:03:03.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1bd7d7b3df1db4e3f5cff5",
+          "published_at_utc": "2026-12-11T11:00:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-11T11:01:03.000Z",
           "buffer_mode": "customScheduled",
@@ -122613,7 +122619,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-11/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal-tech.png",
       "metadata_file": "output/2026-12-11/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal-tech.json",
-      "published_at_utc": "2026-12-11T11:00:33Z",
+      "published_at_utc": "2026-12-11T11:00:39Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-11/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-rais.png": {
