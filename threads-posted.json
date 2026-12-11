@@ -122773,12 +122773,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-11/nvidia-s-stock-gives-back-its-huang-bump-entirely-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-11T11:57:48.000Z",
+      "buffer_due_at_utc": "2026-12-11T11:59:48.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1bd7fab3df1db4e3f5e2ca",
+      "buffer_post_id": "6b1bd801829a22c579aaabd9",
       "caption_file": "output/2026-12-11/nvidia-s-stock-gives-back-its-huang-bump-entirely-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-11T11:59:48.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1bd801829a22c579aaabd9",
+          "published_at_utc": "2026-12-11T11:01:21Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-11T11:57:48.000Z",
           "buffer_mode": "customScheduled",
@@ -122788,7 +122794,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-11/nvidia-s-stock-gives-back-its-huang-bump-entirely-techcrunch.png",
       "metadata_file": "output/2026-12-11/nvidia-s-stock-gives-back-its-huang-bump-entirely-techcrunch.json",
-      "published_at_utc": "2026-12-11T11:01:14Z",
+      "published_at_utc": "2026-12-11T11:01:21Z",
       "publisher": "buffer_threads"
     }
   }
