@@ -122871,6 +122871,25 @@
       "metadata_file": "output/2026-12-12/threads-gets-its-own-version-of-instagram-s-close-friends-techcrunch.json",
       "published_at_utc": "2026-12-12T04:00:50Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-12/zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot-te.png": {
+      "buffer_due_at_utc": "2026-12-12T04:57:44.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1cc6f8bc9ba00e324633d1",
+      "caption_file": "output/2026-12-12/zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot-te.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-12T04:57:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1cc6f8bc9ba00e324633d1",
+          "published_at_utc": "2026-12-12T04:00:56Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-12/zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot-te.png",
+      "metadata_file": "output/2026-12-12/zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot-te.json",
+      "published_at_utc": "2026-12-12T04:00:56Z",
+      "publisher": "buffer_threads"
     }
   }
 }
