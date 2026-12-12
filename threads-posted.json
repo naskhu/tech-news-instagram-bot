@@ -122898,12 +122898,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-13/can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-12T19:17:09.000Z",
+      "buffer_due_at_utc": "2026-12-12T19:19:09.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1d9d89bc9ba00e328326fc",
+      "buffer_post_id": "6b1d9d8f6424bceeb234217d",
       "caption_file": "output/2026-12-13/can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-12T19:19:09.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1d9d8f6424bceeb234217d",
+          "published_at_utc": "2026-12-12T19:16:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-12T19:17:09.000Z",
           "buffer_mode": "customScheduled",
@@ -122913,7 +122919,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-13/can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-techcrunch.png",
       "metadata_file": "output/2026-12-13/can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-techcrunch.json",
-      "published_at_utc": "2026-12-12T19:16:25Z",
+      "published_at_utc": "2026-12-12T19:16:31Z",
       "publisher": "buffer_threads"
     }
   }
