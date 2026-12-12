@@ -122798,12 +122798,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-12/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom-t.png": {
-      "buffer_due_at_utc": "2026-12-12T04:00:59.000Z",
+      "buffer_due_at_utc": "2026-12-12T04:02:59.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1cc6d2e4127730e13d3663",
+      "buffer_post_id": "6b1cc6dae4127730e13d44d7",
       "caption_file": "output/2026-12-12/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom-t.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-12T04:02:59.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1cc6dae4127730e13d44d7",
+          "published_at_utc": "2026-12-12T04:00:26Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-12T04:00:59.000Z",
           "buffer_mode": "customScheduled",
@@ -122813,7 +122819,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-12/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom-t.png",
       "metadata_file": "output/2026-12-12/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom-t.json",
-      "published_at_utc": "2026-12-12T04:00:19Z",
+      "published_at_utc": "2026-12-12T04:00:26Z",
       "publisher": "buffer_threads"
     }
   }
