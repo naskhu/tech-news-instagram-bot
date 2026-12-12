@@ -122971,6 +122971,25 @@
       "metadata_file": "output/2026-12-13/openai-reportedly-sees-major-revenue-slowdown-techcrunch.json",
       "published_at_utc": "2026-12-12T19:16:54Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-13/the-best-apps-for-tracking-your-reading-and-discovering-new-books-tech.png": {
+      "buffer_due_at_utc": "2026-12-12T20:13:54.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1d9dade4127730e17b6dda",
+      "caption_file": "output/2026-12-13/the-best-apps-for-tracking-your-reading-and-discovering-new-books-tech.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-12T20:13:54.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1d9dade4127730e17b6dda",
+          "published_at_utc": "2026-12-12T19:17:01Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-13/the-best-apps-for-tracking-your-reading-and-discovering-new-books-tech.png",
+      "metadata_file": "output/2026-12-13/the-best-apps-for-tracking-your-reading-and-discovering-new-books-tech.json",
+      "published_at_utc": "2026-12-12T19:17:01Z",
+      "publisher": "buffer_threads"
     }
   }
 }
