@@ -122848,12 +122848,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-12/threads-gets-its-own-version-of-instagram-s-close-friends-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-12T04:38:49.000Z",
+      "buffer_due_at_utc": "2026-12-12T04:40:49.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1cc6ecbc9ba00e32463005",
+      "buffer_post_id": "6b1cc6f2eb81417f37eaa8d8",
       "caption_file": "output/2026-12-12/threads-gets-its-own-version-of-instagram-s-close-friends-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-12T04:40:49.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1cc6f2eb81417f37eaa8d8",
+          "published_at_utc": "2026-12-12T04:00:50Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-12T04:38:49.000Z",
           "buffer_mode": "customScheduled",
@@ -122863,7 +122869,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-12/threads-gets-its-own-version-of-instagram-s-close-friends-techcrunch.png",
       "metadata_file": "output/2026-12-12/threads-gets-its-own-version-of-instagram-s-close-friends-techcrunch.json",
-      "published_at_utc": "2026-12-12T04:00:44Z",
+      "published_at_utc": "2026-12-12T04:00:50Z",
       "publisher": "buffer_threads"
     }
   }
