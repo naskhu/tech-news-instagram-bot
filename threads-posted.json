@@ -122998,12 +122998,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-13/google-may-have-paused-its-work-with-data-labeling-startup-mercor-tech.png": {
-      "buffer_due_at_utc": "2026-12-13T08:42:15.000Z",
+      "buffer_due_at_utc": "2026-12-13T08:44:15.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1e51754e5641fbccac1a5f",
+      "buffer_post_id": "6b1e517a576400542863f2b8",
       "caption_file": "output/2026-12-13/google-may-have-paused-its-work-with-data-labeling-startup-mercor-tech.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-13T08:44:15.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1e517a576400542863f2b8",
+          "published_at_utc": "2026-12-13T08:04:10Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-13T08:42:15.000Z",
           "buffer_mode": "customScheduled",
@@ -123013,7 +123019,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-13/google-may-have-paused-its-work-with-data-labeling-startup-mercor-tech.png",
       "metadata_file": "output/2026-12-13/google-may-have-paused-its-work-with-data-labeling-startup-mercor-tech.json",
-      "published_at_utc": "2026-12-13T08:04:05Z",
+      "published_at_utc": "2026-12-13T08:04:10Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-13/openai-reportedly-sees-major-revenue-slowdown-techcrunch.png": {
