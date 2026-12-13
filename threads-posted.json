@@ -122897,6 +122897,25 @@
       "published_at_utc": "2026-12-12T04:01:02Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-13/brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting-palantir-p.png": {
+      "buffer_due_at_utc": "2026-12-13T08:04:25.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1e515d576400542863ea3a",
+      "caption_file": "output/2026-12-13/brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting-palantir-p.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-13T08:04:25.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1e515d576400542863ea3a",
+          "published_at_utc": "2026-12-13T08:03:41Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-13/brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting-palantir-p.png",
+      "metadata_file": "output/2026-12-13/brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting-palantir-p.json",
+      "published_at_utc": "2026-12-13T08:03:41Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-13/can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-12T19:19:09.000Z",
       "buffer_mode": "customScheduled",
