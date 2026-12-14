@@ -123271,6 +123271,25 @@
       "metadata_file": "output/2026-12-14/there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet-tec.json",
       "published_at_utc": "2026-12-14T11:04:53Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-14/xbox-walks-back-profanity-suspensions-over-gta-6-achievement.png": {
+      "buffer_due_at_utc": "2026-12-14T12:01:53.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1fcd5c81ab73bf46d38c44",
+      "caption_file": "output/2026-12-14/xbox-walks-back-profanity-suspensions-over-gta-6-achievement.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-14T12:01:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1fcd5c81ab73bf46d38c44",
+          "published_at_utc": "2026-12-14T11:05:00Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-14/xbox-walks-back-profanity-suspensions-over-gta-6-achievement.png",
+      "metadata_file": "output/2026-12-14/xbox-walks-back-profanity-suspensions-over-gta-6-achievement.json",
+      "published_at_utc": "2026-12-14T11:05:00Z",
+      "publisher": "buffer_threads"
     }
   }
 }
