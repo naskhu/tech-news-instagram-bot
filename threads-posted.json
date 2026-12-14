@@ -123148,12 +123148,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-14/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberatta.png": {
-      "buffer_due_at_utc": "2026-12-14T11:05:08.000Z",
+      "buffer_due_at_utc": "2026-12-14T11:07:08.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b1fcd3881ab73bf46d385c0",
+      "buffer_post_id": "6b1fcd3ee6111571e4233297",
       "caption_file": "output/2026-12-14/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberatta.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-14T11:07:08.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1fcd3ee6111571e4233297",
+          "published_at_utc": "2026-12-14T11:04:30Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-14T11:05:08.000Z",
           "buffer_mode": "customScheduled",
@@ -123163,7 +123169,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-14/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberatta.png",
       "metadata_file": "output/2026-12-14/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberatta.json",
-      "published_at_utc": "2026-12-14T11:04:24Z",
+      "published_at_utc": "2026-12-14T11:04:30Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-14/the-best-apps-to-make-new-friends-right-now-techcrunch.png": {
