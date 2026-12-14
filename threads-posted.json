@@ -123246,6 +123246,25 @@
       "metadata_file": "output/2026-12-14/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-it-s-just-th.json",
       "published_at_utc": "2026-12-13T23:39:39Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-14/there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet-tec.png": {
+      "buffer_due_at_utc": "2026-12-14T11:42:58.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1fcd50e345135a9e2fb50f",
+      "caption_file": "output/2026-12-14/there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet-tec.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-14T11:42:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1fcd50e345135a9e2fb50f",
+          "published_at_utc": "2026-12-14T11:04:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-14/there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet-tec.png",
+      "metadata_file": "output/2026-12-14/there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet-tec.json",
+      "published_at_utc": "2026-12-14T11:04:48Z",
+      "publisher": "buffer_threads"
     }
   }
 }
