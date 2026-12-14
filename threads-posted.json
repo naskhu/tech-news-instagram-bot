@@ -123172,6 +123172,25 @@
       "published_at_utc": "2026-12-14T11:04:30Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-14/techcrunch-mobility-rivian-s-big-autonomy-bet-is-starting-to-pay-off-t.png": {
+      "buffer_due_at_utc": "2026-12-14T11:24:03.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b1fcd44e345135a9e2fb386",
+      "caption_file": "output/2026-12-14/techcrunch-mobility-rivian-s-big-autonomy-bet-is-starting-to-pay-off-t.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-14T11:24:03.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b1fcd44e345135a9e2fb386",
+          "published_at_utc": "2026-12-14T11:04:36Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-14/techcrunch-mobility-rivian-s-big-autonomy-bet-is-starting-to-pay-off-t.png",
+      "metadata_file": "output/2026-12-14/techcrunch-mobility-rivian-s-big-autonomy-bet-is-starting-to-pay-off-t.json",
+      "published_at_utc": "2026-12-14T11:04:36Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-14/the-best-apps-to-make-new-friends-right-now-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-14T00:19:32.000Z",
       "buffer_mode": "customScheduled",
