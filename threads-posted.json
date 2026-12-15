@@ -123296,6 +123296,25 @@
       "metadata_file": "output/2026-12-14/xbox-walks-back-profanity-suspensions-over-gta-6-achievement.json",
       "published_at_utc": "2026-12-14T11:05:06Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-15/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-h.png": {
+      "buffer_due_at_utc": "2026-12-15T08:25:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b20f9579694cc3366273af9",
+      "caption_file": "output/2026-12-15/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-h.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-15T08:25:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b20f9579694cc3366273af9",
+          "published_at_utc": "2026-12-15T08:24:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-15/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-h.png",
+      "metadata_file": "output/2026-12-15/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-h.json",
+      "published_at_utc": "2026-12-15T08:24:55Z",
+      "publisher": "buffer_threads"
     }
   }
 }
