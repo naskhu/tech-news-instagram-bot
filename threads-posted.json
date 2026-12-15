@@ -123373,12 +123373,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-15/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-tech.png": {
-      "buffer_due_at_utc": "2026-12-15T09:22:24.000Z",
+      "buffer_due_at_utc": "2026-12-15T09:24:24.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b20f9799dc145034dad5ec0",
+      "buffer_post_id": "6b20f97f22004fc1aaa54ccc",
       "caption_file": "output/2026-12-15/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-tech.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-15T09:24:24.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b20f97f22004fc1aaa54ccc",
+          "published_at_utc": "2026-12-15T08:25:35Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-15T09:22:24.000Z",
           "buffer_mode": "customScheduled",
@@ -123388,7 +123394,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-15/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-tech.png",
       "metadata_file": "output/2026-12-15/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-tech.json",
-      "published_at_utc": "2026-12-15T08:25:29Z",
+      "published_at_utc": "2026-12-15T08:25:35Z",
       "publisher": "buffer_threads"
     }
   }
