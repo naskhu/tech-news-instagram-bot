@@ -123323,12 +123323,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-15/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-15T08:44:34.000Z",
+      "buffer_due_at_utc": "2026-12-15T08:46:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b20f9639694cc3366274427",
+      "buffer_post_id": "6b20f9689500d710273efc42",
       "caption_file": "output/2026-12-15/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-15T08:46:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b20f9689500d710273efc42",
+          "published_at_utc": "2026-12-15T08:25:12Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-15T08:44:34.000Z",
           "buffer_mode": "customScheduled",
@@ -123338,7 +123344,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-15/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-techcrunch.png",
       "metadata_file": "output/2026-12-15/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-techcrunch.json",
-      "published_at_utc": "2026-12-15T08:25:07Z",
+      "published_at_utc": "2026-12-15T08:25:12Z",
       "publisher": "buffer_threads"
     }
   }
