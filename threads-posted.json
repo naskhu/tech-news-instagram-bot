@@ -123546,6 +123546,25 @@
       "metadata_file": "output/2026-12-16/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-fo.json",
       "published_at_utc": "2026-12-16T04:00:15Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-16/vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggish-as-it-gr.png": {
+      "buffer_due_at_utc": "2026-12-16T16:02:00.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b22a89772cf7f0e376b46c9",
+      "caption_file": "output/2026-12-16/vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggish-as-it-gr.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-16T16:02:00.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b22a89772cf7f0e376b46c9",
+          "published_at_utc": "2026-12-16T15:04:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-16/vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggish-as-it-gr.png",
+      "metadata_file": "output/2026-12-16/vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggish-as-it-gr.json",
+      "published_at_utc": "2026-12-16T15:04:55Z",
+      "publisher": "buffer_threads"
     }
   }
 }
