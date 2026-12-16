@@ -123396,6 +123396,25 @@
       "metadata_file": "output/2026-12-15/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-tech.json",
       "published_at_utc": "2026-12-15T08:25:35Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-16/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cy.png": {
+      "buffer_due_at_utc": "2026-12-16T04:00:14.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b220ca239263067903d616b",
+      "caption_file": "output/2026-12-16/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cy.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-16T04:00:14.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b220ca239263067903d616b",
+          "published_at_utc": "2026-12-16T03:59:30Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-16/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cy.png",
+      "metadata_file": "output/2026-12-16/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cy.json",
+      "published_at_utc": "2026-12-16T03:59:30Z",
+      "publisher": "buffer_threads"
     }
   }
 }
