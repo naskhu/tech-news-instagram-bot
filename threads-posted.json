@@ -123571,6 +123571,25 @@
       "metadata_file": "output/2026-12-16/vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggish-as-it-gr.json",
       "published_at_utc": "2026-12-16T15:05:01Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-17/google-launches-titanium-its-first-dedicated-frontier-cyber-model-tech.png": {
+      "buffer_due_at_utc": "2026-12-16T22:38:47.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2312cb9d055cc19da6c853",
+      "caption_file": "output/2026-12-17/google-launches-titanium-its-first-dedicated-frontier-cyber-model-tech.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-16T22:38:47.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2312cb9d055cc19da6c853",
+          "published_at_utc": "2026-12-16T22:38:03Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-17/google-launches-titanium-its-first-dedicated-frontier-cyber-model-tech.png",
+      "metadata_file": "output/2026-12-17/google-launches-titanium-its-first-dedicated-frontier-cyber-model-tech.json",
+      "published_at_utc": "2026-12-16T22:38:03Z",
+      "publisher": "buffer_threads"
     }
   }
 }
