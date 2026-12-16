@@ -123446,6 +123446,25 @@
       "metadata_file": "output/2026-12-16/cash-cow-halter-s-smart-collars-now-have-it-valued-at-5-3b-techcrunch.json",
       "published_at_utc": "2026-12-16T03:59:48Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-16/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.png": {
+      "buffer_due_at_utc": "2026-12-16T04:38:04.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b220cbb15fab30c3c540654",
+      "caption_file": "output/2026-12-16/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-16T04:38:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b220cbb15fab30c3c540654",
+          "published_at_utc": "2026-12-16T03:59:55Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-16/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.png",
+      "metadata_file": "output/2026-12-16/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.json",
+      "published_at_utc": "2026-12-16T03:59:55Z",
+      "publisher": "buffer_threads"
     }
   }
 }
