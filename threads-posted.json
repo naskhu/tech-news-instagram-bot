@@ -123673,12 +123673,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/how-higgsfield-built-a-fast-growing-business-around-ai-video-techcrunc.png": {
-      "buffer_due_at_utc": "2026-12-17T09:12:31.000Z",
+      "buffer_due_at_utc": "2026-12-17T09:14:31.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b23a753965f1ed12f22c861",
+      "buffer_post_id": "6b23a75955f1532d230b68f6",
       "caption_file": "output/2026-12-17/how-higgsfield-built-a-fast-growing-business-around-ai-video-techcrunc.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-17T09:14:31.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b23a75955f1532d230b68f6",
+          "published_at_utc": "2026-12-17T09:11:53Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-17T09:12:31.000Z",
           "buffer_mode": "customScheduled",
@@ -123688,7 +123694,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-17/how-higgsfield-built-a-fast-growing-business-around-ai-video-techcrunc.png",
       "metadata_file": "output/2026-12-17/how-higgsfield-built-a-fast-growing-business-around-ai-video-techcrunc.json",
-      "published_at_utc": "2026-12-17T09:11:47Z",
+      "published_at_utc": "2026-12-17T09:11:53Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/meta-s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slo.png": {
