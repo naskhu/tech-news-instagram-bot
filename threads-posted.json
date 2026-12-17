@@ -123823,12 +123823,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-device.png": {
-      "buffer_due_at_utc": "2026-12-17T16:32:42.000Z",
+      "buffer_due_at_utc": "2026-12-17T16:34:42.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2405b943faec031b7b8311",
+      "buffer_post_id": "6b2405bf587a3358294a54fb",
       "caption_file": "output/2026-12-17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-device.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-17T16:34:42.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2405bf587a3358294a54fb",
+          "published_at_utc": "2026-12-17T15:54:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-17T16:32:42.000Z",
           "buffer_mode": "customScheduled",
@@ -123838,7 +123844,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-device.png",
       "metadata_file": "output/2026-12-17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-device.json",
-      "published_at_utc": "2026-12-17T15:54:34Z",
+      "published_at_utc": "2026-12-17T15:54:39Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/state-ags-say-they-don-t-need-new-laws-to-rein-in-frontier-ai-techcrun.png": {
