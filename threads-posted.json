@@ -123998,12 +123998,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-laws.png": {
-      "buffer_due_at_utc": "2026-12-17T23:44:34.000Z",
+      "buffer_due_at_utc": "2026-12-17T23:46:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2473b6c0c7ba1de162a54a",
+      "buffer_post_id": "6b2473bd51188606e6fdcb17",
       "caption_file": "output/2026-12-18/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-laws.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-17T23:46:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2473bd51188606e6fdcb17",
+          "published_at_utc": "2026-12-17T23:43:57Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-17T23:44:34.000Z",
           "buffer_mode": "customScheduled",
@@ -124013,7 +124019,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-laws.png",
       "metadata_file": "output/2026-12-18/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-laws.json",
-      "published_at_utc": "2026-12-17T23:43:50Z",
+      "published_at_utc": "2026-12-17T23:43:57Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-int.png": {
