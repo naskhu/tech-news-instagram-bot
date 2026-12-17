@@ -124048,12 +124048,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/mercor-acknowledges-customers-paused-projects-after-security-incident-.png": {
-      "buffer_due_at_utc": "2026-12-18T00:03:29.000Z",
+      "buffer_due_at_utc": "2026-12-18T00:05:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2473c4c0c7ba1de162a7ef",
+      "buffer_post_id": "6b2473c9c0c7ba1de162a7f3",
       "caption_file": "output/2026-12-18/mercor-acknowledges-customers-paused-projects-after-security-incident-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T00:05:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2473c9c0c7ba1de162a7f3",
+          "published_at_utc": "2026-12-17T23:44:09Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T00:03:29.000Z",
           "buffer_mode": "customScheduled",
@@ -124063,7 +124069,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/mercor-acknowledges-customers-paused-projects-after-security-incident-.png",
       "metadata_file": "output/2026-12-18/mercor-acknowledges-customers-paused-projects-after-security-incident-.json",
-      "published_at_utc": "2026-12-17T23:44:04Z",
+      "published_at_utc": "2026-12-17T23:44:09Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/mistral-takes-aim-at-china-s-open-ai-dominance-with-two-new-models-tec.png": {
