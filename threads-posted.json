@@ -123748,12 +123748,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/muse-arrives-on-meta-ai-glasses-in-the-us-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-17T09:31:26.000Z",
+      "buffer_due_at_utc": "2026-12-17T09:33:26.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b23a75f55f1532d230b6974",
+      "buffer_post_id": "6b23a76539e4a5cb3fde231a",
       "caption_file": "output/2026-12-17/muse-arrives-on-meta-ai-glasses-in-the-us-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-17T09:33:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b23a76539e4a5cb3fde231a",
+          "published_at_utc": "2026-12-17T09:12:05Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-17T09:31:26.000Z",
           "buffer_mode": "customScheduled",
@@ -123763,7 +123769,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-17/muse-arrives-on-meta-ai-glasses-in-the-us-techcrunch.png",
       "metadata_file": "output/2026-12-17/muse-arrives-on-meta-ai-glasses-in-the-us-techcrunch.json",
-      "published_at_utc": "2026-12-17T09:11:59Z",
+      "published_at_utc": "2026-12-17T09:12:05Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-17/state-ags-say-they-don-t-need-new-laws-to-rein-in-frontier-ai-techcrun.png": {
