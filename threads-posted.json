@@ -124022,6 +124022,25 @@
       "published_at_utc": "2026-12-17T23:43:57Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-18/india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite-techcru.png": {
+      "buffer_due_at_utc": "2026-12-18T02:47:56.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b249eaffe56bf747ce2afe0",
+      "caption_file": "output/2026-12-18/india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite-techcru.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-18T02:47:56.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b249eaffe56bf747ce2afe0",
+          "published_at_utc": "2026-12-18T02:47:11Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite-techcru.png",
+      "metadata_file": "output/2026-12-18/india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite-techcru.json",
+      "published_at_utc": "2026-12-18T02:47:11Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-18/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-int.png": {
       "buffer_due_at_utc": "2026-12-17T20:39:05.000Z",
       "buffer_mode": "customScheduled",
