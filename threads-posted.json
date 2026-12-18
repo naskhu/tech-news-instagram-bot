@@ -124048,12 +124048,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-18T03:06:51.000Z",
+      "buffer_due_at_utc": "2026-12-18T03:08:51.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b249ebbc0c7ba1de170d33f",
+      "buffer_post_id": "6b249ec19ad967ec1ee8d5ce",
       "caption_file": "output/2026-12-18/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T03:08:51.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b249ec19ad967ec1ee8d5ce",
+          "published_at_utc": "2026-12-18T02:47:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T03:06:51.000Z",
           "buffer_mode": "customScheduled",
@@ -124063,7 +124069,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-techcrunch.png",
       "metadata_file": "output/2026-12-18/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-techcrunch.json",
-      "published_at_utc": "2026-12-18T02:47:23Z",
+      "published_at_utc": "2026-12-18T02:47:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-int.png": {
