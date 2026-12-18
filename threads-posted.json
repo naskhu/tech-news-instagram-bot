@@ -124522,6 +124522,25 @@
       "published_at_utc": "2026-12-18T20:20:19Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-19/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-accel.png": {
+      "buffer_due_at_utc": "2026-12-19T00:07:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b25c63b9707a6660054fc47",
+      "caption_file": "output/2026-12-19/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-accel.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T00:07:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25c63b9707a6660054fc47",
+          "published_at_utc": "2026-12-18T23:48:11Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-accel.png",
+      "metadata_file": "output/2026-12-19/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-accel.json",
+      "published_at_utc": "2026-12-18T23:48:11Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-18T20:41:53.000Z",
       "buffer_mode": "customScheduled",
