@@ -124272,6 +124272,25 @@
       "published_at_utc": "2026-12-18T09:06:38Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-18/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-fo.png": {
+      "buffer_due_at_utc": "2026-12-18T16:11:41.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2556af818e37f1e72b766f",
+      "caption_file": "output/2026-12-18/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-fo.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-18T16:11:41.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2556af818e37f1e72b766f",
+          "published_at_utc": "2026-12-18T15:52:15Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-fo.png",
+      "metadata_file": "output/2026-12-18/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-fo.json",
+      "published_at_utc": "2026-12-18T15:52:15Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-18/small-pipes-could-be-a-big-business-if-autofac-can-automate-it-techcru.png": {
       "buffer_due_at_utc": "2026-12-17T21:16:55.000Z",
       "buffer_mode": "customScheduled",
