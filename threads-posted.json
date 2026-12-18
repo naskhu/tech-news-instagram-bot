@@ -124548,12 +124548,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/techcrunch-s-2027-event-calendar-features-austin-miami-nyc-and-more-al.png": {
-      "buffer_due_at_utc": "2026-12-18T21:17:43.000Z",
+      "buffer_due_at_utc": "2026-12-18T21:19:43.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2595a1a59049041a5c350f",
+      "buffer_post_id": "6b2595a756327681b0bed4ab",
       "caption_file": "output/2026-12-19/techcrunch-s-2027-event-calendar-features-austin-miami-nyc-and-more-al.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T21:19:43.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2595a756327681b0bed4ab",
+          "published_at_utc": "2026-12-18T20:20:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T21:17:43.000Z",
           "buffer_mode": "customScheduled",
@@ -124563,7 +124569,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/techcrunch-s-2027-event-calendar-features-austin-miami-nyc-and-more-al.png",
       "metadata_file": "output/2026-12-19/techcrunch-s-2027-event-calendar-features-austin-miami-nyc-and-more-al.json",
-      "published_at_utc": "2026-12-18T20:20:49Z",
+      "published_at_utc": "2026-12-18T20:20:55Z",
       "publisher": "buffer_threads"
     }
   }
