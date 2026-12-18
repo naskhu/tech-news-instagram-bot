@@ -124598,12 +124598,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-portfolio-indi.png": {
-      "buffer_due_at_utc": "2026-12-19T00:45:29.000Z",
+      "buffer_due_at_utc": "2026-12-19T00:47:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b25c65347b676a506394330",
+      "buffer_post_id": "6b25c65947b676a50639437b",
       "caption_file": "output/2026-12-19/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-portfolio-indi.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T00:47:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25c65947b676a50639437b",
+          "published_at_utc": "2026-12-18T23:48:41Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T00:45:29.000Z",
           "buffer_mode": "customScheduled",
@@ -124613,7 +124619,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-portfolio-indi.png",
       "metadata_file": "output/2026-12-19/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-portfolio-indi.json",
-      "published_at_utc": "2026-12-18T23:48:35Z",
+      "published_at_utc": "2026-12-18T23:48:41Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/steam-won-t-allow-third-party-demo-focused-events-even-after-the-cance.png": {
