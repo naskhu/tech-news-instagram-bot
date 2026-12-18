@@ -124097,6 +124097,25 @@
       "published_at_utc": "2026-12-17T20:17:44Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-techcrunch.png": {
+      "buffer_due_at_utc": "2026-12-18T03:25:46.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b249ec751188606e60c069f",
+      "caption_file": "output/2026-12-18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-18T03:25:46.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b249ec751188606e60c069f",
+          "published_at_utc": "2026-12-18T02:47:35Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-techcrunch.png",
+      "metadata_file": "output/2026-12-18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-techcrunch.json",
+      "published_at_utc": "2026-12-18T02:47:35Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-18/mercor-acknowledges-customers-paused-projects-after-security-incident-.png": {
       "buffer_due_at_utc": "2026-12-18T00:05:29.000Z",
       "buffer_mode": "customScheduled",
