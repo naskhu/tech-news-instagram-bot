@@ -124473,12 +124473,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/advancedmd-takes-healthcare-software-used-by-65-000-providers-offline-.png": {
-      "buffer_due_at_utc": "2026-12-18T20:20:58.000Z",
+      "buffer_due_at_utc": "2026-12-18T20:22:58.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b25957dbbeddcdd5047ccc0",
+      "buffer_post_id": "6b25958356327681b0becaf6",
       "caption_file": "output/2026-12-19/advancedmd-takes-healthcare-software-used-by-65-000-providers-offline-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T20:22:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25958356327681b0becaf6",
+          "published_at_utc": "2026-12-18T20:20:19Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T20:20:58.000Z",
           "buffer_mode": "customScheduled",
@@ -124488,7 +124494,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/advancedmd-takes-healthcare-software-used-by-65-000-providers-offline-.png",
       "metadata_file": "output/2026-12-19/advancedmd-takes-healthcare-software-used-by-65-000-providers-offline-.json",
-      "published_at_utc": "2026-12-18T20:20:14Z",
+      "published_at_utc": "2026-12-18T20:20:19Z",
       "publisher": "buffer_threads"
     }
   }
