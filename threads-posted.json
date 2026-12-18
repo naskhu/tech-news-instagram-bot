@@ -124323,12 +124323,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodr.png": {
-      "buffer_due_at_utc": "2026-12-18T16:49:31.000Z",
+      "buffer_due_at_utc": "2026-12-18T16:51:31.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2556c9b0080467bdb3f4dd",
+      "buffer_post_id": "6b2556cf818e37f1e72b8017",
       "caption_file": "output/2026-12-18/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T16:51:31.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2556cf818e37f1e72b8017",
+          "published_at_utc": "2026-12-18T15:52:47Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T16:49:31.000Z",
           "buffer_mode": "customScheduled",
@@ -124338,7 +124344,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-18/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodr.png",
       "metadata_file": "output/2026-12-18/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodr.json",
-      "published_at_utc": "2026-12-18T15:52:41Z",
+      "published_at_utc": "2026-12-18T15:52:47Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-18/small-pipes-could-be-a-big-business-if-autofac-can-automate-it-techcru.png": {
