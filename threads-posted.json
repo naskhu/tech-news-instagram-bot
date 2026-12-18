@@ -124498,12 +124498,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-18T20:39:53.000Z",
+      "buffer_due_at_utc": "2026-12-18T20:41:53.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b259589bbeddcdd5047dfdb",
+      "buffer_post_id": "6b25958f56327681b0becdd5",
       "caption_file": "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-18T20:41:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25958f56327681b0becdd5",
+          "published_at_utc": "2026-12-18T20:20:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-18T20:39:53.000Z",
           "buffer_mode": "customScheduled",
@@ -124513,7 +124519,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.png",
       "metadata_file": "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.json",
-      "published_at_utc": "2026-12-18T20:20:25Z",
+      "published_at_utc": "2026-12-18T20:20:31Z",
       "publisher": "buffer_threads"
     }
   }
