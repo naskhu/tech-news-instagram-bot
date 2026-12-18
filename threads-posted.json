@@ -124548,12 +124548,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-.png": {
-      "buffer_due_at_utc": "2026-12-19T00:26:34.000Z",
+      "buffer_due_at_utc": "2026-12-19T00:28:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b25c6470f5247b3d59cdac3",
+      "buffer_post_id": "6b25c64d2b6ec5ec49484589",
       "caption_file": "output/2026-12-19/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T00:28:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25c64d2b6ec5ec49484589",
+          "published_at_utc": "2026-12-18T23:48:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T00:26:34.000Z",
           "buffer_mode": "customScheduled",
@@ -124563,7 +124569,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-.png",
       "metadata_file": "output/2026-12-19/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-.json",
-      "published_at_utc": "2026-12-18T23:48:23Z",
+      "published_at_utc": "2026-12-18T23:48:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.png": {
