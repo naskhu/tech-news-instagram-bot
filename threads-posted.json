@@ -125048,12 +125048,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp.png": {
-      "buffer_due_at_utc": "2026-12-19T22:37:43.000Z",
+      "buffer_due_at_utc": "2026-12-19T22:39:43.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2702a9425e7504c462fca7",
+      "buffer_post_id": "6b2702afba690c34a1024418",
       "caption_file": "output/2026-12-20/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T22:39:43.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2702afba690c34a1024418",
+          "published_at_utc": "2026-12-19T22:18:23Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T22:37:43.000Z",
           "buffer_mode": "customScheduled",
@@ -125063,7 +125069,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp.png",
       "metadata_file": "output/2026-12-20/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp.json",
-      "published_at_utc": "2026-12-19T22:18:17Z",
+      "published_at_utc": "2026-12-19T22:18:23Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-best-gadgets-to-make-traveling-easier-this-holiday-season-techcrun.png": {
