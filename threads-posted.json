@@ -125048,12 +125048,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.png": {
-      "buffer_due_at_utc": "2026-12-19T20:09:16.000Z",
+      "buffer_due_at_utc": "2026-12-19T20:11:16.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b26d715cdca2b4c2a3220b8",
+      "buffer_post_id": "6b26d71aba690c34a1f30d91",
       "caption_file": "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T20:11:16.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26d71aba690c34a1f30d91",
+          "published_at_utc": "2026-12-19T19:12:26Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T20:09:16.000Z",
           "buffer_mode": "customScheduled",
@@ -125063,7 +125069,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.png",
       "metadata_file": "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.json",
-      "published_at_utc": "2026-12-19T19:12:21Z",
+      "published_at_utc": "2026-12-19T19:12:26Z",
       "publisher": "buffer_threads"
     }
   }
