@@ -124772,6 +124772,25 @@
       "published_at_utc": "2026-12-18T20:20:31Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-19/our-favorite-installer-things-of-2026.png": {
+      "buffer_due_at_utc": "2026-12-19T15:51:17.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b269f033f69accb1cd1353a",
+      "caption_file": "output/2026-12-19/our-favorite-installer-things-of-2026.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T15:51:17.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b269f033f69accb1cd1353a",
+          "published_at_utc": "2026-12-19T15:13:07Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/our-favorite-installer-things-of-2026.png",
+      "metadata_file": "output/2026-12-19/our-favorite-installer-things-of-2026.json",
+      "published_at_utc": "2026-12-19T15:13:07Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-19/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-portfolio-indi.png": {
       "buffer_due_at_utc": "2026-12-19T00:47:29.000Z",
       "buffer_mode": "customScheduled",
