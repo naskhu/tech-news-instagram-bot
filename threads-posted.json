@@ -124996,6 +124996,25 @@
       "metadata_file": "output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.json",
       "published_at_utc": "2026-12-19T19:11:52Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.png": {
+      "buffer_due_at_utc": "2026-12-19T19:31:26.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b26d6fe8853afb10bdfbeff",
+      "caption_file": "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T19:31:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26d6fe8853afb10bdfbeff",
+          "published_at_utc": "2026-12-19T19:11:58Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.png",
+      "metadata_file": "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.json",
+      "published_at_utc": "2026-12-19T19:11:58Z",
+      "publisher": "buffer_threads"
     }
   }
 }
