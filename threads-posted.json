@@ -124923,12 +124923,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/the-verge-s-2026-holiday-gift-guide-for-kids.png": {
-      "buffer_due_at_utc": "2026-12-19T16:10:12.000Z",
+      "buffer_due_at_utc": "2026-12-19T16:12:12.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b269f0f3f69accb1cd135e6",
+      "buffer_post_id": "6b269f153f69accb1cd136e1",
       "caption_file": "output/2026-12-19/the-verge-s-2026-holiday-gift-guide-for-kids.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T16:12:12.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b269f153f69accb1cd136e1",
+          "published_at_utc": "2026-12-19T15:13:25Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T16:10:12.000Z",
           "buffer_mode": "customScheduled",
@@ -124938,7 +124944,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/the-verge-s-2026-holiday-gift-guide-for-kids.png",
       "metadata_file": "output/2026-12-19/the-verge-s-2026-holiday-gift-guide-for-kids.json",
-      "published_at_utc": "2026-12-19T15:13:19Z",
+      "published_at_utc": "2026-12-19T15:13:25Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/what-colossal-didn-t-say-about-its-dire-wolves-techcrunch.png": {
