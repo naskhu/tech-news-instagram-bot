@@ -124647,6 +124647,25 @@
       "published_at_utc": "2026-12-18T23:48:29Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-19/linux-app-support-fixes-one-of-the-googlebooks-biggest-problems.png": {
+      "buffer_due_at_utc": "2026-12-19T10:18:33.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b26510587352906be145c63",
+      "caption_file": "output/2026-12-19/linux-app-support-fixes-one-of-the-googlebooks-biggest-problems.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T10:18:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26510587352906be145c63",
+          "published_at_utc": "2026-12-19T09:40:22Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/linux-app-support-fixes-one-of-the-googlebooks-biggest-problems.png",
+      "metadata_file": "output/2026-12-19/linux-app-support-fixes-one-of-the-googlebooks-biggest-problems.json",
+      "published_at_utc": "2026-12-19T09:40:22Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-19/muse-is-going-to-share-your-interests-to-other-meta-apps-for-advertisi.png": {
       "buffer_due_at_utc": "2026-12-19T03:54:13.000Z",
       "buffer_mode": "customScheduled",
