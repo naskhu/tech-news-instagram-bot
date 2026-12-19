@@ -125098,12 +125098,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages.png": {
-      "buffer_due_at_utc": "2026-12-19T23:15:33.000Z",
+      "buffer_due_at_utc": "2026-12-19T23:17:33.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2702c28853afb10bee0e2d",
+      "buffer_post_id": "6b2702c7c7a6e541bdf2bb57",
       "caption_file": "output/2026-12-20/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T23:17:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2702c7c7a6e541bdf2bb57",
+          "published_at_utc": "2026-12-19T22:18:47Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T23:15:33.000Z",
           "buffer_mode": "customScheduled",
@@ -125113,7 +125119,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages.png",
       "metadata_file": "output/2026-12-20/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages.json",
-      "published_at_utc": "2026-12-19T22:18:42Z",
+      "published_at_utc": "2026-12-19T22:18:47Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-best-gadgets-to-make-traveling-easier-this-holiday-season-techcrun.png": {
