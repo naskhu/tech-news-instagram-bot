@@ -124823,12 +124823,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/the-army-soldier-accused-of-making-polymarket-bets-on-maduro-s-capture.png": {
-      "buffer_due_at_utc": "2026-12-19T10:37:28.000Z",
+      "buffer_due_at_utc": "2026-12-19T10:39:28.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b265111a35e6e409db50f1a",
+      "buffer_post_id": "6b26511626775268ff404ea5",
       "caption_file": "output/2026-12-19/the-army-soldier-accused-of-making-polymarket-bets-on-maduro-s-capture.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T10:39:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26511626775268ff404ea5",
+          "published_at_utc": "2026-12-19T09:40:38Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T10:37:28.000Z",
           "buffer_mode": "customScheduled",
@@ -124838,7 +124844,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/the-army-soldier-accused-of-making-polymarket-bets-on-maduro-s-capture.png",
       "metadata_file": "output/2026-12-19/the-army-soldier-accused-of-making-polymarket-bets-on-maduro-s-capture.json",
-      "published_at_utc": "2026-12-19T09:40:33Z",
+      "published_at_utc": "2026-12-19T09:40:38Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/what-colossal-didn-t-say-about-its-dire-wolves-techcrunch.png": {
