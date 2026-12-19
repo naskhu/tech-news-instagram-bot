@@ -124473,12 +124473,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/a-concerning-story-about-a-playstation-account-hack.png": {
-      "buffer_due_at_utc": "2026-12-19T09:40:43.000Z",
+      "buffer_due_at_utc": "2026-12-19T09:42:43.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2650ee4d1fecd24a9e56fe",
+      "buffer_post_id": "6b2650f44d1fecd24a9e5a4b",
       "caption_file": "output/2026-12-19/a-concerning-story-about-a-playstation-account-hack.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T09:42:43.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2650f44d1fecd24a9e5a4b",
+          "published_at_utc": "2026-12-19T09:40:04Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T09:40:43.000Z",
           "buffer_mode": "customScheduled",
@@ -124488,7 +124494,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/a-concerning-story-about-a-playstation-account-hack.png",
       "metadata_file": "output/2026-12-19/a-concerning-story-about-a-playstation-account-hack.json",
-      "published_at_utc": "2026-12-19T09:39:58Z",
+      "published_at_utc": "2026-12-19T09:40:04Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-apocal.png": {
