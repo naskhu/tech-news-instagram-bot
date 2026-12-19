@@ -124998,12 +124998,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.png": {
-      "buffer_due_at_utc": "2026-12-19T19:31:26.000Z",
+      "buffer_due_at_utc": "2026-12-19T19:33:26.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b26d6fe8853afb10bdfbeff",
+      "buffer_post_id": "6b26d703cdca2b4c2a321a2d",
       "caption_file": "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T19:33:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26d703cdca2b4c2a321a2d",
+          "published_at_utc": "2026-12-19T19:12:04Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T19:31:26.000Z",
           "buffer_mode": "customScheduled",
@@ -125013,7 +125019,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.png",
       "metadata_file": "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.json",
-      "published_at_utc": "2026-12-19T19:11:58Z",
+      "published_at_utc": "2026-12-19T19:12:04Z",
       "publisher": "buffer_threads"
     }
   }
