@@ -124998,12 +124998,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c.png": {
-      "buffer_due_at_utc": "2026-12-19T22:18:48.000Z",
+      "buffer_due_at_utc": "2026-12-19T22:20:48.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b27029c425e7504c462f43f",
+      "buffer_post_id": "6b2702a28853afb10bee0b02",
       "caption_file": "output/2026-12-20/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T22:20:48.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2702a28853afb10bee0b02",
+          "published_at_utc": "2026-12-19T22:18:10Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T22:18:48.000Z",
           "buffer_mode": "customScheduled",
@@ -125013,7 +125019,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c.png",
       "metadata_file": "output/2026-12-20/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c.json",
-      "published_at_utc": "2026-12-19T22:18:04Z",
+      "published_at_utc": "2026-12-19T22:18:10Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-r.png": {
