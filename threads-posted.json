@@ -124672,6 +124672,25 @@
       "published_at_utc": "2026-12-18T23:48:41Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-19/somebody-got-doom-running-on-the-muse-charm.png": {
+      "buffer_due_at_utc": "2026-12-19T04:11:08.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b25fae84d1fecd24a832326",
+      "caption_file": "output/2026-12-19/somebody-got-doom-running-on-the-muse-charm.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T04:11:08.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b25fae84d1fecd24a832326",
+          "published_at_utc": "2026-12-19T03:32:56Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/somebody-got-doom-running-on-the-muse-charm.png",
+      "metadata_file": "output/2026-12-19/somebody-got-doom-running-on-the-muse-charm.json",
+      "published_at_utc": "2026-12-19T03:32:56Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-19/steam-won-t-allow-third-party-demo-focused-events-even-after-the-cance.png": {
       "buffer_due_at_utc": "2026-12-18T21:00:48.000Z",
       "buffer_mode": "customScheduled",
