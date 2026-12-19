@@ -124971,6 +124971,25 @@
       "metadata_file": "output/2026-12-19/what-colossal-didn-t-say-about-its-dire-wolves-techcrunch.json",
       "published_at_utc": "2026-12-19T03:33:13Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.png": {
+      "buffer_due_at_utc": "2026-12-19T19:12:31.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b26d6f3544619e160b76a84",
+      "caption_file": "output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-19T19:12:31.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b26d6f3544619e160b76a84",
+          "published_at_utc": "2026-12-19T19:11:47Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.png",
+      "metadata_file": "output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.json",
+      "published_at_utc": "2026-12-19T19:11:47Z",
+      "publisher": "buffer_threads"
     }
   }
 }
