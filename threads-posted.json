@@ -124723,12 +124723,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/of-course-ai-can-t-make-gta-vi.png": {
-      "buffer_due_at_utc": "2026-12-19T15:32:22.000Z",
+      "buffer_due_at_utc": "2026-12-19T15:34:22.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b269ef7f5ecdd771cd014a2",
+      "buffer_post_id": "6b269efdf5ecdd771cd014f3",
       "caption_file": "output/2026-12-19/of-course-ai-can-t-make-gta-vi.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-19T15:34:22.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b269efdf5ecdd771cd014f3",
+          "published_at_utc": "2026-12-19T15:13:01Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-19T15:32:22.000Z",
           "buffer_mode": "customScheduled",
@@ -124738,7 +124744,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-19/of-course-ai-can-t-make-gta-vi.png",
       "metadata_file": "output/2026-12-19/of-course-ai-can-t-make-gta-vi.json",
-      "published_at_utc": "2026-12-19T15:12:55Z",
+      "published_at_utc": "2026-12-19T15:13:01Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-19/openai-adds-live-video-chat-to-chatgpt-techcrunch.png": {
