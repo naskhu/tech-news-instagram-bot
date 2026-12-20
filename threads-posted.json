@@ -125073,12 +125073,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/i-spent-months-in-strutt-s-smart-wheelchair-here-s-what-it-s-actually-.png": {
-      "buffer_due_at_utc": "2026-12-20T06:32:19.000Z",
+      "buffer_due_at_utc": "2026-12-20T06:34:19.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b277647425e7504c486d7a0",
+      "buffer_post_id": "6b27764d8853afb10b11434a",
       "caption_file": "output/2026-12-20/i-spent-months-in-strutt-s-smart-wheelchair-here-s-what-it-s-actually-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T06:34:19.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b27764d8853afb10b11434a",
+          "published_at_utc": "2026-12-20T06:31:41Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T06:32:19.000Z",
           "buffer_mode": "customScheduled",
@@ -125088,7 +125094,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/i-spent-months-in-strutt-s-smart-wheelchair-here-s-what-it-s-actually-.png",
       "metadata_file": "output/2026-12-20/i-spent-months-in-strutt-s-smart-wheelchair-here-s-what-it-s-actually-.json",
-      "published_at_utc": "2026-12-20T06:31:35Z",
+      "published_at_utc": "2026-12-20T06:31:41Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp.png": {
