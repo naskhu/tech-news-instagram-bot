@@ -125248,12 +125248,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-dune-universe-hates-ai-weapons-we-all-should.png": {
-      "buffer_due_at_utc": "2026-12-20T07:29:04.000Z",
+      "buffer_due_at_utc": "2026-12-20T07:31:04.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b277669c7a6e541bd1632f4",
+      "buffer_post_id": "6b27766fc7a6e541bd1633d5",
       "caption_file": "output/2026-12-20/the-dune-universe-hates-ai-weapons-we-all-should.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T07:31:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b27766fc7a6e541bd1633d5",
+          "published_at_utc": "2026-12-20T06:32:15Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T07:29:04.000Z",
           "buffer_mode": "customScheduled",
@@ -125263,7 +125269,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/the-dune-universe-hates-ai-weapons-we-all-should.png",
       "metadata_file": "output/2026-12-20/the-dune-universe-hates-ai-weapons-we-all-should.json",
-      "published_at_utc": "2026-12-20T06:32:10Z",
+      "published_at_utc": "2026-12-20T06:32:15Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.png": {
