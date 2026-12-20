@@ -124972,6 +124972,25 @@
       "published_at_utc": "2026-12-19T03:33:13Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-20/celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures.png": {
+      "buffer_due_at_utc": "2026-12-20T01:06:32.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2729ec425e7504c470644a",
+      "caption_file": "output/2026-12-20/celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-20T01:06:32.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2729ec425e7504c470644a",
+          "published_at_utc": "2026-12-20T01:05:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures.png",
+      "metadata_file": "output/2026-12-20/celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures.json",
+      "published_at_utc": "2026-12-20T01:05:48Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-20/chatgpt-s-skydive-voice-control-is-now-on-windows.png": {
       "buffer_due_at_utc": "2026-12-19T19:14:31.000Z",
       "buffer_mode": "customScheduled",
