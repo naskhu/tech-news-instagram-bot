@@ -125223,12 +125223,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/we-sorted-through-all-of-at-t-s-plans-to-help-you-find-the-best.png": {
-      "buffer_due_at_utc": "2026-12-20T01:44:22.000Z",
+      "buffer_due_at_utc": "2026-12-20T01:46:22.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b272a05425e7504c47068ce",
+      "buffer_post_id": "6b272a0ac7a6e541bdffa9cb",
       "caption_file": "output/2026-12-20/we-sorted-through-all-of-at-t-s-plans-to-help-you-find-the-best.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T01:46:22.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b272a0ac7a6e541bdffa9cb",
+          "published_at_utc": "2026-12-20T01:06:18Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T01:44:22.000Z",
           "buffer_mode": "customScheduled",
@@ -125238,7 +125244,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/we-sorted-through-all-of-at-t-s-plans-to-help-you-find-the-best.png",
       "metadata_file": "output/2026-12-20/we-sorted-through-all-of-at-t-s-plans-to-help-you-find-the-best.json",
-      "published_at_utc": "2026-12-20T01:06:13Z",
+      "published_at_utc": "2026-12-20T01:06:18Z",
       "publisher": "buffer_threads"
     }
   }
