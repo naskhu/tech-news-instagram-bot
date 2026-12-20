@@ -125609,6 +125609,25 @@
       "metadata_file": "output/2026-12-21/the-underrated-pleasures-of-an-internet-radio-techcrunch.json",
       "published_at_utc": "2026-12-20T20:50:20Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-21/the-us-has-a-poop-problem-and-congress-just-made-it-worse.png": {
+      "buffer_due_at_utc": "2026-12-20T21:28:36.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b283f921ade8fa540c199fa",
+      "caption_file": "output/2026-12-21/the-us-has-a-poop-problem-and-congress-just-made-it-worse.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-20T21:28:36.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b283f921ade8fa540c199fa",
+          "published_at_utc": "2026-12-20T20:50:26Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/the-us-has-a-poop-problem-and-congress-just-made-it-worse.png",
+      "metadata_file": "output/2026-12-21/the-us-has-a-poop-problem-and-congress-just-made-it-worse.json",
+      "published_at_utc": "2026-12-20T20:50:26Z",
+      "publisher": "buffer_threads"
     }
   }
 }
