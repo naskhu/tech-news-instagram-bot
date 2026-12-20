@@ -125198,12 +125198,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-best-sonos-deals-2026-30-off-soundbars-and-speakers.png": {
-      "buffer_due_at_utc": "2026-12-20T06:51:14.000Z",
+      "buffer_due_at_utc": "2026-12-20T06:53:14.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2776538853afb10b114b88",
+      "buffer_post_id": "6b277658544619e160ea55e7",
       "caption_file": "output/2026-12-20/the-best-sonos-deals-2026-30-off-soundbars-and-speakers.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T06:53:14.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b277658544619e160ea55e7",
+          "published_at_utc": "2026-12-20T06:31:52Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T06:51:14.000Z",
           "buffer_mode": "customScheduled",
@@ -125213,7 +125219,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/the-best-sonos-deals-2026-30-off-soundbars-and-speakers.png",
       "metadata_file": "output/2026-12-20/the-best-sonos-deals-2026-30-off-soundbars-and-speakers.json",
-      "published_at_utc": "2026-12-20T06:31:47Z",
+      "published_at_utc": "2026-12-20T06:31:52Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.png": {
