@@ -125561,12 +125561,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/adobe-isn-t-unique-they-re-just-the-worst-everything-else-is-getting-b.png": {
-      "buffer_due_at_utc": "2026-12-20T20:50:46.000Z",
+      "buffer_due_at_utc": "2026-12-20T20:52:46.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b283f7a544619e16038f22a",
+      "buffer_post_id": "6b283f80e5e3a1422b26ed39",
       "caption_file": "output/2026-12-21/adobe-isn-t-unique-they-re-just-the-worst-everything-else-is-getting-b.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T20:52:46.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b283f80e5e3a1422b26ed39",
+          "published_at_utc": "2026-12-20T20:50:08Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T20:50:46.000Z",
           "buffer_mode": "customScheduled",
@@ -125576,7 +125582,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/adobe-isn-t-unique-they-re-just-the-worst-everything-else-is-getting-b.png",
       "metadata_file": "output/2026-12-21/adobe-isn-t-unique-they-re-just-the-worst-everything-else-is-getting-b.json",
-      "published_at_utc": "2026-12-20T20:50:02Z",
+      "published_at_utc": "2026-12-20T20:50:08Z",
       "publisher": "buffer_threads"
     }
   }
