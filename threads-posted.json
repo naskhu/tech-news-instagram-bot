@@ -124974,10 +124974,15 @@
     },
     "output/2026-12-20/a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-ow.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b2812ca78d95f3ab204d598",
+      "buffer_post_id": "6b2812d9c7a6e541bd5177bb",
       "caption_file": "output/2026-12-20/a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-ow.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b2812d9c7a6e541bd5177bb",
+          "published_at_utc": "2026-12-20T17:39:47Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b2812ca78d95f3ab204d598",
@@ -124986,7 +124991,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-ow.png",
       "metadata_file": "output/2026-12-20/a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-ow.json",
-      "published_at_utc": "2026-12-20T17:39:31Z",
+      "published_at_utc": "2026-12-20T17:39:47Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures.png": {
