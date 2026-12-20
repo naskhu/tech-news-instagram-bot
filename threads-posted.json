@@ -125423,12 +125423,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/what-drove-2026-s-extraordinary-heat-and-storms-el-ni-o-is-only-part-o.png": {
-      "buffer_due_at_utc": "2026-12-20T13:51:06.000Z",
+      "buffer_due_at_utc": "2026-12-20T13:53:06.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b27cff4544619e1600ad1c6",
+      "buffer_post_id": "6b27cffa425e7504c4a66598",
       "caption_file": "output/2026-12-20/what-drove-2026-s-extraordinary-heat-and-storms-el-ni-o-is-only-part-o.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T13:53:06.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b27cffa425e7504c4a66598",
+          "published_at_utc": "2026-12-20T12:54:18Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T13:51:06.000Z",
           "buffer_mode": "customScheduled",
@@ -125438,7 +125444,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/what-drove-2026-s-extraordinary-heat-and-storms-el-ni-o-is-only-part-o.png",
       "metadata_file": "output/2026-12-20/what-drove-2026-s-extraordinary-heat-and-storms-el-ni-o-is-only-part-o.json",
-      "published_at_utc": "2026-12-20T12:54:12Z",
+      "published_at_utc": "2026-12-20T12:54:18Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness.png": {
