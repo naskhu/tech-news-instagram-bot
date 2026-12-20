@@ -125348,12 +125348,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/this-screen-free-digital-camera-makes-it-painless-to-print-photos.png": {
-      "buffer_due_at_utc": "2026-12-20T13:32:11.000Z",
+      "buffer_due_at_utc": "2026-12-20T13:34:11.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b27cfe9ba690c34a1471f94",
+      "buffer_post_id": "6b27cfee425e7504c4a663c4",
       "caption_file": "output/2026-12-20/this-screen-free-digital-camera-makes-it-painless-to-print-photos.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T13:34:11.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b27cfee425e7504c4a663c4",
+          "published_at_utc": "2026-12-20T12:54:06Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T13:32:11.000Z",
           "buffer_mode": "customScheduled",
@@ -125363,7 +125369,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/this-screen-free-digital-camera-makes-it-painless-to-print-photos.png",
       "metadata_file": "output/2026-12-20/this-screen-free-digital-camera-makes-it-painless-to-print-photos.json",
-      "published_at_utc": "2026-12-20T12:54:01Z",
+      "published_at_utc": "2026-12-20T12:54:06Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas.png": {
