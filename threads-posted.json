@@ -125221,10 +125221,15 @@
     },
     "output/2026-12-20/sonos-original-ace-headphones-are-a-great-buy-at-120-off.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b2812e9c7a6e541bd517b3e",
+      "buffer_post_id": "6b2812f978d95f3ab204e452",
       "caption_file": "output/2026-12-20/sonos-original-ace-headphones-are-a-great-buy-at-120-off.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b2812f978d95f3ab204e452",
+          "published_at_utc": "2026-12-20T17:40:19Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b2812e9c7a6e541bd517b3e",
@@ -125233,7 +125238,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/sonos-original-ace-headphones-are-a-great-buy-at-120-off.png",
       "metadata_file": "output/2026-12-20/sonos-original-ace-headphones-are-a-great-buy-at-120-off.json",
-      "published_at_utc": "2026-12-20T17:40:03Z",
+      "published_at_utc": "2026-12-20T17:40:19Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-20/the-best-at-t-iphone-deals-trade-ins-plans-and-iphone-models.png": {
