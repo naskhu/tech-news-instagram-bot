@@ -125222,6 +125222,25 @@
       "published_at_utc": "2026-12-20T06:31:52Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-20/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something.png": {
+      "buffer_due_at_utc": "2026-12-20T07:10:09.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b27765ecdca2b4c2a65921a",
+      "caption_file": "output/2026-12-20/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-20T07:10:09.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b27765ecdca2b4c2a65921a",
+          "published_at_utc": "2026-12-20T06:31:58Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-20/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something.png",
+      "metadata_file": "output/2026-12-20/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something.json",
+      "published_at_utc": "2026-12-20T06:31:58Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-20/the-xteink-x4-classic-is-a-great-mini-reader-but-it-s-not-really-distr.png": {
       "buffer_due_at_utc": "2026-12-19T20:11:16.000Z",
       "buffer_mode": "customScheduled",
