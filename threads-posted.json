@@ -125636,12 +125636,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/the-us-is-supercharging-car-dependency.png": {
-      "buffer_due_at_utc": "2026-12-20T21:47:31.000Z",
+      "buffer_due_at_utc": "2026-12-20T21:49:31.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b283f9e544619e16038ffd5",
+      "buffer_post_id": "6b283fa4e5e3a1422b26f351",
       "caption_file": "output/2026-12-21/the-us-is-supercharging-car-dependency.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-20T21:49:31.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b283fa4e5e3a1422b26f351",
+          "published_at_utc": "2026-12-20T20:50:44Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-20T21:47:31.000Z",
           "buffer_mode": "customScheduled",
@@ -125651,7 +125657,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/the-us-is-supercharging-car-dependency.png",
       "metadata_file": "output/2026-12-21/the-us-is-supercharging-car-dependency.json",
-      "published_at_utc": "2026-12-20T20:50:38Z",
+      "published_at_utc": "2026-12-20T20:50:44Z",
       "publisher": "buffer_threads"
     }
   }
