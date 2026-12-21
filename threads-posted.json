@@ -125984,6 +125984,25 @@
       "metadata_file": "output/2026-12-22/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade.json",
       "published_at_utc": "2026-12-21T22:00:32Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-22/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-.png": {
+      "buffer_due_at_utc": "2026-12-21T22:20:04.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b29a187df84f6ddc5e665bd",
+      "caption_file": "output/2026-12-22/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-21T22:20:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b29a187df84f6ddc5e665bd",
+          "published_at_utc": "2026-12-21T22:00:39Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-.png",
+      "metadata_file": "output/2026-12-22/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-.json",
+      "published_at_utc": "2026-12-21T22:00:39Z",
+      "publisher": "buffer_threads"
     }
   }
 }
