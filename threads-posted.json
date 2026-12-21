@@ -125886,12 +125886,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/we-re-getting-a-halo-movie-and-warcraft-tv-series.png": {
-      "buffer_due_at_utc": "2026-12-21T14:22:26.000Z",
+      "buffer_due_at_utc": "2026-12-21T14:24:26.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2931932ace854902e382a4",
+      "buffer_post_id": "6b2931992ace854902e38945",
       "caption_file": "output/2026-12-21/we-re-getting-a-halo-movie-and-warcraft-tv-series.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T14:24:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2931992ace854902e38945",
+          "published_at_utc": "2026-12-21T14:03:05Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T14:22:26.000Z",
           "buffer_mode": "customScheduled",
@@ -125901,7 +125907,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/we-re-getting-a-halo-movie-and-warcraft-tv-series.png",
       "metadata_file": "output/2026-12-21/we-re-getting-a-halo-movie-and-warcraft-tv-series.json",
-      "published_at_utc": "2026-12-21T14:02:59Z",
+      "published_at_utc": "2026-12-21T14:03:05Z",
       "publisher": "buffer_threads"
     }
   }
