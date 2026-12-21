@@ -125586,12 +125586,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/dune-director-says-there-s-no-ai-in-the-film-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-21T00:10:06.000Z",
+      "buffer_due_at_utc": "2026-12-21T00:12:06.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b286e32544619e16049f57f",
+      "buffer_post_id": "6b286e390a2e7b2b42a88b07",
       "caption_file": "output/2026-12-21/dune-director-says-there-s-no-ai-in-the-film-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T00:12:06.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b286e390a2e7b2b42a88b07",
+          "published_at_utc": "2026-12-21T00:09:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T00:10:06.000Z",
           "buffer_mode": "customScheduled",
@@ -125601,7 +125607,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/dune-director-says-there-s-no-ai-in-the-film-techcrunch.png",
       "metadata_file": "output/2026-12-21/dune-director-says-there-s-no-ai-in-the-film-techcrunch.json",
-      "published_at_utc": "2026-12-21T00:09:23Z",
+      "published_at_utc": "2026-12-21T00:09:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/the-underrated-pleasures-of-an-internet-radio-techcrunch.png": {
