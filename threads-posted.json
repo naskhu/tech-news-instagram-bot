@@ -125611,12 +125611,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.png": {
-      "buffer_due_at_utc": "2026-12-21T00:29:01.000Z",
+      "buffer_due_at_utc": "2026-12-21T00:31:01.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b286e3f69ca630ae25e4985",
+      "buffer_post_id": "6b286e46544619e16049f98e",
       "caption_file": "output/2026-12-21/i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T00:31:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b286e46544619e16049f98e",
+          "published_at_utc": "2026-12-21T00:09:42Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T00:29:01.000Z",
           "buffer_mode": "customScheduled",
@@ -125626,7 +125632,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.png",
       "metadata_file": "output/2026-12-21/i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.json",
-      "published_at_utc": "2026-12-21T00:09:35Z",
+      "published_at_utc": "2026-12-21T00:09:42Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/the-underrated-pleasures-of-an-internet-radio-techcrunch.png": {
