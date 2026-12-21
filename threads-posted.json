@@ -125586,12 +125586,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/best-cheap-vpns-for-2026-cnet.png": {
-      "buffer_due_at_utc": "2026-12-21T05:51:46.000Z",
+      "buffer_due_at_utc": "2026-12-21T05:53:46.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b28be46f2c012c1b7a90dc9",
+      "buffer_post_id": "6b28be4b544619e160633281",
       "caption_file": "output/2026-12-21/best-cheap-vpns-for-2026-cnet.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T05:53:46.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b28be4b544619e160633281",
+          "published_at_utc": "2026-12-21T05:51:08Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T05:51:46.000Z",
           "buffer_mode": "customScheduled",
@@ -125601,7 +125607,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/best-cheap-vpns-for-2026-cnet.png",
       "metadata_file": "output/2026-12-21/best-cheap-vpns-for-2026-cnet.json",
-      "published_at_utc": "2026-12-21T05:51:02Z",
+      "published_at_utc": "2026-12-21T05:51:08Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/dune-director-says-there-s-no-ai-in-the-film-techcrunch.png": {
