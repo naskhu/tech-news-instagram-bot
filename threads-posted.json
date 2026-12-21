@@ -126034,6 +126034,25 @@
       "metadata_file": "output/2026-12-22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros.json",
       "published_at_utc": "2026-12-21T22:01:03Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-22/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-d.png": {
+      "buffer_due_at_utc": "2026-12-21T22:57:54.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b29a1a5ea0c81de375a48be",
+      "caption_file": "output/2026-12-22/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-d.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-21T22:57:54.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b29a1a5ea0c81de375a48be",
+          "published_at_utc": "2026-12-21T22:01:10Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-d.png",
+      "metadata_file": "output/2026-12-22/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-d.json",
+      "published_at_utc": "2026-12-21T22:01:10Z",
+      "publisher": "buffer_threads"
     }
   }
 }
