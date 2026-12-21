@@ -125936,12 +125936,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.png": {
-      "buffer_due_at_utc": "2026-12-21T15:00:16.000Z",
+      "buffer_due_at_utc": "2026-12-21T15:02:16.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2931ad644a6394c9875532",
+      "buffer_post_id": "6b2931b36368d5709289d184",
       "caption_file": "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T15:02:16.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2931b36368d5709289d184",
+          "published_at_utc": "2026-12-21T14:03:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T15:00:16.000Z",
           "buffer_mode": "customScheduled",
@@ -125951,7 +125957,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.png",
       "metadata_file": "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.json",
-      "published_at_utc": "2026-12-21T14:03:25Z",
+      "published_at_utc": "2026-12-21T14:03:31Z",
       "publisher": "buffer_threads"
     }
   }
