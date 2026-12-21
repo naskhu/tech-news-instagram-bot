@@ -125686,12 +125686,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-a.png": {
-      "buffer_due_at_utc": "2026-12-21T06:29:36.000Z",
+      "buffer_due_at_utc": "2026-12-21T06:31:36.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b28be5d1ade8fa540eafccb",
+      "buffer_post_id": "6b28be631ade8fa540eb0145",
       "caption_file": "output/2026-12-21/openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-a.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-21T06:31:36.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b28be631ade8fa540eb0145",
+          "published_at_utc": "2026-12-21T05:51:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-21T06:29:36.000Z",
           "buffer_mode": "customScheduled",
@@ -125701,7 +125707,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-a.png",
       "metadata_file": "output/2026-12-21/openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-a.json",
-      "published_at_utc": "2026-12-21T05:51:25Z",
+      "published_at_utc": "2026-12-21T05:51:31Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-21/the-best-aer-deals-2026-15-off-travel-backpacks-slings-and-more.png": {
