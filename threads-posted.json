@@ -125934,6 +125934,25 @@
       "metadata_file": "output/2026-12-21/when-we-look-at-ai-all-we-see-is-ourselves.json",
       "published_at_utc": "2026-12-21T14:03:19Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.png": {
+      "buffer_due_at_utc": "2026-12-21T15:00:16.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2931ad644a6394c9875532",
+      "caption_file": "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-21T15:00:16.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2931ad644a6394c9875532",
+          "published_at_utc": "2026-12-21T14:03:25Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.png",
+      "metadata_file": "output/2026-12-21/xbox-and-playstation-both-get-to-keep-their-tariff-refunds.json",
+      "published_at_utc": "2026-12-21T14:03:25Z",
+      "publisher": "buffer_threads"
     }
   }
 }
