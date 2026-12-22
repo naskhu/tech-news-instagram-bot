@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-22T17:25:55.035157+00:00",
+  "run_utc": "2026-12-22T22:25:38.858617+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-21T17:25:55.035302+00:00",
-  "eligible_story_count": 283,
+  "cutoff_utc": "2026-12-21T22:25:38.858746+00:00",
+  "eligible_story_count": 272,
   "sources": [
     {
       "source": "TechCrunch",
@@ -27,9 +27,9 @@
       "rss_candidates": 20,
       "page_links": 27,
       "page_articles": 27,
-      "eligible_new": 6,
-      "already_processed": 19,
-      "older_than_window": 3,
+      "eligible_new": 5,
+      "already_processed": 22,
+      "older_than_window": 0,
       "metadata_errors": {}
     },
     {
@@ -83,9 +83,9 @@
       "rss_candidates": 20,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 11,
+      "eligible_new": 8,
       "already_processed": 3,
-      "older_than_window": 16,
+      "older_than_window": 19,
       "metadata_errors": {}
     },
     {
@@ -111,9 +111,9 @@
       "rss_candidates": 10,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 4,
+      "eligible_new": 3,
       "already_processed": 0,
-      "older_than_window": 29,
+      "older_than_window": 30,
       "metadata_errors": {}
     },
     {
@@ -139,9 +139,9 @@
       "rss_candidates": 19,
       "page_links": 25,
       "page_articles": 15,
-      "eligible_new": 2,
+      "eligible_new": 3,
       "already_processed": 0,
-      "older_than_window": 30,
+      "older_than_window": 29,
       "metadata_errors": {
         "no_article_metadata": 1,
         "missing_title": 9
@@ -207,8 +207,8 @@
       "page_links": 40,
       "page_articles": 40,
       "eligible_new": 21,
-      "already_processed": 1,
-      "older_than_window": 21,
+      "already_processed": 2,
+      "older_than_window": 20,
       "metadata_errors": {}
     },
     {
@@ -235,16 +235,22 @@
         {
           "url": "https://lifehacker.com/",
           "status": 200,
-          "links": 40,
+          "links": 39,
+          "error": ""
+        },
+        {
+          "url": "https://lifehacker.com/latest",
+          "status": 200,
+          "links": 1,
           "error": ""
         }
       ],
       "rss_candidates": 200,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 17,
+      "eligible_new": 11,
       "already_processed": 3,
-      "older_than_window": 97,
+      "older_than_window": 102,
       "metadata_errors": {}
     },
     {
@@ -301,12 +307,12 @@
           "error": "HTTPError:403 Client Error: Forbidden for url: https://www.theinformation.com/"
         }
       ],
-      "rss_candidates": 9,
+      "rss_candidates": 7,
       "page_links": 0,
       "page_articles": 0,
       "eligible_new": 4,
       "already_processed": 0,
-      "older_than_window": 5,
+      "older_than_window": 3,
       "metadata_errors": {}
     },
     {
@@ -333,14 +339,14 @@
         {
           "url": "https://thenextweb.com/latest",
           "status": 200,
-          "links": 11,
+          "links": 10,
           "error": ""
         }
       ],
       "rss_candidates": 10,
-      "page_links": 11,
-      "page_articles": 11,
-      "eligible_new": 11,
+      "page_links": 10,
+      "page_articles": 10,
+      "eligible_new": 10,
       "already_processed": 0,
       "older_than_window": 0,
       "metadata_errors": {}
@@ -369,24 +375,24 @@
         {
           "url": "https://www.techradar.com/news",
           "status": 200,
-          "links": 20,
+          "links": 18,
           "error": ""
         },
         {
           "url": "https://www.techradar.com/",
           "status": 200,
-          "links": 30,
+          "links": 32,
           "error": ""
         }
       ],
       "rss_candidates": 100,
       "page_links": 50,
-      "page_articles": 43,
-      "eligible_new": 50,
+      "page_articles": 44,
+      "eligible_new": 49,
       "already_processed": 0,
       "older_than_window": 38,
       "metadata_errors": {
-        "no_article_metadata": 6,
+        "no_article_metadata": 5,
         "missing_title": 1
       }
     },
@@ -423,9 +429,9 @@
       "rss_candidates": 0,
       "page_links": 19,
       "page_articles": 19,
-      "eligible_new": 9,
+      "eligible_new": 10,
       "already_processed": 0,
-      "older_than_window": 10,
+      "older_than_window": 9,
       "metadata_errors": {}
     },
     {
@@ -453,7 +459,7 @@
       "page_articles": 39,
       "eligible_new": 9,
       "already_processed": 12,
-      "older_than_window": 38,
+      "older_than_window": 40,
       "metadata_errors": {
         "no_article_metadata": 1
       }
@@ -492,12 +498,12 @@
           "error": ""
         }
       ],
-      "rss_candidates": 32,
+      "rss_candidates": 31,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 21,
+      "eligible_new": 23,
       "already_processed": 5,
-      "older_than_window": 22,
+      "older_than_window": 17,
       "metadata_errors": {}
     },
     {
@@ -556,18 +562,18 @@
         {
           "url": "https://www.bleepingcomputer.com/news/",
           "status": 200,
-          "links": 24,
+          "links": 20,
           "error": ""
         }
       ],
       "rss_candidates": 15,
-      "page_links": 24,
+      "page_links": 20,
       "page_articles": 8,
       "eligible_new": 9,
       "already_processed": 0,
-      "older_than_window": 10,
+      "older_than_window": 6,
       "metadata_errors": {
-        "http_429": 16
+        "http_429": 12
       }
     },
     {
@@ -599,9 +605,9 @@
       "rss_candidates": 97,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 28,
+      "eligible_new": 32,
       "already_processed": 0,
-      "older_than_window": 83,
+      "older_than_window": 78,
       "metadata_errors": {}
     },
     {
@@ -620,22 +626,22 @@
         {
           "url": "https://9to5google.com/",
           "status": 200,
-          "links": 29,
+          "links": 27,
           "error": ""
         },
         {
           "url": "https://9to5google.com/guides/news/",
           "status": 200,
-          "links": 11,
+          "links": 13,
           "error": ""
         }
       ],
-      "rss_candidates": 95,
+      "rss_candidates": 94,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 14,
+      "eligible_new": 11,
       "already_processed": 1,
-      "older_than_window": 95,
+      "older_than_window": 99,
       "metadata_errors": {}
     },
     {
@@ -667,9 +673,9 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 38,
-      "eligible_new": 22,
+      "eligible_new": 21,
       "already_processed": 0,
-      "older_than_window": 41,
+      "older_than_window": 42,
       "metadata_errors": {
         "no_article_metadata": 2
       }
@@ -697,9 +703,9 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 20,
+      "eligible_new": 19,
       "already_processed": 0,
-      "older_than_window": 20,
+      "older_than_window": 22,
       "metadata_errors": {}
     }
   ]
