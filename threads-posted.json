@@ -126361,12 +126361,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/ai-agents-are-asking-questions-about-their-consciousness-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-22T22:29:31.000Z",
+      "buffer_due_at_utc": "2026-12-22T22:31:31.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2af99fa30292cd8328c2a4",
+      "buffer_post_id": "6b2af9a5a30292cd8328c642",
       "caption_file": "output/2026-12-23/ai-agents-are-asking-questions-about-their-consciousness-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-22T22:31:31.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2af9a5a30292cd8328c642",
+          "published_at_utc": "2026-12-22T22:28:53Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-22T22:29:31.000Z",
           "buffer_mode": "customScheduled",
@@ -126376,7 +126382,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/ai-agents-are-asking-questions-about-their-consciousness-techcrunch.png",
       "metadata_file": "output/2026-12-23/ai-agents-are-asking-questions-about-their-consciousness-techcrunch.json",
-      "published_at_utc": "2026-12-22T22:28:47Z",
+      "published_at_utc": "2026-12-22T22:28:53Z",
       "publisher": "buffer_threads"
     }
   }
