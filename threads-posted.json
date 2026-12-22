@@ -125985,6 +125985,25 @@
       "published_at_utc": "2026-12-22T03:05:17Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-22/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills-.png": {
+      "buffer_due_at_utc": "2026-12-22T03:24:49.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b29e8f3b3fbd43a63abd518",
+      "caption_file": "output/2026-12-22/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-22T03:24:49.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b29e8f3b3fbd43a63abd518",
+          "published_at_utc": "2026-12-22T03:05:23Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills-.png",
+      "metadata_file": "output/2026-12-22/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills-.json",
+      "published_at_utc": "2026-12-22T03:05:23Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-22/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade.png": {
       "buffer_due_at_utc": "2026-12-21T22:03:09.000Z",
       "buffer_mode": "customScheduled",
