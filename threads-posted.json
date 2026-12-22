@@ -126334,6 +126334,25 @@
       "metadata_file": "output/2026-12-22/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-d.json",
       "published_at_utc": "2026-12-21T22:01:15Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london.png": {
+      "buffer_due_at_utc": "2026-12-22T18:25:54.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2ab35febb2a1830b5921de",
+      "caption_file": "output/2026-12-22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-22T18:25:54.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2ab35febb2a1830b5921de",
+          "published_at_utc": "2026-12-22T17:29:03Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london.png",
+      "metadata_file": "output/2026-12-22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london.json",
+      "published_at_utc": "2026-12-22T17:29:03Z",
+      "publisher": "buffer_threads"
     }
   }
 }
