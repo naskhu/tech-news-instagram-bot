@@ -126136,12 +126136,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-22/openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-.png": {
-      "buffer_due_at_utc": "2026-12-22T10:22:28.000Z",
+      "buffer_due_at_utc": "2026-12-22T10:24:28.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2a4ad74b93b2a1038b54c8",
+      "buffer_post_id": "6b2a4adeded70d8c381d9651",
       "caption_file": "output/2026-12-22/openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-22T10:24:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2a4adeded70d8c381d9651",
+          "published_at_utc": "2026-12-22T10:03:10Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-22T10:22:28.000Z",
           "buffer_mode": "customScheduled",
@@ -126151,7 +126157,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-.png",
       "metadata_file": "output/2026-12-22/openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-.json",
-      "published_at_utc": "2026-12-22T10:03:03Z",
+      "published_at_utc": "2026-12-22T10:03:10Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-22/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck-te.png": {
