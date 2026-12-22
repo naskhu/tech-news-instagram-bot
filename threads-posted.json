@@ -126061,12 +126061,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety-tec.png": {
-      "buffer_due_at_utc": "2026-12-22T17:48:04.000Z",
+      "buffer_due_at_utc": "2026-12-22T17:50:04.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2ab3466fe4b730c8e5f7ec",
+      "buffer_post_id": "6b2ab34c325413f17a646aac",
       "caption_file": "output/2026-12-22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety-tec.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-22T17:50:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2ab34c325413f17a646aac",
+          "published_at_utc": "2026-12-22T17:28:44Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-22T17:48:04.000Z",
           "buffer_mode": "customScheduled",
@@ -126076,7 +126082,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety-tec.png",
       "metadata_file": "output/2026-12-22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety-tec.json",
-      "published_at_utc": "2026-12-22T17:28:38Z",
+      "published_at_utc": "2026-12-22T17:28:44Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-22/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-t.png": {
