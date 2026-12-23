@@ -126811,12 +126811,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misu.png": {
-      "buffer_due_at_utc": "2026-12-23T22:28:55.000Z",
+      "buffer_due_at_utc": "2026-12-23T22:30:55.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2c42352880381f19172260",
+      "buffer_post_id": "6b2c423b0af4bcbb6265d5ea",
       "caption_file": "output/2026-12-24/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misu.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T22:30:55.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2c423b0af4bcbb6265d5ea",
+          "published_at_utc": "2026-12-23T21:50:51Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T22:28:55.000Z",
           "buffer_mode": "customScheduled",
@@ -126826,7 +126832,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misu.png",
       "metadata_file": "output/2026-12-24/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misu.json",
-      "published_at_utc": "2026-12-23T21:50:46Z",
+      "published_at_utc": "2026-12-23T21:50:51Z",
       "publisher": "buffer_threads"
     }
   }
