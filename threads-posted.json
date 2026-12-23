@@ -126585,6 +126585,25 @@
       "published_at_utc": "2026-12-22T22:29:27Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-23/steam-s-winter-sale-is-a-great-chance-to-grab-some-of-our-favorite-gam.png": {
+      "buffer_due_at_utc": "2026-12-23T10:09:45.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2b94f897ccd0c07ee4c761",
+      "caption_file": "output/2026-12-23/steam-s-winter-sale-is-a-great-chance-to-grab-some-of-our-favorite-gam.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-23T10:09:45.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b94f897ccd0c07ee4c761",
+          "published_at_utc": "2026-12-23T09:31:36Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/steam-s-winter-sale-is-a-great-chance-to-grab-some-of-our-favorite-gam.png",
+      "metadata_file": "output/2026-12-23/steam-s-winter-sale-is-a-great-chance-to-grab-some-of-our-favorite-gam.json",
+      "published_at_utc": "2026-12-23T09:31:36Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.png": {
       "buffer_due_at_utc": "2026-12-23T03:56:28.000Z",
       "buffer_mode": "customScheduled",
