@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-22T22:25:38.858617+00:00",
+  "run_utc": "2026-12-23T02:53:39.409922+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-21T22:25:38.858746+00:00",
-  "eligible_story_count": 272,
+  "cutoff_utc": "2026-12-22T02:53:39.410055+00:00",
+  "eligible_story_count": 269,
   "sources": [
     {
       "source": "TechCrunch",
@@ -27,8 +27,8 @@
       "rss_candidates": 20,
       "page_links": 27,
       "page_articles": 27,
-      "eligible_new": 5,
-      "already_processed": 22,
+      "eligible_new": 1,
+      "already_processed": 26,
       "older_than_window": 0,
       "metadata_errors": {}
     },
@@ -57,7 +57,7 @@
       "page_articles": 30,
       "eligible_new": 18,
       "already_processed": 5,
-      "older_than_window": 10,
+      "older_than_window": 9,
       "metadata_errors": {}
     },
     {
@@ -83,9 +83,9 @@
       "rss_candidates": 20,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 8,
+      "eligible_new": 10,
       "already_processed": 3,
-      "older_than_window": 19,
+      "older_than_window": 17,
       "metadata_errors": {}
     },
     {
@@ -143,8 +143,8 @@
       "already_processed": 0,
       "older_than_window": 29,
       "metadata_errors": {
-        "no_article_metadata": 1,
-        "missing_title": 9
+        "missing_title": 9,
+        "no_article_metadata": 1
       }
     },
     {
@@ -206,7 +206,7 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 21,
+      "eligible_new": 22,
       "already_processed": 2,
       "older_than_window": 20,
       "metadata_errors": {}
@@ -248,9 +248,9 @@
       "rss_candidates": 200,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 11,
+      "eligible_new": 12,
       "already_processed": 3,
-      "older_than_window": 102,
+      "older_than_window": 104,
       "metadata_errors": {}
     },
     {
@@ -307,10 +307,10 @@
           "error": "HTTPError:403 Client Error: Forbidden for url: https://www.theinformation.com/"
         }
       ],
-      "rss_candidates": 7,
+      "rss_candidates": 9,
       "page_links": 0,
       "page_articles": 0,
-      "eligible_new": 4,
+      "eligible_new": 6,
       "already_processed": 0,
       "older_than_window": 3,
       "metadata_errors": {}
@@ -390,10 +390,10 @@
       "page_articles": 44,
       "eligible_new": 49,
       "already_processed": 0,
-      "older_than_window": 38,
+      "older_than_window": 41,
       "metadata_errors": {
-        "no_article_metadata": 5,
-        "missing_title": 1
+        "missing_title": 2,
+        "no_article_metadata": 4
       }
     },
     {
@@ -429,9 +429,9 @@
       "rss_candidates": 0,
       "page_links": 19,
       "page_articles": 19,
-      "eligible_new": 10,
+      "eligible_new": 9,
       "already_processed": 0,
-      "older_than_window": 9,
+      "older_than_window": 10,
       "metadata_errors": {}
     },
     {
@@ -498,13 +498,15 @@
           "error": ""
         }
       ],
-      "rss_candidates": 31,
+      "rss_candidates": 32,
       "page_links": 40,
-      "page_articles": 40,
-      "eligible_new": 23,
-      "already_processed": 5,
-      "older_than_window": 17,
-      "metadata_errors": {}
+      "page_articles": 36,
+      "eligible_new": 20,
+      "already_processed": 3,
+      "older_than_window": 19,
+      "metadata_errors": {
+        "http_403": 4
+      }
     },
     {
       "source": "VentureBeat",
@@ -562,18 +564,18 @@
         {
           "url": "https://www.bleepingcomputer.com/news/",
           "status": 200,
-          "links": 20,
+          "links": 21,
           "error": ""
         }
       ],
       "rss_candidates": 15,
-      "page_links": 20,
+      "page_links": 21,
       "page_articles": 8,
       "eligible_new": 9,
       "already_processed": 0,
       "older_than_window": 6,
       "metadata_errors": {
-        "http_429": 12
+        "http_429": 13
       }
     },
     {
@@ -605,9 +607,9 @@
       "rss_candidates": 97,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 32,
+      "eligible_new": 34,
       "already_processed": 0,
-      "older_than_window": 78,
+      "older_than_window": 76,
       "metadata_errors": {}
     },
     {
@@ -626,13 +628,13 @@
         {
           "url": "https://9to5google.com/",
           "status": 200,
-          "links": 27,
+          "links": 26,
           "error": ""
         },
         {
           "url": "https://9to5google.com/guides/news/",
           "status": 200,
-          "links": 13,
+          "links": 14,
           "error": ""
         }
       ],
@@ -703,9 +705,9 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 19,
+      "eligible_new": 17,
       "already_processed": 0,
-      "older_than_window": 22,
+      "older_than_window": 24,
       "metadata_errors": {}
     }
   ]
