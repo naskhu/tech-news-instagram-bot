@@ -126511,12 +126511,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/jsaux-has-a-very-customizable-controller-coming-in-early-2027.png": {
-      "buffer_due_at_utc": "2026-12-23T09:50:50.000Z",
+      "buffer_due_at_utc": "2026-12-23T09:52:50.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2b94ebb205fc5c2e3231a6",
+      "buffer_post_id": "6b2b94f1b205fc5c2e3232aa",
       "caption_file": "output/2026-12-23/jsaux-has-a-very-customizable-controller-coming-in-early-2027.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T09:52:50.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b94f1b205fc5c2e3232aa",
+          "published_at_utc": "2026-12-23T09:31:29Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T09:50:50.000Z",
           "buffer_mode": "customScheduled",
@@ -126526,7 +126532,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/jsaux-has-a-very-customizable-controller-coming-in-early-2027.png",
       "metadata_file": "output/2026-12-23/jsaux-has-a-very-customizable-controller-coming-in-early-2027.json",
-      "published_at_utc": "2026-12-23T09:31:24Z",
+      "published_at_utc": "2026-12-23T09:31:29Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.png": {
