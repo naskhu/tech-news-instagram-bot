@@ -126786,12 +126786,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.png": {
-      "buffer_due_at_utc": "2026-12-23T22:10:00.000Z",
+      "buffer_due_at_utc": "2026-12-23T22:12:00.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2c422a3503cc1080cd0e06",
+      "buffer_post_id": "6b2c422f19ced2050a73395b",
       "caption_file": "output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T22:12:00.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2c422f19ced2050a73395b",
+          "published_at_utc": "2026-12-23T21:50:40Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T22:10:00.000Z",
           "buffer_mode": "customScheduled",
@@ -126801,7 +126807,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.png",
       "metadata_file": "output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.json",
-      "published_at_utc": "2026-12-23T21:50:34Z",
+      "published_at_utc": "2026-12-23T21:50:40Z",
       "publisher": "buffer_threads"
     }
   }
