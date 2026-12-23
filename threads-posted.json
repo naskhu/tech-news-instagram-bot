@@ -126586,12 +126586,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs.png": {
-      "buffer_due_at_utc": "2026-12-23T17:33:52.000Z",
+      "buffer_due_at_utc": "2026-12-23T17:35:52.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2bfd10f32c7232f9397700",
+      "buffer_post_id": "6b2bfd16f32c7232f93977df",
       "caption_file": "output/2026-12-23/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T17:35:52.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2bfd16f32c7232f93977df",
+          "published_at_utc": "2026-12-23T16:55:50Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T17:33:52.000Z",
           "buffer_mode": "customScheduled",
@@ -126601,7 +126607,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs.png",
       "metadata_file": "output/2026-12-23/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs.json",
-      "published_at_utc": "2026-12-23T16:55:44Z",
+      "published_at_utc": "2026-12-23T16:55:50Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.png": {
