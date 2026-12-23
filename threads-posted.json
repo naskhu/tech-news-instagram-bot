@@ -126486,12 +126486,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.png": {
-      "buffer_due_at_utc": "2026-12-23T03:35:33.000Z",
+      "buffer_due_at_utc": "2026-12-23T03:37:33.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2b3892c966e5f43c0174a8",
+      "buffer_post_id": "6b2b3898c966e5f43c01777b",
       "caption_file": "output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T03:37:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b3898c966e5f43c01777b",
+          "published_at_utc": "2026-12-23T02:57:28Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T03:35:33.000Z",
           "buffer_mode": "customScheduled",
@@ -126501,7 +126507,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.png",
       "metadata_file": "output/2026-12-23/mathematicians-challenge-openai-to-show-its-receipts.json",
-      "published_at_utc": "2026-12-23T02:57:22Z",
+      "published_at_utc": "2026-12-23T02:57:28Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/spacex-recovered-starship-and-its-booster-together-for-the-first-time-.png": {
