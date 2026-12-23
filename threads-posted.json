@@ -126436,12 +126436,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-featu.png": {
-      "buffer_due_at_utc": "2026-12-23T02:57:43.000Z",
+      "buffer_due_at_utc": "2026-12-23T02:59:43.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2b387ba7f3c17585b1d491",
+      "buffer_post_id": "6b2b3880e4cc67a486dea646",
       "caption_file": "output/2026-12-23/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-featu.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T02:59:43.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b3880e4cc67a486dea646",
+          "published_at_utc": "2026-12-23T02:57:04Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T02:57:43.000Z",
           "buffer_mode": "customScheduled",
@@ -126451,7 +126457,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-featu.png",
       "metadata_file": "output/2026-12-23/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-featu.json",
-      "published_at_utc": "2026-12-23T02:56:59Z",
+      "published_at_utc": "2026-12-23T02:57:04Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/spacex-recovered-starship-and-its-booster-together-for-the-first-time-.png": {
