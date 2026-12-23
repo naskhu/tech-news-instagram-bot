@@ -126636,12 +126636,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.png": {
-      "buffer_due_at_utc": "2026-12-23T10:28:40.000Z",
+      "buffer_due_at_utc": "2026-12-23T10:30:40.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2b9504bb9e79a598e21054",
+      "buffer_post_id": "6b2b950bf246ed45ed0b2e4e",
       "caption_file": "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-23T10:30:40.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b950bf246ed45ed0b2e4e",
+          "published_at_utc": "2026-12-23T09:31:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-23T10:28:40.000Z",
           "buffer_mode": "customScheduled",
@@ -126651,7 +126657,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.png",
       "metadata_file": "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.json",
-      "published_at_utc": "2026-12-23T09:31:48Z",
+      "published_at_utc": "2026-12-23T09:31:55Z",
       "publisher": "buffer_threads"
     }
   }
