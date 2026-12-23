@@ -126634,6 +126634,25 @@
       "metadata_file": "output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.json",
       "published_at_utc": "2026-12-23T02:57:39Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.png": {
+      "buffer_due_at_utc": "2026-12-23T10:28:40.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2b9504bb9e79a598e21054",
+      "caption_file": "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-23T10:28:40.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b9504bb9e79a598e21054",
+          "published_at_utc": "2026-12-23T09:31:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.png",
+      "metadata_file": "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.json",
+      "published_at_utc": "2026-12-23T09:31:48Z",
+      "publisher": "buffer_threads"
     }
   }
 }
