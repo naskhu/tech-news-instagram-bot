@@ -126759,6 +126759,25 @@
       "metadata_file": "output/2026-12-23/waymo-says-it-tripled-its-footprint-in-2026.json",
       "published_at_utc": "2026-12-23T09:31:55Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up-tec.png": {
+      "buffer_due_at_utc": "2026-12-23T21:51:05.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2c421df4651c6202b831cc",
+      "caption_file": "output/2026-12-24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up-tec.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-23T21:51:05.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2c421df4651c6202b831cc",
+          "published_at_utc": "2026-12-23T21:50:21Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up-tec.png",
+      "metadata_file": "output/2026-12-24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up-tec.json",
+      "published_at_utc": "2026-12-23T21:50:21Z",
+      "publisher": "buffer_threads"
     }
   }
 }
