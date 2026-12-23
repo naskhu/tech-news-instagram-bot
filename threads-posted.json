@@ -126534,6 +126534,25 @@
       "metadata_file": "output/2026-12-23/spacex-recovered-starship-and-its-booster-together-for-the-first-time-.json",
       "published_at_utc": "2026-12-22T22:29:27Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.png": {
+      "buffer_due_at_utc": "2026-12-23T03:54:28.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2b389e0e2d6912ecc90465",
+      "caption_file": "output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-23T03:54:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2b389e0e2d6912ecc90465",
+          "published_at_utc": "2026-12-23T02:57:34Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.png",
+      "metadata_file": "output/2026-12-23/watch-spacex-complete-its-double-catch-as-starship-successfully-return.json",
+      "published_at_utc": "2026-12-23T02:57:34Z",
+      "publisher": "buffer_threads"
     }
   }
 }
