@@ -126761,12 +126761,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/a-second-trailer-for-3-body-problem-s-new-season.png": {
-      "buffer_due_at_utc": "2026-12-24T09:01:13.000Z",
+      "buffer_due_at_utc": "2026-12-24T09:03:13.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2cdf3019ced2050aa392e8",
+      "buffer_post_id": "6b2cdf38fbf01ead730014ed",
       "caption_file": "output/2026-12-24/a-second-trailer-for-3-body-problem-s-new-season.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-24T09:03:13.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2cdf38fbf01ead730014ed",
+          "published_at_utc": "2026-12-24T09:00:40Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-24T09:01:13.000Z",
           "buffer_mode": "customScheduled",
@@ -126776,7 +126782,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/a-second-trailer-for-3-body-problem-s-new-season.png",
       "metadata_file": "output/2026-12-24/a-second-trailer-for-3-body-problem-s-new-season.json",
-      "published_at_utc": "2026-12-24T09:00:33Z",
+      "published_at_utc": "2026-12-24T09:00:40Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up-tec.png": {
