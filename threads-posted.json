@@ -126785,6 +126785,25 @@
       "published_at_utc": "2026-12-23T21:50:27Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-24/jsaux-s-chargeplate-sticks-your-steam-controller-to-your-steam-machine.png": {
+      "buffer_due_at_utc": "2026-12-24T02:13:16.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2c7f9003970872cc942e53",
+      "caption_file": "output/2026-12-24/jsaux-s-chargeplate-sticks-your-steam-controller-to-your-steam-machine.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-24T02:13:16.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2c7f9003970872cc942e53",
+          "published_at_utc": "2026-12-24T02:12:32Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/jsaux-s-chargeplate-sticks-your-steam-controller-to-your-steam-machine.png",
+      "metadata_file": "output/2026-12-24/jsaux-s-chargeplate-sticks-your-steam-controller-to-your-steam-machine.json",
+      "published_at_utc": "2026-12-24T02:12:32Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.png": {
       "buffer_due_at_utc": "2026-12-23T22:12:00.000Z",
       "buffer_mode": "customScheduled",
