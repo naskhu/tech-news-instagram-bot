@@ -126910,6 +126910,25 @@
       "published_at_utc": "2026-12-24T02:13:03Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-24/silksong-is-getting-another-free-dlc-update.png": {
+      "buffer_due_at_utc": "2026-12-24T09:20:08.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2cdf3f19ced2050aa39cb5",
+      "caption_file": "output/2026-12-24/silksong-is-getting-another-free-dlc-update.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-24T09:20:08.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2cdf3f19ced2050aa39cb5",
+          "published_at_utc": "2026-12-24T09:00:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/silksong-is-getting-another-free-dlc-update.png",
+      "metadata_file": "output/2026-12-24/silksong-is-getting-another-free-dlc-update.json",
+      "published_at_utc": "2026-12-24T09:00:48Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-24/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misu.png": {
       "buffer_due_at_utc": "2026-12-23T22:30:55.000Z",
       "buffer_mode": "customScheduled",
