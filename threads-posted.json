@@ -126810,6 +126810,25 @@
       "published_at_utc": "2026-12-24T02:12:38Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-24/meta-ai-lawsuit-quotes-employees-saying-we-are-disintermediating-websi.png": {
+      "buffer_due_at_utc": "2026-12-24T02:32:11.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2c7f9cb187c1e57c911650",
+      "caption_file": "output/2026-12-24/meta-ai-lawsuit-quotes-employees-saying-we-are-disintermediating-websi.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-24T02:32:11.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2c7f9cb187c1e57c911650",
+          "published_at_utc": "2026-12-24T02:12:44Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/meta-ai-lawsuit-quotes-employees-saying-we-are-disintermediating-websi.png",
+      "metadata_file": "output/2026-12-24/meta-ai-lawsuit-quotes-employees-saying-we-are-disintermediating-websi.json",
+      "published_at_utc": "2026-12-24T02:12:44Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-24/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr.png": {
       "buffer_due_at_utc": "2026-12-23T22:12:00.000Z",
       "buffer_mode": "customScheduled",
