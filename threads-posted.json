@@ -126911,12 +126911,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/popular-to-do-app-things-now-works-with-chatgpt-and-claude-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-24T16:27:07.000Z",
+      "buffer_due_at_utc": "2026-12-24T16:29:07.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2d434c17c09749fe050592",
+      "buffer_post_id": "6b2d435261e424a9f8a1cc34",
       "caption_file": "output/2026-12-24/popular-to-do-app-things-now-works-with-chatgpt-and-claude-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-24T16:29:07.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2d435261e424a9f8a1cc34",
+          "published_at_utc": "2026-12-24T16:07:46Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-24T16:27:07.000Z",
           "buffer_mode": "customScheduled",
@@ -126926,7 +126932,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-24/popular-to-do-app-things-now-works-with-chatgpt-and-claude-techcrunch.png",
       "metadata_file": "output/2026-12-24/popular-to-do-app-things-now-works-with-chatgpt-and-claude-techcrunch.json",
-      "published_at_utc": "2026-12-24T16:07:40Z",
+      "published_at_utc": "2026-12-24T16:07:46Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-24/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-a.png": {
