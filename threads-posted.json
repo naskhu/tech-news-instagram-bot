@@ -127234,6 +127234,25 @@
       "metadata_file": "output/2026-12-25/rabbit-r1-gets-a-rebirth-with-os3-software-overhaul.json",
       "published_at_utc": "2026-12-24T21:23:25Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-25/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-.png": {
+      "buffer_due_at_utc": "2026-12-24T22:20:27.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2d8d537d6a8c0c22964af1",
+      "caption_file": "output/2026-12-25/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-24T22:20:27.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2d8d537d6a8c0c22964af1",
+          "published_at_utc": "2026-12-24T21:23:31Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-.png",
+      "metadata_file": "output/2026-12-25/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-.json",
+      "published_at_utc": "2026-12-24T21:23:31Z",
+      "publisher": "buffer_threads"
     }
   }
 }
