@@ -127285,6 +127285,25 @@
       "published_at_utc": "2026-12-25T08:06:21Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-25/i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-very-good.png": {
+      "buffer_due_at_utc": "2026-12-25T15:50:17.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2e908d1190b2fe84a46ff3",
+      "caption_file": "output/2026-12-25/i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-very-good.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-25T15:50:17.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2e908d1190b2fe84a46ff3",
+          "published_at_utc": "2026-12-25T15:49:34Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-very-good.png",
+      "metadata_file": "output/2026-12-25/i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-very-good.json",
+      "published_at_utc": "2026-12-25T15:49:34Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-25/in-defense-of-openai-s-anti-capitalist-poet-ai-agents-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-25T02:14:10.000Z",
       "buffer_mode": "customScheduled",
