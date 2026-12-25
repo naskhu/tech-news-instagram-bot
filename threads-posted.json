@@ -127385,6 +127385,25 @@
       "published_at_utc": "2026-12-25T01:34:17Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-25/new-york-s-data-center-moratorium-has-been-extended-through-2027.png": {
+      "buffer_due_at_utc": "2026-12-25T09:03:34.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2e240eb153ef714d13e932",
+      "caption_file": "output/2026-12-25/new-york-s-data-center-moratorium-has-been-extended-through-2027.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-25T09:03:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2e240eb153ef714d13e932",
+          "published_at_utc": "2026-12-25T08:06:39Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/new-york-s-data-center-moratorium-has-been-extended-through-2027.png",
+      "metadata_file": "output/2026-12-25/new-york-s-data-center-moratorium-has-been-extended-through-2027.json",
+      "published_at_utc": "2026-12-25T08:06:39Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-25/rabbit-r1-gets-a-rebirth-with-os3-software-overhaul.png": {
       "buffer_due_at_utc": "2026-12-24T22:03:32.000Z",
       "buffer_mode": "customScheduled",
