@@ -127210,6 +127210,25 @@
       "published_at_utc": "2026-12-25T01:33:42Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-25/help-your-parents-over-the-holidays-by-fixing-their-tv-settings.png": {
+      "buffer_due_at_utc": "2026-12-25T01:53:15.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2dc7fc6a8dfd2bf79549dd",
+      "caption_file": "output/2026-12-25/help-your-parents-over-the-holidays-by-fixing-their-tv-settings.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-25T01:53:15.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2dc7fc6a8dfd2bf79549dd",
+          "published_at_utc": "2026-12-25T01:33:48Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/help-your-parents-over-the-holidays-by-fixing-their-tv-settings.png",
+      "metadata_file": "output/2026-12-25/help-your-parents-over-the-holidays-by-fixing-their-tv-settings.json",
+      "published_at_utc": "2026-12-25T01:33:48Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-25/maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-with-ai-t.png": {
       "buffer_due_at_utc": "2026-12-24T21:44:37.000Z",
       "buffer_mode": "customScheduled",
