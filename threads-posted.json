@@ -127486,12 +127486,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-25/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-sa.png": {
-      "buffer_due_at_utc": "2026-12-25T16:47:02.000Z",
+      "buffer_due_at_utc": "2026-12-25T16:49:02.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2e90b120526577bb65901b",
+      "buffer_post_id": "6b2e90b66a8dfd2bf7d49cae",
       "caption_file": "output/2026-12-25/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-sa.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-25T16:49:02.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2e90b66a8dfd2bf7d49cae",
+          "published_at_utc": "2026-12-25T15:50:14Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-25T16:47:02.000Z",
           "buffer_mode": "customScheduled",
@@ -127501,7 +127507,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-sa.png",
       "metadata_file": "output/2026-12-25/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-sa.json",
-      "published_at_utc": "2026-12-25T15:50:09Z",
+      "published_at_utc": "2026-12-25T15:50:14Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-25/rabbit-r1-gets-a-rebirth-with-os3-software-overhaul.png": {
