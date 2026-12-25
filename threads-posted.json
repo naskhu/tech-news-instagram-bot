@@ -127335,6 +127335,25 @@
       "published_at_utc": "2026-12-24T21:23:14Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-25/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher.png": {
+      "buffer_due_at_utc": "2026-12-25T08:44:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2e24033b7750b7ea776056",
+      "caption_file": "output/2026-12-25/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-25T08:44:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2e24033b7750b7ea776056",
+          "published_at_utc": "2026-12-25T08:06:27Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-25/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher.png",
+      "metadata_file": "output/2026-12-25/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher.json",
+      "published_at_utc": "2026-12-25T08:06:27Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-25/new-york-city-might-crack-down-on-ai-slop-apartment-listings.png": {
       "buffer_due_at_utc": "2026-12-25T02:33:05.000Z",
       "buffer_mode": "customScheduled",
