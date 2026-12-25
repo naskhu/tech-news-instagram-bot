@@ -127559,6 +127559,25 @@
       "metadata_file": "output/2026-12-25/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-.json",
       "published_at_utc": "2026-12-24T21:23:36Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-26/for-people-who-do-engage-it-s-meaningful.png": {
+      "buffer_due_at_utc": "2026-12-25T21:07:44.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2edaf43b7750b7eab51ca8",
+      "caption_file": "output/2026-12-26/for-people-who-do-engage-it-s-meaningful.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-25T21:07:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2edaf43b7750b7eab51ca8",
+          "published_at_utc": "2026-12-25T21:07:00Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/for-people-who-do-engage-it-s-meaningful.png",
+      "metadata_file": "output/2026-12-26/for-people-who-do-engage-it-s-meaningful.json",
+      "published_at_utc": "2026-12-25T21:07:00Z",
+      "publisher": "buffer_threads"
     }
   }
 }
