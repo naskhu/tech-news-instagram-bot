@@ -127760,6 +127760,25 @@
       "published_at_utc": "2026-12-26T01:19:38Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-26/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-don-.png": {
+      "buffer_due_at_utc": "2026-12-26T08:02:26.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2f6b9f1190b2fe84ebe82b",
+      "caption_file": "output/2026-12-26/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-don-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-26T08:02:26.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2f6b9f1190b2fe84ebe82b",
+          "published_at_utc": "2026-12-26T07:24:15Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-don-.png",
+      "metadata_file": "output/2026-12-26/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-don-.json",
+      "published_at_utc": "2026-12-26T07:24:15Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-26/volkswagen-is-the-canary-in-china-s-automotive-coal-mine.png": {
       "buffer_due_at_utc": "2026-12-25T22:06:29.000Z",
       "buffer_mode": "customScheduled",
