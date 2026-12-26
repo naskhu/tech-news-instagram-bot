@@ -127961,12 +127961,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-27/christmas-is-over-time-to-read-about-the-antichrist.png": {
-      "buffer_due_at_utc": "2026-12-26T22:39:33.000Z",
+      "buffer_due_at_utc": "2026-12-26T22:41:33.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b3041f83c62c36970d2fb0a",
+      "buffer_post_id": "6b3041fee8ca6160c7fe2427",
       "caption_file": "output/2026-12-27/christmas-is-over-time-to-read-about-the-antichrist.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-26T22:41:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b3041fee8ca6160c7fe2427",
+          "published_at_utc": "2026-12-26T22:38:54Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-26T22:39:33.000Z",
           "buffer_mode": "customScheduled",
@@ -127976,7 +127982,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/christmas-is-over-time-to-read-about-the-antichrist.png",
       "metadata_file": "output/2026-12-27/christmas-is-over-time-to-read-about-the-antichrist.json",
-      "published_at_utc": "2026-12-26T22:38:48Z",
+      "published_at_utc": "2026-12-26T22:38:54Z",
       "publisher": "buffer_threads"
     }
   }
