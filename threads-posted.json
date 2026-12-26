@@ -128036,12 +128036,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-27/the-make-or-break-year-for-foldables.png": {
-      "buffer_due_at_utc": "2026-12-26T23:36:18.000Z",
+      "buffer_due_at_utc": "2026-12-26T23:38:18.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b30421aeecc05c0d3b3cf28",
+      "buffer_post_id": "6b30421f3b7750b7ea31a6ba",
       "caption_file": "output/2026-12-27/the-make-or-break-year-for-foldables.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-26T23:38:18.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30421f3b7750b7ea31a6ba",
+          "published_at_utc": "2026-12-26T22:39:27Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-26T23:36:18.000Z",
           "buffer_mode": "customScheduled",
@@ -128051,7 +128057,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/the-make-or-break-year-for-foldables.png",
       "metadata_file": "output/2026-12-27/the-make-or-break-year-for-foldables.json",
-      "published_at_utc": "2026-12-26T22:39:22Z",
+      "published_at_utc": "2026-12-26T22:39:27Z",
       "publisher": "buffer_threads"
     }
   }
