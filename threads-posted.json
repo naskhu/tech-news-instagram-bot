@@ -127635,6 +127635,25 @@
       "published_at_utc": "2026-12-26T01:19:26Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-26/europe-finally-builds-world-class-evs-but-will-americans-pay-the-price.png": {
+      "buffer_due_at_utc": "2026-12-26T14:21:58.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2fcd5a6a8dfd2bf73f7108",
+      "caption_file": "output/2026-12-26/europe-finally-builds-world-class-evs-but-will-americans-pay-the-price.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-26T14:21:58.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2fcd5a6a8dfd2bf73f7108",
+          "published_at_utc": "2026-12-26T14:21:14Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/europe-finally-builds-world-class-evs-but-will-americans-pay-the-price.png",
+      "metadata_file": "output/2026-12-26/europe-finally-builds-world-class-evs-but-will-americans-pay-the-price.json",
+      "published_at_utc": "2026-12-26T14:21:14Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-26/folding-phones-finally-broke-through-in-2026.png": {
       "buffer_due_at_utc": "2026-12-26T07:45:31.000Z",
       "buffer_mode": "customScheduled",
