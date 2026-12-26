@@ -127686,12 +127686,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-26/it-s-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-.png": {
-      "buffer_due_at_utc": "2026-12-26T01:57:44.000Z",
+      "buffer_due_at_utc": "2026-12-26T01:59:44.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2f1624b240e18b87bce153",
+      "buffer_post_id": "6b2f162a6a8dfd2bf702fa22",
       "caption_file": "output/2026-12-26/it-s-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-26T01:59:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2f162a6a8dfd2bf702fa22",
+          "published_at_utc": "2026-12-26T01:19:38Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-26T01:57:44.000Z",
           "buffer_mode": "customScheduled",
@@ -127701,7 +127707,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/it-s-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-.png",
       "metadata_file": "output/2026-12-26/it-s-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-.json",
-      "published_at_utc": "2026-12-26T01:19:32Z",
+      "published_at_utc": "2026-12-26T01:19:38Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-26/volkswagen-is-the-canary-in-china-s-automotive-coal-mine.png": {
