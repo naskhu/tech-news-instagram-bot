@@ -127585,6 +127585,25 @@
       "published_at_utc": "2026-12-26T01:19:15Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-26/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro.png": {
+      "buffer_due_at_utc": "2026-12-26T07:24:36.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2f6b886a8dfd2bf71c9fbc",
+      "caption_file": "output/2026-12-26/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-26T07:24:36.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2f6b886a8dfd2bf71c9fbc",
+          "published_at_utc": "2026-12-26T07:23:52Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro.png",
+      "metadata_file": "output/2026-12-26/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro.json",
+      "published_at_utc": "2026-12-26T07:23:52Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-26/a-look-back-at-the-european-unicorns-of-2026-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-26T01:40:49.000Z",
       "buffer_mode": "customScheduled",
