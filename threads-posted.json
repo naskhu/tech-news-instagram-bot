@@ -127786,12 +127786,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-26/this-280-projector-s-saving-grace-is-roku-s-friendly-os.png": {
-      "buffer_due_at_utc": "2026-12-26T08:21:21.000Z",
+      "buffer_due_at_utc": "2026-12-26T08:23:21.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b2f6baa2b0a87107426c611",
+      "buffer_post_id": "6b2f6bb01190b2fe84ebf498",
       "caption_file": "output/2026-12-26/this-280-projector-s-saving-grace-is-roku-s-friendly-os.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-26T08:23:21.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2f6bb01190b2fe84ebf498",
+          "published_at_utc": "2026-12-26T07:24:32Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-26T08:21:21.000Z",
           "buffer_mode": "customScheduled",
@@ -127801,7 +127807,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/this-280-projector-s-saving-grace-is-roku-s-friendly-os.png",
       "metadata_file": "output/2026-12-26/this-280-projector-s-saving-grace-is-roku-s-friendly-os.json",
-      "published_at_utc": "2026-12-26T07:24:26Z",
+      "published_at_utc": "2026-12-26T07:24:32Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-26/volkswagen-is-the-canary-in-china-s-automotive-coal-mine.png": {
