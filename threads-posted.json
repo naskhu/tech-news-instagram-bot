@@ -128034,6 +128034,25 @@
       "metadata_file": "output/2026-12-27/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engi.json",
       "published_at_utc": "2026-12-26T22:39:16Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-27/the-make-or-break-year-for-foldables.png": {
+      "buffer_due_at_utc": "2026-12-26T23:36:18.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b30421aeecc05c0d3b3cf28",
+      "caption_file": "output/2026-12-27/the-make-or-break-year-for-foldables.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-26T23:36:18.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30421aeecc05c0d3b3cf28",
+          "published_at_utc": "2026-12-26T22:39:22Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/the-make-or-break-year-for-foldables.png",
+      "metadata_file": "output/2026-12-27/the-make-or-break-year-for-foldables.json",
+      "published_at_utc": "2026-12-26T22:39:22Z",
+      "publisher": "buffer_threads"
     }
   }
 }
