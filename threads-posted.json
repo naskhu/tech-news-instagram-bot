@@ -127734,6 +127734,25 @@
       "metadata_file": "output/2026-12-26/volkswagen-is-the-canary-in-china-s-automotive-coal-mine.json",
       "published_at_utc": "2026-12-25T21:07:41Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-26/your-fitness-tracker-could-help-you-do-less.png": {
+      "buffer_due_at_utc": "2026-12-26T02:16:39.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b2f16309150bd720a7a88c2",
+      "caption_file": "output/2026-12-26/your-fitness-tracker-could-help-you-do-less.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-26T02:16:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b2f16309150bd720a7a88c2",
+          "published_at_utc": "2026-12-26T01:19:44Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-26/your-fitness-tracker-could-help-you-do-less.png",
+      "metadata_file": "output/2026-12-26/your-fitness-tracker-could-help-you-do-less.json",
+      "published_at_utc": "2026-12-26T01:19:44Z",
+      "publisher": "buffer_threads"
     }
   }
 }
