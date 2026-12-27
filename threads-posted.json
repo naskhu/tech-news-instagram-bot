@@ -128359,6 +128359,25 @@
       "metadata_file": "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.json",
       "published_at_utc": "2026-12-27T01:57:48Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.png": {
+      "buffer_due_at_utc": "2026-12-27T20:03:18.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b316edabecfa982019bda5a",
+      "caption_file": "output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T20:03:18.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b316edabecfa982019bda5a",
+          "published_at_utc": "2026-12-27T20:02:34Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.png",
+      "metadata_file": "output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.json",
+      "published_at_utc": "2026-12-27T20:02:34Z",
+      "publisher": "buffer_threads"
     }
   }
 }
