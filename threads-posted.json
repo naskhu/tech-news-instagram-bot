@@ -128386,12 +128386,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png": {
-      "buffer_due_at_utc": "2026-12-27T20:22:13.000Z",
+      "buffer_due_at_utc": "2026-12-27T20:24:13.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b316ee6099bea9d032dbdaf",
+      "buffer_post_id": "6b316eecff2c8162da86a013",
       "caption_file": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-27T20:24:13.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b316eecff2c8162da86a013",
+          "published_at_utc": "2026-12-27T20:02:52Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-27T20:22:13.000Z",
           "buffer_mode": "customScheduled",
@@ -128401,7 +128407,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png",
       "metadata_file": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.json",
-      "published_at_utc": "2026-12-27T20:02:46Z",
+      "published_at_utc": "2026-12-27T20:02:52Z",
       "publisher": "buffer_threads"
     }
   }
