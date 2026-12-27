@@ -128136,12 +128136,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.png": {
-      "buffer_due_at_utc": "2026-12-27T02:54:35.000Z",
+      "buffer_due_at_utc": "2026-12-27T02:56:35.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b307097eecc05c0d3c3de8e",
+      "buffer_post_id": "6b30709c3b7750b7ea41791c",
       "caption_file": "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-27T02:56:35.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30709c3b7750b7ea41791c",
+          "published_at_utc": "2026-12-27T01:57:48Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-27T02:54:35.000Z",
           "buffer_mode": "customScheduled",
@@ -128151,7 +128157,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.png",
       "metadata_file": "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.json",
-      "published_at_utc": "2026-12-27T01:57:43Z",
+      "published_at_utc": "2026-12-27T01:57:48Z",
       "publisher": "buffer_threads"
     }
   }
