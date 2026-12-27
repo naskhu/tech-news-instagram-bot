@@ -128510,6 +128510,25 @@
       "published_at_utc": "2026-12-27T23:38:35Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-28/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-tai.png": {
+      "buffer_due_at_utc": "2026-12-28T00:35:32.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b31a18131208f43e1bfeb1f",
+      "caption_file": "output/2026-12-28/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-tai.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-28T00:35:32.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b31a18131208f43e1bfeb1f",
+          "published_at_utc": "2026-12-27T23:38:41Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-tai.png",
+      "metadata_file": "output/2026-12-28/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-tai.json",
+      "published_at_utc": "2026-12-27T23:38:41Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-28/vodafone-says-cyberattack-affected-limited-information-about-some-cust.png": {
       "buffer_due_at_utc": "2026-12-27T21:02:03.000Z",
       "buffer_mode": "customScheduled",
