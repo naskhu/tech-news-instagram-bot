@@ -128085,6 +128085,25 @@
       "published_at_utc": "2026-12-26T22:39:16Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-27/prediction-markets-are-ruining-reality-tv.png": {
+      "buffer_due_at_utc": "2026-12-27T08:26:09.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b30c71208ffecf39ed4ffee",
+      "caption_file": "output/2026-12-27/prediction-markets-are-ruining-reality-tv.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T08:26:09.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30c71208ffecf39ed4ffee",
+          "published_at_utc": "2026-12-27T08:06:42Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/prediction-markets-are-ruining-reality-tv.png",
+      "metadata_file": "output/2026-12-27/prediction-markets-are-ruining-reality-tv.json",
+      "published_at_utc": "2026-12-27T08:06:42Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-27/the-deportation-machine-grinds-on.png": {
       "buffer_due_at_utc": "2026-12-27T02:18:45.000Z",
       "buffer_mode": "customScheduled",
