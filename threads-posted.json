@@ -128134,6 +128134,25 @@
       "metadata_file": "output/2026-12-27/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock.json",
       "published_at_utc": "2026-12-27T01:57:36Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.png": {
+      "buffer_due_at_utc": "2026-12-27T02:54:35.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b307097eecc05c0d3c3de8e",
+      "caption_file": "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T02:54:35.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b307097eecc05c0d3c3de8e",
+          "published_at_utc": "2026-12-27T01:57:43Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.png",
+      "metadata_file": "output/2026-12-27/uuna-tek-iauto-real-pen-handwriting-machine-review.json",
+      "published_at_utc": "2026-12-27T01:57:43Z",
+      "publisher": "buffer_threads"
     }
   }
 }
