@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-27T01:53:56.613733+00:00",
+  "run_utc": "2026-12-27T08:02:55.763903+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-26T01:53:56.613878+00:00",
-  "eligible_story_count": 138,
+  "cutoff_utc": "2026-12-26T08:02:55.764049+00:00",
+  "eligible_story_count": 131,
   "sources": [
     {
       "source": "TechCrunch",
@@ -55,8 +55,8 @@
       "rss_candidates": 10,
       "page_links": 30,
       "page_articles": 29,
-      "eligible_new": 2,
-      "already_processed": 14,
+      "eligible_new": 0,
+      "already_processed": 16,
       "older_than_window": 17,
       "metadata_errors": {
         "missing_title": 1
@@ -145,8 +145,8 @@
       "already_processed": 0,
       "older_than_window": 32,
       "metadata_errors": {
-        "missing_title": 9,
-        "no_article_metadata": 1
+        "no_article_metadata": 1,
+        "missing_title": 9
       }
     },
     {
@@ -252,7 +252,7 @@
       "page_articles": 40,
       "eligible_new": 1,
       "already_processed": 2,
-      "older_than_window": 114,
+      "older_than_window": 116,
       "metadata_errors": {}
     },
     {
@@ -284,9 +284,9 @@
       "rss_candidates": 20,
       "page_links": 0,
       "page_articles": 0,
-      "eligible_new": 10,
+      "eligible_new": 8,
       "already_processed": 0,
-      "older_than_window": 10,
+      "older_than_window": 12,
       "metadata_errors": {}
     },
     {
@@ -390,9 +390,9 @@
       "rss_candidates": 100,
       "page_links": 50,
       "page_articles": 45,
-      "eligible_new": 34,
+      "eligible_new": 31,
       "already_processed": 0,
-      "older_than_window": 65,
+      "older_than_window": 68,
       "metadata_errors": {
         "missing_title": 1,
         "no_article_metadata": 4
@@ -424,16 +424,16 @@
         {
           "url": "https://www.pcmag.com/news",
           "status": 200,
-          "links": 22,
+          "links": 21,
           "error": ""
         }
       ],
       "rss_candidates": 0,
-      "page_links": 22,
-      "page_articles": 22,
+      "page_links": 21,
+      "page_articles": 21,
       "eligible_new": 4,
       "already_processed": 0,
-      "older_than_window": 18,
+      "older_than_window": 17,
       "metadata_errors": {}
     },
     {
@@ -459,8 +459,8 @@
       "rss_candidates": 50,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 8,
-      "already_processed": 3,
+      "eligible_new": 6,
+      "already_processed": 5,
       "older_than_window": 44,
       "metadata_errors": {}
     },
@@ -498,12 +498,12 @@
           "error": ""
         }
       ],
-      "rss_candidates": 39,
+      "rss_candidates": 42,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 13,
+      "eligible_new": 16,
       "already_processed": 4,
-      "older_than_window": 39,
+      "older_than_window": 37,
       "metadata_errors": {}
     },
     {
@@ -605,9 +605,9 @@
       "rss_candidates": 97,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 6,
+      "eligible_new": 7,
       "already_processed": 0,
-      "older_than_window": 104,
+      "older_than_window": 103,
       "metadata_errors": {}
     },
     {
@@ -626,22 +626,22 @@
         {
           "url": "https://9to5google.com/",
           "status": 200,
-          "links": 26,
+          "links": 27,
           "error": ""
         },
         {
           "url": "https://9to5google.com/guides/news/",
           "status": 200,
-          "links": 14,
+          "links": 13,
           "error": ""
         }
       ],
       "rss_candidates": 95,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 2,
-      "already_processed": 1,
-      "older_than_window": 109,
+      "eligible_new": 3,
+      "already_processed": 2,
+      "older_than_window": 106,
       "metadata_errors": {}
     },
     {
@@ -703,7 +703,7 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 21,
+      "eligible_new": 20,
       "already_processed": 0,
       "older_than_window": 24,
       "metadata_errors": {}
