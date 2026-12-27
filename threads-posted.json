@@ -128409,6 +128409,25 @@
       "metadata_file": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.json",
       "published_at_utc": "2026-12-27T20:02:52Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-28/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-sta.png": {
+      "buffer_due_at_utc": "2026-12-27T20:41:08.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b316ef3463a1e367889015e",
+      "caption_file": "output/2026-12-28/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-sta.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T20:41:08.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b316ef3463a1e367889015e",
+          "published_at_utc": "2026-12-27T20:02:59Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-sta.png",
+      "metadata_file": "output/2026-12-28/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-sta.json",
+      "published_at_utc": "2026-12-27T20:02:59Z",
+      "publisher": "buffer_threads"
     }
   }
 }
