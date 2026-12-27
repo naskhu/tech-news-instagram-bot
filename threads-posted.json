@@ -128384,6 +128384,25 @@
       "metadata_file": "output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.json",
       "published_at_utc": "2026-12-27T20:02:40Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png": {
+      "buffer_due_at_utc": "2026-12-27T20:22:13.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b316ee6099bea9d032dbdaf",
+      "caption_file": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T20:22:13.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b316ee6099bea9d032dbdaf",
+          "published_at_utc": "2026-12-27T20:02:46Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png",
+      "metadata_file": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.json",
+      "published_at_utc": "2026-12-27T20:02:46Z",
+      "publisher": "buffer_threads"
     }
   }
 }
