@@ -128010,6 +128010,25 @@
       "published_at_utc": "2026-12-27T01:57:12Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-27/google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyon.png": {
+      "buffer_due_at_utc": "2026-12-27T08:07:14.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b30c70637f76de5f0d40a9b",
+      "caption_file": "output/2026-12-27/google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyon.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T08:07:14.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30c70637f76de5f0d40a9b",
+          "published_at_utc": "2026-12-27T08:06:30Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyon.png",
+      "metadata_file": "output/2026-12-27/google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyon.json",
+      "published_at_utc": "2026-12-27T08:06:30Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-27/it-s-a-tough-time-for-influencers-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-26T23:00:28.000Z",
       "buffer_mode": "customScheduled",
