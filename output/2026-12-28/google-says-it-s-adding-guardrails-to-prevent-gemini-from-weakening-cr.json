@@ -1,0 +1,23 @@
+{
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography | TechCrunch",
+  "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "published_utc": "2026-12-27T19:32:22+00:00",
+  "output_day": "2026-12-28",
+  "date_source": "meta",
+  "generated_utc": "2026-12-27T20:00:48.202727+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 2,
+  "theme_accent_rgb": [
+    16,
+    185,
+    110
+  ],
+  "image": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png",
+  "caption": "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.txt"
+}
