@@ -128110,6 +128110,25 @@
       "published_at_utc": "2026-12-27T08:06:47Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-27/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-chang.png": {
+      "buffer_due_at_utc": "2026-12-27T08:45:04.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b30c71deecc05c0d3dee274",
+      "caption_file": "output/2026-12-27/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-chang.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T08:45:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30c71deecc05c0d3dee274",
+          "published_at_utc": "2026-12-27T08:06:54Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-chang.png",
+      "metadata_file": "output/2026-12-27/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-chang.json",
+      "published_at_utc": "2026-12-27T08:06:54Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-27/the-deportation-machine-grinds-on.png": {
       "buffer_due_at_utc": "2026-12-27T02:18:45.000Z",
       "buffer_mode": "customScheduled",
