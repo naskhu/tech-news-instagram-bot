@@ -128260,6 +128260,25 @@
       "published_at_utc": "2026-12-27T01:57:24Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-27/the-latest-yoto-mini-is-my-kid-s-favorite-and-only-gadget.png": {
+      "buffer_due_at_utc": "2026-12-27T16:26:14.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b312ed0099bea9d0312bcec",
+      "caption_file": "output/2026-12-27/the-latest-yoto-mini-is-my-kid-s-favorite-and-only-gadget.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T16:26:14.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b312ed0099bea9d0312bcec",
+          "published_at_utc": "2026-12-27T15:29:20Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/the-latest-yoto-mini-is-my-kid-s-favorite-and-only-gadget.png",
+      "metadata_file": "output/2026-12-27/the-latest-yoto-mini-is-my-kid-s-favorite-and-only-gadget.json",
+      "published_at_utc": "2026-12-27T15:29:20Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-27/the-make-or-break-year-for-foldables.png": {
       "buffer_due_at_utc": "2026-12-26T23:38:18.000Z",
       "buffer_mode": "customScheduled",
