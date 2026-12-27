@@ -128485,6 +128485,25 @@
       "published_at_utc": "2026-12-27T20:03:06Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-28/tired-of-doomscrolling-try-these-apps-instead-techcrunch.png": {
+      "buffer_due_at_utc": "2026-12-28T00:16:37.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b31a175da623337d2598342",
+      "caption_file": "output/2026-12-28/tired-of-doomscrolling-try-these-apps-instead-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-28T00:16:37.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b31a175da623337d2598342",
+          "published_at_utc": "2026-12-27T23:38:29Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/tired-of-doomscrolling-try-these-apps-instead-techcrunch.png",
+      "metadata_file": "output/2026-12-28/tired-of-doomscrolling-try-these-apps-instead-techcrunch.json",
+      "published_at_utc": "2026-12-27T23:38:29Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-28/vodafone-says-cyberattack-affected-limited-information-about-some-cust.png": {
       "buffer_due_at_utc": "2026-12-27T21:02:03.000Z",
       "buffer_mode": "customScheduled",
