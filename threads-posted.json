@@ -128411,12 +128411,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/elizabeth-holmes-has-a-new-legal-team-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-27T23:57:42.000Z",
+      "buffer_due_at_utc": "2026-12-27T23:59:42.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b31a168da623337d2597ffb",
+      "buffer_post_id": "6b31a16e65381f754b6cce39",
       "caption_file": "output/2026-12-28/elizabeth-holmes-has-a-new-legal-team-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-27T23:59:42.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b31a16e65381f754b6cce39",
+          "published_at_utc": "2026-12-27T23:38:23Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-27T23:57:42.000Z",
           "buffer_mode": "customScheduled",
@@ -128426,7 +128432,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/elizabeth-holmes-has-a-new-legal-team-techcrunch.png",
       "metadata_file": "output/2026-12-28/elizabeth-holmes-has-a-new-legal-team-techcrunch.json",
-      "published_at_utc": "2026-12-27T23:38:17Z",
+      "published_at_utc": "2026-12-27T23:38:23Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr.png": {
