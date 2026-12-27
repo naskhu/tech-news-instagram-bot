@@ -128360,6 +128360,25 @@
       "published_at_utc": "2026-12-27T01:57:48Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-28/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try.png": {
+      "buffer_due_at_utc": "2026-12-27T23:38:47.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b31a15c31208f43e1bfe8fe",
+      "caption_file": "output/2026-12-28/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T23:38:47.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b31a15c31208f43e1bfe8fe",
+          "published_at_utc": "2026-12-27T23:38:04Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try.png",
+      "metadata_file": "output/2026-12-28/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try.json",
+      "published_at_utc": "2026-12-27T23:38:04Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-28/asia-pacific-ends-2026-on-high-cyber-alert-techcrunch.png": {
       "buffer_due_at_utc": "2026-12-27T20:05:18.000Z",
       "buffer_mode": "customScheduled",
