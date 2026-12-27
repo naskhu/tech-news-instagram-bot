@@ -128109,6 +128109,25 @@
       "metadata_file": "output/2026-12-27/the-make-or-break-year-for-foldables.json",
       "published_at_utc": "2026-12-26T22:39:27Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-27/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock.png": {
+      "buffer_due_at_utc": "2026-12-27T02:35:40.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b30708aeecc05c0d3c3dba2",
+      "caption_file": "output/2026-12-27/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-27T02:35:40.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b30708aeecc05c0d3c3dba2",
+          "published_at_utc": "2026-12-27T01:57:30Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-27/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock.png",
+      "metadata_file": "output/2026-12-27/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock.json",
+      "published_at_utc": "2026-12-27T01:57:30Z",
+      "publisher": "buffer_threads"
     }
   }
 }
