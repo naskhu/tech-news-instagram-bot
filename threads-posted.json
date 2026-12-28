@@ -128734,6 +128734,25 @@
       "metadata_file": "output/2026-12-29/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-y.json",
       "published_at_utc": "2026-12-28T21:46:18Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.png": {
+      "buffer_due_at_utc": "2026-12-28T22:43:17.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b32d8b1342c77b881583340",
+      "caption_file": "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-28T22:43:17.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b32d8b1342c77b881583340",
+          "published_at_utc": "2026-12-28T21:46:25Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.png",
+      "metadata_file": "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.json",
+      "published_at_utc": "2026-12-28T21:46:25Z",
+      "publisher": "buffer_threads"
     }
   }
 }
