@@ -128736,12 +128736,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.png": {
-      "buffer_due_at_utc": "2026-12-28T22:43:17.000Z",
+      "buffer_due_at_utc": "2026-12-28T22:45:17.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b32d8b1342c77b881583340",
+      "buffer_post_id": "6b32d8b6bea32627000a08fd",
       "caption_file": "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-28T22:45:17.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b32d8b6bea32627000a08fd",
+          "published_at_utc": "2026-12-28T21:46:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-28T22:43:17.000Z",
           "buffer_mode": "customScheduled",
@@ -128751,7 +128757,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.png",
       "metadata_file": "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.json",
-      "published_at_utc": "2026-12-28T21:46:25Z",
+      "published_at_utc": "2026-12-28T21:46:31Z",
       "publisher": "buffer_threads"
     }
   }
