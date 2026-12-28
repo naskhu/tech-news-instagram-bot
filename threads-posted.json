@@ -128361,12 +128361,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/2026-the-year-of-tech-price-hikes.png": {
-      "buffer_due_at_utc": "2026-12-28T11:45:45.000Z",
+      "buffer_due_at_utc": "2026-12-28T11:47:45.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b324bbd0ccd8b28dfb3f894",
+      "buffer_post_id": "6b324bc4b98ff4fe264d9760",
       "caption_file": "output/2026-12-28/2026-the-year-of-tech-price-hikes.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-28T11:47:45.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b324bc4b98ff4fe264d9760",
+          "published_at_utc": "2026-12-28T11:45:08Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-28T11:45:45.000Z",
           "buffer_mode": "customScheduled",
@@ -128376,7 +128382,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/2026-the-year-of-tech-price-hikes.png",
       "metadata_file": "output/2026-12-28/2026-the-year-of-tech-price-hikes.json",
-      "published_at_utc": "2026-12-28T11:45:01Z",
+      "published_at_utc": "2026-12-28T11:45:08Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try.png": {
