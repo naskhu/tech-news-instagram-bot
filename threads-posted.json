@@ -128661,12 +128661,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-28T21:46:32.000Z",
+      "buffer_due_at_utc": "2026-12-28T21:48:32.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b32d88cb3ada339868cad91",
+      "buffer_post_id": "6b32d893308dc3a0c64b8523",
       "caption_file": "output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-28T21:48:32.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b32d893308dc3a0c64b8523",
+          "published_at_utc": "2026-12-28T21:45:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-28T21:46:32.000Z",
           "buffer_mode": "customScheduled",
@@ -128676,7 +128682,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.png",
       "metadata_file": "output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.json",
-      "published_at_utc": "2026-12-28T21:45:49Z",
+      "published_at_utc": "2026-12-28T21:45:55Z",
       "publisher": "buffer_threads"
     }
   }
