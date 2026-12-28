@@ -128485,6 +128485,25 @@
       "published_at_utc": "2026-12-27T20:02:52Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-28/if-you-re-worried-your-tv-is-spying-on-you-get-it-off-your-network.png": {
+      "buffer_due_at_utc": "2026-12-28T12:04:40.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b324bcbb98ff4fe264d9afc",
+      "caption_file": "output/2026-12-28/if-you-re-worried-your-tv-is-spying-on-you-get-it-off-your-network.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-28T12:04:40.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b324bcbb98ff4fe264d9afc",
+          "published_at_utc": "2026-12-28T11:45:15Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/if-you-re-worried-your-tv-is-spying-on-you-get-it-off-your-network.png",
+      "metadata_file": "output/2026-12-28/if-you-re-worried-your-tv-is-spying-on-you-get-it-off-your-network.json",
+      "published_at_utc": "2026-12-28T11:45:15Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-28/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-sta.png": {
       "buffer_due_at_utc": "2026-12-27T20:43:08.000Z",
       "buffer_mode": "customScheduled",
