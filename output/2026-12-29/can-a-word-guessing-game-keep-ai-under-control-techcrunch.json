@@ -1,0 +1,23 @@
+{
+  "title": "Can a word-guessing game keep AI under control? | TechCrunch",
+  "summary": "At a log-perplexity of roughly 0.91 on OpenAI’s test, the model had gotten good enough at working through problems step by step that researchers decided to train models specifically to do it — work that helped lead to reasoning models like o1.",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+  "published_utc": "2026-12-28T21:27:00+00:00",
+  "output_day": "2026-12-29",
+  "date_source": "meta",
+  "generated_utc": "2026-12-28T21:42:47.716051+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 2,
+  "theme_accent_rgb": [
+    16,
+    185,
+    110
+  ],
+  "image": "output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.png",
+  "caption": "output/2026-12-29/can-a-word-guessing-game-keep-ai-under-control-techcrunch.txt"
+}
