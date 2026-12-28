@@ -128610,6 +128610,25 @@
       "published_at_utc": "2026-12-27T23:38:47Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.png": {
+      "buffer_due_at_utc": "2026-12-28T12:42:30.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b324be32947d6042058d74d",
+      "caption_file": "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-28T12:42:30.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b324be32947d6042058d74d",
+          "published_at_utc": "2026-12-28T11:45:39Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.png",
+      "metadata_file": "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.json",
+      "published_at_utc": "2026-12-28T11:45:39Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-28/vodafone-says-cyberattack-affected-limited-information-about-some-cust.png": {
       "buffer_due_at_utc": "2026-12-27T21:02:03.000Z",
       "buffer_mode": "customScheduled",
