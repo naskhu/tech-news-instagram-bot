@@ -128611,12 +128611,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.png": {
-      "buffer_due_at_utc": "2026-12-28T12:42:30.000Z",
+      "buffer_due_at_utc": "2026-12-28T12:44:30.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b324be32947d6042058d74d",
+      "buffer_post_id": "6b324be908f19e7bb3f38eee",
       "caption_file": "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-28T12:44:30.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b324be908f19e7bb3f38eee",
+          "published_at_utc": "2026-12-28T11:45:45Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-28T12:42:30.000Z",
           "buffer_mode": "customScheduled",
@@ -128626,7 +128632,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.png",
       "metadata_file": "output/2026-12-28/trump-will-destroy-anything-getting-in-the-way-of-his-border-wall.json",
-      "published_at_utc": "2026-12-28T11:45:39Z",
+      "published_at_utc": "2026-12-28T11:45:45Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-28/vodafone-says-cyberattack-affected-limited-information-about-some-cust.png": {
