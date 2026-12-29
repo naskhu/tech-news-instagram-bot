@@ -128984,6 +128984,25 @@
       "metadata_file": "output/2026-12-30/nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots-techcr.json",
       "published_at_utc": "2026-12-29T20:33:14Z",
       "publisher": "buffer_threads"
+    },
+    "output/2026-12-30/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-mor.png": {
+      "buffer_due_at_utc": "2026-12-29T20:52:47.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b341910929979eff76db9cd",
+      "caption_file": "output/2026-12-30/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-mor.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-29T20:52:47.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b341910929979eff76db9cd",
+          "published_at_utc": "2026-12-29T20:33:20Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-mor.png",
+      "metadata_file": "output/2026-12-30/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-mor.json",
+      "published_at_utc": "2026-12-29T20:33:20Z",
+      "publisher": "buffer_threads"
     }
   }
 }
