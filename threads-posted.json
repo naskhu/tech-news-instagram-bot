@@ -128910,6 +128910,25 @@
       "published_at_utc": "2026-12-29T12:43:38Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-29/ultrahuman-s-ring-air-loses-blood-oxygen-tracking.png": {
+      "buffer_due_at_utc": "2026-12-29T13:40:36.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b33ab00ee76f8b08ef01422",
+      "caption_file": "output/2026-12-29/ultrahuman-s-ring-air-loses-blood-oxygen-tracking.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-29T13:40:36.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b33ab00ee76f8b08ef01422",
+          "published_at_utc": "2026-12-29T12:43:44Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-29/ultrahuman-s-ring-air-loses-blood-oxygen-tracking.png",
+      "metadata_file": "output/2026-12-29/ultrahuman-s-ring-air-loses-blood-oxygen-tracking.json",
+      "published_at_utc": "2026-12-29T12:43:44Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-29/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-techc.png": {
       "buffer_due_at_utc": "2026-12-28T22:45:17.000Z",
       "buffer_mode": "customScheduled",
