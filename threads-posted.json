@@ -129036,12 +129036,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-c.png": {
-      "buffer_due_at_utc": "2026-12-29T21:30:37.000Z",
+      "buffer_due_at_utc": "2026-12-29T21:32:37.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b3419282a68e87cc6831028",
+      "buffer_post_id": "6b34192e83506ddadde9d895",
       "caption_file": "output/2026-12-30/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-c.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-29T21:32:37.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b34192e83506ddadde9d895",
+          "published_at_utc": "2026-12-29T20:33:50Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-29T21:30:37.000Z",
           "buffer_mode": "customScheduled",
@@ -129051,7 +129057,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-c.png",
       "metadata_file": "output/2026-12-30/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-c.json",
-      "published_at_utc": "2026-12-29T20:33:44Z",
+      "published_at_utc": "2026-12-29T20:33:50Z",
       "publisher": "buffer_threads"
     }
   }
