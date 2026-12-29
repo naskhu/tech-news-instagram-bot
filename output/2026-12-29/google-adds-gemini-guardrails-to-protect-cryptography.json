@@ -1,0 +1,23 @@
+{
+  "title": "Google adds Gemini guardrails to protect cryptography.",
+  "summary": "Cybersecurity experts have been pushing for an accelerated transition to post-quantum encryption amid growing concerns around AI models breaking current cryptographic standards , and now Google trying to stop Gemini from contributing to the problem.",
+  "source": "The Verge",
+  "url": "https://theverge.com/tech/1063177/google-adds-gemini-guardrails-to-protect-cryptography",
+  "published_utc": "2026-12-29T12:36:22+00:00",
+  "output_day": "2026-12-29",
+  "date_source": "meta",
+  "generated_utc": "2026-12-29T12:41:18.355977+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 11,
+  "theme_accent_rgb": [
+    226,
+    42,
+    166
+  ],
+  "image": "output/2026-12-29/google-adds-gemini-guardrails-to-protect-cryptography.png",
+  "caption": "output/2026-12-29/google-adds-gemini-guardrails-to-protect-cryptography.txt"
+}
