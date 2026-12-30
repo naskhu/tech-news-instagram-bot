@@ -129136,12 +129136,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/trump-probably-can-t-sell-access-to-his-truth-social-posts.png": {
-      "buffer_due_at_utc": "2026-12-30T09:17:59.000Z",
+      "buffer_due_at_utc": "2026-12-30T09:19:59.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b34c355131484acae6853ff",
+      "buffer_post_id": "6b34c35b83506ddadd2b8715",
       "caption_file": "output/2026-12-30/trump-probably-can-t-sell-access-to-his-truth-social-posts.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T09:19:59.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b34c35b83506ddadd2b8715",
+          "published_at_utc": "2026-12-30T08:39:55Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T09:17:59.000Z",
           "buffer_mode": "customScheduled",
@@ -129151,7 +129157,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/trump-probably-can-t-sell-access-to-his-truth-social-posts.png",
       "metadata_file": "output/2026-12-30/trump-probably-can-t-sell-access-to-his-truth-social-posts.json",
-      "published_at_utc": "2026-12-30T08:39:50Z",
+      "published_at_utc": "2026-12-30T08:39:55Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-techcrunch.png": {
