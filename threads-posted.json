@@ -129085,6 +129085,25 @@
       "published_at_utc": "2026-12-29T20:33:14Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-30/snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-sa.png": {
+      "buffer_due_at_utc": "2026-12-30T16:53:29.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b35327a1ce30ac4b7fdb1de",
+      "caption_file": "output/2026-12-30/snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-sa.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-30T16:53:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b35327a1ce30ac4b7fdb1de",
+          "published_at_utc": "2026-12-30T16:34:02Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-sa.png",
+      "metadata_file": "output/2026-12-30/snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-sa.json",
+      "published_at_utc": "2026-12-30T16:34:02Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-30/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-mor.png": {
       "buffer_due_at_utc": "2026-12-29T20:54:47.000Z",
       "buffer_mode": "customScheduled",
