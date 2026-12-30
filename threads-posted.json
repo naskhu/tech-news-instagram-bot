@@ -129160,6 +129160,25 @@
       "published_at_utc": "2026-12-30T01:38:52Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup.png": {
+      "buffer_due_at_utc": "2026-12-30T17:12:24.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b353287efeef029ca246500",
+      "caption_file": "output/2026-12-30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2026-12-30T17:12:24.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b353287efeef029ca246500",
+          "published_at_utc": "2026-12-30T16:34:15Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup.png",
+      "metadata_file": "output/2026-12-30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup.json",
+      "published_at_utc": "2026-12-30T16:34:15Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-30/the-31-top-enterprise-human-resources-and-recruiting-startups-from-dis.png": {
       "buffer_due_at_utc": "2026-12-30T09:01:04.000Z",
       "buffer_mode": "customScheduled",
