@@ -128986,12 +128986,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-30T16:34:34.000Z",
+      "buffer_due_at_utc": "2026-12-30T16:36:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b35326e2d966fc1e3b47ec1",
+      "buffer_post_id": "6b3532746fcef7f14c0ef921",
       "caption_file": "output/2026-12-30/how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T16:36:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b3532746fcef7f14c0ef921",
+          "published_at_utc": "2026-12-30T16:33:56Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T16:34:34.000Z",
           "buffer_mode": "customScheduled",
@@ -129001,7 +129007,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-techcrunch.png",
       "metadata_file": "output/2026-12-30/how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-techcrunch.json",
-      "published_at_utc": "2026-12-30T16:33:50Z",
+      "published_at_utc": "2026-12-30T16:33:56Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-.png": {
