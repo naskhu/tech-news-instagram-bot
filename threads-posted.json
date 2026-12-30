@@ -129111,12 +129111,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/the-31-top-enterprise-human-resources-and-recruiting-startups-from-dis.png": {
-      "buffer_due_at_utc": "2026-12-30T08:59:04.000Z",
+      "buffer_due_at_utc": "2026-12-30T09:01:04.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b34c349816c717eb78cafd2",
+      "buffer_post_id": "6b34c34f57756705bfad7fc5",
       "caption_file": "output/2026-12-30/the-31-top-enterprise-human-resources-and-recruiting-startups-from-dis.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T09:01:04.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b34c34f57756705bfad7fc5",
+          "published_at_utc": "2026-12-30T08:39:43Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T08:59:04.000Z",
           "buffer_mode": "customScheduled",
@@ -129126,7 +129132,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/the-31-top-enterprise-human-resources-and-recruiting-startups-from-dis.png",
       "metadata_file": "output/2026-12-30/the-31-top-enterprise-human-resources-and-recruiting-startups-from-dis.json",
-      "published_at_utc": "2026-12-30T08:39:38Z",
+      "published_at_utc": "2026-12-30T08:39:43Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-techcrunch.png": {
