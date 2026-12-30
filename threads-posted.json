@@ -128961,12 +128961,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027-techcrunch.png": {
-      "buffer_due_at_utc": "2026-12-30T01:39:06.000Z",
+      "buffer_due_at_utc": "2026-12-30T01:41:06.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b34608eee76f8b08e3e4b76",
+      "buffer_post_id": "6b34609483506ddadd073938",
       "caption_file": "output/2026-12-30/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T01:41:06.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b34609483506ddadd073938",
+          "published_at_utc": "2026-12-30T01:38:28Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T01:39:06.000Z",
           "buffer_mode": "customScheduled",
@@ -128976,7 +128982,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027-techcrunch.png",
       "metadata_file": "output/2026-12-30/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027-techcrunch.json",
-      "published_at_utc": "2026-12-30T01:38:22Z",
+      "published_at_utc": "2026-12-30T01:38:28Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots-techcr.png": {
