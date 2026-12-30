@@ -129011,12 +129011,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai-society-w.png": {
-      "buffer_due_at_utc": "2026-12-30T08:40:09.000Z",
+      "buffer_due_at_utc": "2026-12-30T08:42:09.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b34c33d131484acae684fea",
+      "buffer_post_id": "6b34c343f825697b22ac2e04",
       "caption_file": "output/2026-12-30/meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai-society-w.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T08:42:09.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b34c343f825697b22ac2e04",
+          "published_at_utc": "2026-12-30T08:39:31Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T08:40:09.000Z",
           "buffer_mode": "customScheduled",
@@ -129026,7 +129032,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai-society-w.png",
       "metadata_file": "output/2026-12-30/meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai-society-w.json",
-      "published_at_utc": "2026-12-30T08:39:25Z",
+      "published_at_utc": "2026-12-30T08:39:31Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots-techcr.png": {
