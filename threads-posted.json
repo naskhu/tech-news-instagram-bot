@@ -129061,12 +129061,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-batt.png": {
-      "buffer_due_at_utc": "2026-12-30T02:16:56.000Z",
+      "buffer_due_at_utc": "2026-12-30T02:18:56.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b3460a6131484acae4570b5",
+      "buffer_post_id": "6b3460ac83506ddadd073c9f",
       "caption_file": "output/2026-12-30/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-batt.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T02:18:56.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b3460ac83506ddadd073c9f",
+          "published_at_utc": "2026-12-30T01:38:52Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T02:16:56.000Z",
           "buffer_mode": "customScheduled",
@@ -129076,7 +129082,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-batt.png",
       "metadata_file": "output/2026-12-30/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-batt.json",
-      "published_at_utc": "2026-12-30T01:38:46Z",
+      "published_at_utc": "2026-12-30T01:38:52Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/why-nuclear-startups-are-supersizing-their-small-modular-reactors-tech.png": {
