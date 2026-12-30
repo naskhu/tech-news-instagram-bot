@@ -128986,12 +128986,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-.png": {
-      "buffer_due_at_utc": "2026-12-30T01:58:01.000Z",
+      "buffer_due_at_utc": "2026-12-30T02:00:01.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b34609a816c717eb768a89a",
+      "buffer_post_id": "6b3460a057756705bf895f44",
       "caption_file": "output/2026-12-30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-30T02:00:01.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b3460a057756705bf895f44",
+          "published_at_utc": "2026-12-30T01:38:40Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-30T01:58:01.000Z",
           "buffer_mode": "customScheduled",
@@ -129001,7 +129007,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-.png",
       "metadata_file": "output/2026-12-30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-.json",
-      "published_at_utc": "2026-12-30T01:38:34Z",
+      "published_at_utc": "2026-12-30T01:38:40Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-30/nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots-techcr.png": {
