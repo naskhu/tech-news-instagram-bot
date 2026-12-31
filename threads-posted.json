@@ -129511,12 +129511,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death.png": {
-      "buffer_due_at_utc": "2026-12-31T03:43:29.000Z",
+      "buffer_due_at_utc": "2026-12-31T03:45:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b35c670bb0f54f22da4a024",
+      "buffer_post_id": "6b35c676bb0f54f22da4a348",
       "caption_file": "output/2026-12-31/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T03:45:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b35c676bb0f54f22da4a348",
+          "published_at_utc": "2026-12-31T03:05:26Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T03:43:29.000Z",
           "buffer_mode": "customScheduled",
@@ -129526,7 +129532,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death.png",
       "metadata_file": "output/2026-12-31/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death.json",
-      "published_at_utc": "2026-12-31T03:05:20Z",
+      "published_at_utc": "2026-12-31T03:05:26Z",
       "publisher": "buffer_threads"
     }
   }
