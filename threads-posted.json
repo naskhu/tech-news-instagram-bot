@@ -129486,12 +129486,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/shark-s-led-face-masks-are-under-investigation-for-burn-risks.png": {
-      "buffer_due_at_utc": "2026-12-31T11:29:35.000Z",
+      "buffer_due_at_utc": "2026-12-31T11:31:35.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b3638131ce30ac4b76d004f",
+      "buffer_post_id": "6b36381e0ddb17bb3e60973e",
       "caption_file": "output/2026-12-31/shark-s-led-face-masks-are-under-investigation-for-burn-risks.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T11:31:35.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36381e0ddb17bb3e60973e",
+          "published_at_utc": "2026-12-31T11:10:22Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T11:29:35.000Z",
           "buffer_mode": "customScheduled",
@@ -129501,7 +129507,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/shark-s-led-face-masks-are-under-investigation-for-burn-risks.png",
       "metadata_file": "output/2026-12-31/shark-s-led-face-masks-are-under-investigation-for-burn-risks.json",
-      "published_at_utc": "2026-12-31T11:10:11Z",
+      "published_at_utc": "2026-12-31T11:10:22Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png": {
