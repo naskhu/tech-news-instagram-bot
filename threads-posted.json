@@ -129461,12 +129461,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png": {
-      "buffer_due_at_utc": "2026-12-31T03:24:34.000Z",
+      "buffer_due_at_utc": "2026-12-31T03:26:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b35c664066df54c82d8d884",
+      "buffer_post_id": "6b35c66a5871fb99d5a4585a",
       "caption_file": "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T03:26:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b35c66a5871fb99d5a4585a",
+          "published_at_utc": "2026-12-31T03:05:14Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T03:24:34.000Z",
           "buffer_mode": "customScheduled",
@@ -129476,7 +129482,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png",
       "metadata_file": "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.json",
-      "published_at_utc": "2026-12-31T03:05:09Z",
+      "published_at_utc": "2026-12-31T03:05:14Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-worst-hacks-breaches-and-cyberattacks-of-2026-techcrunch.png": {
