@@ -129653,10 +129653,15 @@
     },
     "output/2026-12-31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-fa.png": {
       "buffer_mode": "shareNow",
-      "buffer_post_id": "6b36a5722d966fc1e358753d",
+      "buffer_post_id": "6b36a57fbb0f54f22d07d615",
       "caption_file": "output/2026-12-31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-fa.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b36a57fbb0f54f22d07d615",
+          "published_at_utc": "2026-12-31T18:57:12Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_mode": "shareNow",
           "buffer_post_id": "6b36a5722d966fc1e358753d",
@@ -129665,7 +129670,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-fa.png",
       "metadata_file": "output/2026-12-31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-fa.json",
-      "published_at_utc": "2026-12-31T18:56:58Z",
+      "published_at_utc": "2026-12-31T18:57:12Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-worst-hacks-breaches-and-cyberattacks-of-2026-techcrunch.png": {
