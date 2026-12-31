@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-31T03:01:56.451265+00:00",
+  "run_utc": "2026-12-31T11:07:31.905437+00:00",
   "freshness_hours": 24,
-  "cutoff_utc": "2026-12-30T03:01:56.451369+00:00",
-  "eligible_story_count": 187,
+  "cutoff_utc": "2026-12-30T11:07:31.905561+00:00",
+  "eligible_story_count": 184,
   "sources": [
     {
       "source": "TechCrunch",
@@ -55,8 +55,8 @@
       "rss_candidates": 10,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 12,
-      "already_processed": 7,
+      "eligible_new": 7,
+      "already_processed": 12,
       "older_than_window": 11,
       "metadata_errors": {}
     },
@@ -111,9 +111,9 @@
       "rss_candidates": 10,
       "page_links": 30,
       "page_articles": 30,
-      "eligible_new": 3,
+      "eligible_new": 1,
       "already_processed": 0,
-      "older_than_window": 32,
+      "older_than_window": 34,
       "metadata_errors": {}
     },
     {
@@ -143,8 +143,8 @@
       "already_processed": 0,
       "older_than_window": 31,
       "metadata_errors": {
-        "missing_title": 9,
-        "no_article_metadata": 1
+        "no_article_metadata": 1,
+        "missing_title": 9
       }
     },
     {
@@ -206,9 +206,9 @@
       "rss_candidates": 20,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 11,
+      "eligible_new": 12,
       "already_processed": 1,
-      "older_than_window": 32,
+      "older_than_window": 31,
       "metadata_errors": {}
     },
     {
@@ -244,7 +244,7 @@
       "page_articles": 40,
       "eligible_new": 11,
       "already_processed": 3,
-      "older_than_window": 106,
+      "older_than_window": 107,
       "metadata_errors": {}
     },
     {
@@ -369,20 +369,20 @@
         {
           "url": "https://www.techradar.com/news",
           "status": 200,
-          "links": 17,
+          "links": 21,
           "error": ""
         },
         {
           "url": "https://www.techradar.com/",
           "status": 200,
-          "links": 33,
+          "links": 29,
           "error": ""
         }
       ],
       "rss_candidates": 100,
       "page_links": 50,
       "page_articles": 45,
-      "eligible_new": 43,
+      "eligible_new": 46,
       "already_processed": 0,
       "older_than_window": 48,
       "metadata_errors": {
@@ -493,7 +493,7 @@
       "rss_candidates": 30,
       "page_links": 40,
       "page_articles": 40,
-      "eligible_new": 14,
+      "eligible_new": 15,
       "already_processed": 4,
       "older_than_window": 32,
       "metadata_errors": {}
@@ -554,18 +554,18 @@
         {
           "url": "https://www.bleepingcomputer.com/news/",
           "status": 200,
-          "links": 24,
+          "links": 22,
           "error": ""
         }
       ],
       "rss_candidates": 15,
-      "page_links": 24,
+      "page_links": 22,
       "page_articles": 6,
-      "eligible_new": 8,
+      "eligible_new": 7,
       "already_processed": 0,
-      "older_than_window": 9,
+      "older_than_window": 8,
       "metadata_errors": {
-        "http_429": 18
+        "http_429": 16
       }
     },
     {
