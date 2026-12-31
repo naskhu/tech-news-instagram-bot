@@ -129411,12 +129411,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.png": {
-      "buffer_due_at_utc": "2026-12-31T03:05:39.000Z",
+      "buffer_due_at_utc": "2026-12-31T03:07:39.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b35c657066df54c82d8d307",
+      "buffer_post_id": "6b35c65dbb0f54f22da48feb",
       "caption_file": "output/2026-12-31/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T03:07:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b35c65dbb0f54f22da48feb",
+          "published_at_utc": "2026-12-31T03:05:01Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T03:05:39.000Z",
           "buffer_mode": "customScheduled",
@@ -129426,7 +129432,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.png",
       "metadata_file": "output/2026-12-31/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.json",
-      "published_at_utc": "2026-12-31T03:04:55Z",
+      "published_at_utc": "2026-12-31T03:05:01Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/is-kalshi-stacked-against-the-little-guy-techcrunch.png": {
