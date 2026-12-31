@@ -129536,12 +129536,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/t-mobile-opened-its-satellite-service-to-customers-affected-by-winter-.png": {
-      "buffer_due_at_utc": "2026-12-31T12:07:25.000Z",
+      "buffer_due_at_utc": "2026-12-31T12:09:25.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b363830066df54c8205d70d",
+      "buffer_post_id": "6b363836bb0f54f22dd19003",
       "caption_file": "output/2026-12-31/t-mobile-opened-its-satellite-service-to-customers-affected-by-winter-.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T12:09:25.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b363836bb0f54f22dd19003",
+          "published_at_utc": "2026-12-31T11:10:46Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T12:07:25.000Z",
           "buffer_mode": "customScheduled",
@@ -129551,7 +129557,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/t-mobile-opened-its-satellite-service-to-customers-affected-by-winter-.png",
       "metadata_file": "output/2026-12-31/t-mobile-opened-its-satellite-service-to-customers-affected-by-winter-.json",
-      "published_at_utc": "2026-12-31T11:10:40Z",
+      "published_at_utc": "2026-12-31T11:10:46Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png": {
