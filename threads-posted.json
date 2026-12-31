@@ -129461,12 +129461,18 @@
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-han.png": {
-      "buffer_due_at_utc": "2026-12-31T11:10:40.000Z",
+      "buffer_due_at_utc": "2026-12-31T11:12:40.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b3638045871fb99d5d07d0a",
+      "buffer_post_id": "6b36380b1ce30ac4b76cfeaf",
       "caption_file": "output/2026-12-31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-han.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2026-12-31T11:12:40.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36380b1ce30ac4b76cfeaf",
+          "published_at_utc": "2026-12-31T11:10:04Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2026-12-31T11:10:40.000Z",
           "buffer_mode": "customScheduled",
@@ -129476,7 +129482,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-han.png",
       "metadata_file": "output/2026-12-31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-han.json",
-      "published_at_utc": "2026-12-31T11:09:56Z",
+      "published_at_utc": "2026-12-31T11:10:04Z",
       "publisher": "buffer_threads"
     },
     "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png": {
