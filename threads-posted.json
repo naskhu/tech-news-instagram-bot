@@ -129604,6 +129604,23 @@
       "published_at_utc": "2026-12-31T11:10:46Z",
       "publisher": "buffer_threads"
     },
+    "output/2026-12-31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-m.png": {
+      "buffer_mode": "shareNow",
+      "buffer_post_id": "6b36a5531ce30ac4b7a19573",
+      "caption_file": "output/2026-12-31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-m.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_mode": "shareNow",
+          "buffer_post_id": "6b36a5531ce30ac4b7a19573",
+          "published_at_utc": "2026-12-31T18:56:28Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2026-12-31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-m.png",
+      "metadata_file": "output/2026-12-31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-m.json",
+      "published_at_utc": "2026-12-31T18:56:28Z",
+      "publisher": "buffer_threads"
+    },
     "output/2026-12-31/the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet.png": {
       "buffer_due_at_utc": "2026-12-31T03:26:34.000Z",
       "buffer_mode": "customScheduled",
