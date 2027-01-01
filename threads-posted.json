@@ -129924,12 +129924,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.png": {
-      "buffer_due_at_utc": "2027-01-01T06:38:29.000Z",
+      "buffer_due_at_utc": "2027-01-01T06:40:29.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b373c901ce30ac4b7dc3ebc",
+      "buffer_post_id": "6b373c955871fb99d5401154",
       "caption_file": "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T06:40:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c955871fb99d5401154",
+          "published_at_utc": "2027-01-01T05:41:41Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T06:38:29.000Z",
           "buffer_mode": "customScheduled",
@@ -129939,7 +129945,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.png",
       "metadata_file": "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.json",
-      "published_at_utc": "2027-01-01T05:41:36Z",
+      "published_at_utc": "2027-01-01T05:41:41Z",
       "publisher": "buffer_threads"
     }
   }
