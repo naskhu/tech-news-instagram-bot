@@ -129847,6 +129847,25 @@
       "metadata_file": "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.json",
       "published_at_utc": "2027-01-01T00:02:41Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.png": {
+      "buffer_due_at_utc": "2027-01-01T05:41:44.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b373c6c5871fb99d5400812",
+      "caption_file": "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T05:41:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c6c5871fb99d5400812",
+          "published_at_utc": "2027-01-01T05:41:00Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.png",
+      "metadata_file": "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.json",
+      "published_at_utc": "2027-01-01T05:41:00Z",
+      "publisher": "buffer_threads"
     }
   }
 }
