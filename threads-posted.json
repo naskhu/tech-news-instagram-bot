@@ -130124,12 +130124,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.png": {
-      "buffer_due_at_utc": "2027-01-01T22:07:38.000Z",
+      "buffer_due_at_utc": "2027-01-01T22:09:38.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b381654392b2fb2d3e98293",
+      "buffer_post_id": "6b38165a4ded4d9c91287524",
       "caption_file": "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T22:09:38.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38165a4ded4d9c91287524",
+          "published_at_utc": "2027-01-01T21:10:50Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T22:07:38.000Z",
           "buffer_mode": "customScheduled",
@@ -130139,7 +130145,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.png",
       "metadata_file": "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.json",
-      "published_at_utc": "2027-01-01T21:10:44Z",
+      "published_at_utc": "2027-01-01T21:10:50Z",
       "publisher": "buffer_threads"
     }
   }
