@@ -129873,6 +129873,25 @@
       "published_at_utc": "2027-01-01T00:02:30Z",
       "publisher": "buffer_threads"
     },
+    "output/2027-01-01/strange-prehistoric-squid-was-the-chunkiest-of-its-kind.png": {
+      "buffer_due_at_utc": "2027-01-01T14:39:00.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b37b1a95491fab3502acc1f",
+      "caption_file": "output/2027-01-01/strange-prehistoric-squid-was-the-chunkiest-of-its-kind.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T14:39:00.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b37b1a95491fab3502acc1f",
+          "published_at_utc": "2027-01-01T14:01:14Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/strange-prehistoric-squid-was-the-chunkiest-of-its-kind.png",
+      "metadata_file": "output/2027-01-01/strange-prehistoric-squid-was-the-chunkiest-of-its-kind.json",
+      "published_at_utc": "2027-01-01T14:01:14Z",
+      "publisher": "buffer_threads"
+    },
     "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.png": {
       "buffer_due_at_utc": "2027-01-01T01:01:28.000Z",
       "buffer_mode": "customScheduled",
