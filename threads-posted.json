@@ -129874,12 +129874,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/the-final-star-wars-ahsoka-season-two-trailer-arrives-ahead-of-its-pre.png": {
-      "buffer_due_at_utc": "2027-01-01T06:00:39.000Z",
+      "buffer_due_at_utc": "2027-01-01T06:02:39.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b373c781ce30ac4b7dc3a65",
+      "buffer_post_id": "6b373c7e57624d7ef7937d1a",
       "caption_file": "output/2027-01-01/the-final-star-wars-ahsoka-season-two-trailer-arrives-ahead-of-its-pre.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T06:02:39.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c7e57624d7ef7937d1a",
+          "published_at_utc": "2027-01-01T05:41:18Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T06:00:39.000Z",
           "buffer_mode": "customScheduled",
@@ -129889,7 +129895,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/the-final-star-wars-ahsoka-season-two-trailer-arrives-ahead-of-its-pre.png",
       "metadata_file": "output/2027-01-01/the-final-star-wars-ahsoka-season-two-trailer-arrives-ahead-of-its-pre.json",
-      "published_at_utc": "2027-01-01T05:41:12Z",
+      "published_at_utc": "2027-01-01T05:41:18Z",
       "publisher": "buffer_threads"
     }
   }
