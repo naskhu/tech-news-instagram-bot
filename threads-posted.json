@@ -129824,12 +129824,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.png": {
-      "buffer_due_at_utc": "2027-01-01T00:59:28.000Z",
+      "buffer_due_at_utc": "2027-01-01T01:01:28.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b36ed1c57624d7ef776c975",
+      "buffer_post_id": "6b36ed211ce30ac4b7bf52d3",
       "caption_file": "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T01:01:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36ed211ce30ac4b7bf52d3",
+          "published_at_utc": "2027-01-01T00:02:41Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T00:59:28.000Z",
           "buffer_mode": "customScheduled",
@@ -129839,7 +129845,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.png",
       "metadata_file": "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.json",
-      "published_at_utc": "2027-01-01T00:02:36Z",
+      "published_at_utc": "2027-01-01T00:02:41Z",
       "publisher": "buffer_threads"
     }
   }
