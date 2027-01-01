@@ -129899,12 +129899,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.png": {
-      "buffer_due_at_utc": "2027-01-01T06:19:34.000Z",
+      "buffer_due_at_utc": "2027-01-01T06:21:34.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b373c84392b2fb2d387c2fa",
+      "buffer_post_id": "6b373c8a1ce30ac4b7dc3de4",
       "caption_file": "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T06:21:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c8a1ce30ac4b7dc3de4",
+          "published_at_utc": "2027-01-01T05:41:30Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T06:19:34.000Z",
           "buffer_mode": "customScheduled",
@@ -129914,7 +129920,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.png",
       "metadata_file": "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.json",
-      "published_at_utc": "2027-01-01T05:41:24Z",
+      "published_at_utc": "2027-01-01T05:41:30Z",
       "publisher": "buffer_threads"
     }
   }
