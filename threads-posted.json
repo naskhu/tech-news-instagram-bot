@@ -129922,6 +129922,25 @@
       "metadata_file": "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.json",
       "published_at_utc": "2027-01-01T05:41:30Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.png": {
+      "buffer_due_at_utc": "2027-01-01T06:38:29.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b373c901ce30ac4b7dc3ebc",
+      "caption_file": "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T06:38:29.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c901ce30ac4b7dc3ebc",
+          "published_at_utc": "2027-01-01T05:41:36Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.png",
+      "metadata_file": "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.json",
+      "published_at_utc": "2027-01-01T05:41:36Z",
+      "publisher": "buffer_threads"
     }
   }
 }
