@@ -130047,6 +130047,25 @@
       "metadata_file": "output/2027-01-01/what-to-expect-at-ces-2027.json",
       "published_at_utc": "2027-01-01T14:01:33Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png": {
+      "buffer_due_at_utc": "2027-01-01T21:10:53.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b3816317dc5efb27371e454",
+      "caption_file": "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T21:10:53.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b3816317dc5efb27371e454",
+          "published_at_utc": "2027-01-01T21:10:09Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png",
+      "metadata_file": "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.json",
+      "published_at_utc": "2027-01-01T21:10:09Z",
+      "publisher": "buffer_threads"
     }
   }
 }
