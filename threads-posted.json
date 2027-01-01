@@ -129822,6 +129822,25 @@
       "metadata_file": "output/2027-01-01/spacex-launched-grok-5-in-beta.json",
       "published_at_utc": "2027-01-01T00:02:30Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.png": {
+      "buffer_due_at_utc": "2027-01-01T00:59:28.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b36ed1c57624d7ef776c975",
+      "caption_file": "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T00:59:28.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36ed1c57624d7ef776c975",
+          "published_at_utc": "2027-01-01T00:02:36Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.png",
+      "metadata_file": "output/2027-01-01/tesla-showed-off-its-new-robots-playing-soccer.json",
+      "published_at_utc": "2027-01-01T00:02:36Z",
+      "publisher": "buffer_threads"
     }
   }
 }
