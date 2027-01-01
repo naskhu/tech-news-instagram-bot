@@ -130022,6 +130022,25 @@
       "metadata_file": "output/2027-01-01/what-made-california-storms-bad-enough-to-postpone-the-rose-parade.json",
       "published_at_utc": "2027-01-01T05:41:41Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/what-to-expect-at-ces-2027.png": {
+      "buffer_due_at_utc": "2027-01-01T14:57:55.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b37b1b77dc5efb2733fb46f",
+      "caption_file": "output/2027-01-01/what-to-expect-at-ces-2027.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T14:57:55.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b37b1b77dc5efb2733fb46f",
+          "published_at_utc": "2027-01-01T14:01:27Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/what-to-expect-at-ces-2027.png",
+      "metadata_file": "output/2027-01-01/what-to-expect-at-ces-2027.json",
+      "published_at_utc": "2027-01-01T14:01:27Z",
+      "publisher": "buffer_threads"
     }
   }
 }
