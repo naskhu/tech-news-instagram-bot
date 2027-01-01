@@ -129897,6 +129897,25 @@
       "metadata_file": "output/2027-01-01/the-final-star-wars-ahsoka-season-two-trailer-arrives-ahead-of-its-pre.json",
       "published_at_utc": "2027-01-01T05:41:18Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.png": {
+      "buffer_due_at_utc": "2027-01-01T06:19:34.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b373c84392b2fb2d387c2fa",
+      "caption_file": "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T06:19:34.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c84392b2fb2d387c2fa",
+          "published_at_utc": "2027-01-01T05:41:24Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.png",
+      "metadata_file": "output/2027-01-01/the-government-squeezes-in-one-more-startup-stake-before-2027-techcrun.json",
+      "published_at_utc": "2027-01-01T05:41:24Z",
+      "publisher": "buffer_threads"
     }
   }
 }
