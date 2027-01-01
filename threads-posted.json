@@ -129824,12 +129824,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/physical-ai-s-big-year-came-with-warning-signs-of-a-possible-slowdown.png": {
-      "buffer_due_at_utc": "2027-01-01T14:20:05.000Z",
+      "buffer_due_at_utc": "2027-01-01T14:22:05.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b37b193bb0f54f22d73d71e",
+      "buffer_post_id": "6b37b19e57624d7ef7c4311d",
       "caption_file": "output/2027-01-01/physical-ai-s-big-year-came-with-warning-signs-of-a-possible-slowdown.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T14:22:05.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b37b19e57624d7ef7c4311d",
+          "published_at_utc": "2027-01-01T14:01:03Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T14:20:05.000Z",
           "buffer_mode": "customScheduled",
@@ -129839,7 +129845,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/physical-ai-s-big-year-came-with-warning-signs-of-a-possible-slowdown.png",
       "metadata_file": "output/2027-01-01/physical-ai-s-big-year-came-with-warning-signs-of-a-possible-slowdown.json",
-      "published_at_utc": "2027-01-01T14:00:57Z",
+      "published_at_utc": "2027-01-01T14:01:03Z",
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/spacex-launched-grok-5-in-beta.png": {
