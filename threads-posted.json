@@ -129774,12 +129774,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.png": {
-      "buffer_due_at_utc": "2027-01-01T00:21:38.000Z",
+      "buffer_due_at_utc": "2027-01-01T00:23:38.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b36ed042d966fc1e37648a8",
+      "buffer_post_id": "6b36ed097dc5efb273f1a1d1",
       "caption_file": "output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T00:23:38.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36ed097dc5efb273f1a1d1",
+          "published_at_utc": "2027-01-01T00:02:18Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T00:21:38.000Z",
           "buffer_mode": "customScheduled",
@@ -129789,7 +129795,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.png",
       "metadata_file": "output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.json",
-      "published_at_utc": "2027-01-01T00:02:12Z",
+      "published_at_utc": "2027-01-01T00:02:18Z",
       "publisher": "buffer_threads"
     }
   }
