@@ -129774,12 +129774,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/meet-the-new-tech-laws-of-2027.png": {
-      "buffer_due_at_utc": "2027-01-01T14:01:10.000Z",
+      "buffer_due_at_utc": "2027-01-01T14:03:10.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b37b17d85d68a419c39084a",
+      "buffer_post_id": "6b37b1857dc5efb2733f8487",
       "caption_file": "output/2027-01-01/meet-the-new-tech-laws-of-2027.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T14:03:10.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b37b1857dc5efb2733f8487",
+          "published_at_utc": "2027-01-01T14:00:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T14:01:10.000Z",
           "buffer_mode": "customScheduled",
@@ -129789,7 +129795,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/meet-the-new-tech-laws-of-2027.png",
       "metadata_file": "output/2027-01-01/meet-the-new-tech-laws-of-2027.json",
-      "published_at_utc": "2027-01-01T14:00:30Z",
+      "published_at_utc": "2027-01-01T14:00:39Z",
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.png": {
