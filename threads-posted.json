@@ -130122,6 +130122,25 @@
       "metadata_file": "output/2027-01-02/speaking-of-adapting-frankenstein-guillermo-del-toro-s-oscar-winning-v.json",
       "published_at_utc": "2027-01-01T21:10:38Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.png": {
+      "buffer_due_at_utc": "2027-01-01T22:07:38.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b381654392b2fb2d3e98293",
+      "caption_file": "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T22:07:38.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b381654392b2fb2d3e98293",
+          "published_at_utc": "2027-01-01T21:10:44Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.png",
+      "metadata_file": "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.json",
+      "published_at_utc": "2027-01-01T21:10:44Z",
+      "publisher": "buffer_threads"
     }
   }
 }
