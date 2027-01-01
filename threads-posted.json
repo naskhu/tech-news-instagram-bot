@@ -130072,6 +130072,25 @@
       "metadata_file": "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.json",
       "published_at_utc": "2027-01-01T21:10:15Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-02/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-techcrunch.png": {
+      "buffer_due_at_utc": "2027-01-01T21:29:48.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b38163d5871fb99d5a1bd59",
+      "caption_file": "output/2027-01-02/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-techcrunch.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T21:29:48.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38163d5871fb99d5a1bd59",
+          "published_at_utc": "2027-01-01T21:10:21Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-techcrunch.png",
+      "metadata_file": "output/2027-01-02/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-techcrunch.json",
+      "published_at_utc": "2027-01-01T21:10:21Z",
+      "publisher": "buffer_threads"
     }
   }
 }
