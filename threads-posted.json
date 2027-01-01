@@ -129797,6 +129797,25 @@
       "metadata_file": "output/2027-01-01/nearly-190-new-unicorns-were-minted-in-2026-here-they-are-techcrunch.json",
       "published_at_utc": "2027-01-01T00:02:18Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-01/spacex-launched-grok-5-in-beta.png": {
+      "buffer_due_at_utc": "2027-01-01T00:40:33.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b36ed1057624d7ef776c2b5",
+      "caption_file": "output/2027-01-01/spacex-launched-grok-5-in-beta.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-01T00:40:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36ed1057624d7ef776c2b5",
+          "published_at_utc": "2027-01-01T00:02:24Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/spacex-launched-grok-5-in-beta.png",
+      "metadata_file": "output/2027-01-01/spacex-launched-grok-5-in-beta.json",
+      "published_at_utc": "2027-01-01T00:02:24Z",
+      "publisher": "buffer_threads"
     }
   }
 }
