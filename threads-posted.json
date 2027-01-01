@@ -129849,12 +129849,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.png": {
-      "buffer_due_at_utc": "2027-01-01T05:41:44.000Z",
+      "buffer_due_at_utc": "2027-01-01T05:43:44.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b373c6c5871fb99d5400812",
+      "buffer_post_id": "6b373c7257624d7ef79371f0",
       "caption_file": "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T05:43:44.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b373c7257624d7ef79371f0",
+          "published_at_utc": "2027-01-01T05:41:06Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T05:41:44.000Z",
           "buffer_mode": "customScheduled",
@@ -129864,7 +129870,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.png",
       "metadata_file": "output/2027-01-01/the-fcc-authorized-88-000-more-data-centers-in-space.json",
-      "published_at_utc": "2027-01-01T05:41:00Z",
+      "published_at_utc": "2027-01-01T05:41:06Z",
       "publisher": "buffer_threads"
     }
   }
