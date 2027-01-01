@@ -129799,12 +129799,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-01/spacex-launched-grok-5-in-beta.png": {
-      "buffer_due_at_utc": "2027-01-01T00:40:33.000Z",
+      "buffer_due_at_utc": "2027-01-01T00:42:33.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b36ed1057624d7ef776c2b5",
+      "buffer_post_id": "6b36ed155871fb99d523da52",
       "caption_file": "output/2027-01-01/spacex-launched-grok-5-in-beta.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-01T00:42:33.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b36ed155871fb99d523da52",
+          "published_at_utc": "2027-01-01T00:02:30Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-01T00:40:33.000Z",
           "buffer_mode": "customScheduled",
@@ -129814,7 +129820,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-01/spacex-launched-grok-5-in-beta.png",
       "metadata_file": "output/2027-01-01/spacex-launched-grok-5-in-beta.json",
-      "published_at_utc": "2027-01-01T00:02:24Z",
+      "published_at_utc": "2027-01-01T00:02:30Z",
       "publisher": "buffer_threads"
     }
   }
