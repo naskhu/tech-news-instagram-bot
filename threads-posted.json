@@ -130124,12 +130124,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/google-raises-pixel-11-prices-by-up-to-350.png": {
-      "buffer_due_at_utc": "2027-01-02T09:57:20.000Z",
+      "buffer_due_at_utc": "2027-01-02T09:59:20.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b38bcbe7dc5efb273b4b0ac",
+      "buffer_post_id": "6b38bcc65871fb99d5e46421",
       "caption_file": "output/2027-01-02/google-raises-pixel-11-prices-by-up-to-350.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-02T09:59:20.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38bcc65871fb99d5e46421",
+          "published_at_utc": "2027-01-02T09:00:54Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-02T09:57:20.000Z",
           "buffer_mode": "customScheduled",
@@ -130139,7 +130145,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/google-raises-pixel-11-prices-by-up-to-350.png",
       "metadata_file": "output/2027-01-02/google-raises-pixel-11-prices-by-up-to-350.json",
-      "published_at_utc": "2027-01-02T09:00:48Z",
+      "published_at_utc": "2027-01-02T09:00:54Z",
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png": {
