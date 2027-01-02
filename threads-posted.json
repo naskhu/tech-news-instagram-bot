@@ -130224,12 +130224,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/you-can-now-fix-your-old-asus-laptop-s-hackable-touchpad-instead-of-tr.png": {
-      "buffer_due_at_utc": "2027-01-02T03:01:49.000Z",
+      "buffer_due_at_utc": "2027-01-02T03:03:49.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b385b49392b2fb2d306b397",
+      "buffer_post_id": "6b385b4f7dc5efb2738eda08",
       "caption_file": "output/2027-01-02/you-can-now-fix-your-old-asus-laptop-s-hackable-touchpad-instead-of-tr.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-02T03:03:49.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b385b4f7dc5efb2738eda08",
+          "published_at_utc": "2027-01-02T02:05:04Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-02T03:01:49.000Z",
           "buffer_mode": "customScheduled",
@@ -130239,7 +130245,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/you-can-now-fix-your-old-asus-laptop-s-hackable-touchpad-instead-of-tr.png",
       "metadata_file": "output/2027-01-02/you-can-now-fix-your-old-asus-laptop-s-hackable-touchpad-instead-of-tr.json",
-      "published_at_utc": "2027-01-02T02:04:57Z",
+      "published_at_utc": "2027-01-02T02:05:04Z",
       "publisher": "buffer_threads"
     }
   }
