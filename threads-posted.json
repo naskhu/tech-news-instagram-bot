@@ -130049,12 +130049,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi.png": {
-      "buffer_due_at_utc": "2027-01-02T09:00:35.000Z",
+      "buffer_due_at_utc": "2027-01-02T09:02:35.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b38bc875491fab3509e2317",
+      "buffer_post_id": "6b38bc8d392b2fb2d32d150c",
       "caption_file": "output/2027-01-02/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-02T09:02:35.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38bc8d392b2fb2d32d150c",
+          "published_at_utc": "2027-01-02T08:59:57Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-02T09:00:35.000Z",
           "buffer_mode": "customScheduled",
@@ -130064,7 +130070,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi.png",
       "metadata_file": "output/2027-01-02/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi.json",
-      "published_at_utc": "2027-01-02T08:59:51Z",
+      "published_at_utc": "2027-01-02T08:59:57Z",
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png": {
