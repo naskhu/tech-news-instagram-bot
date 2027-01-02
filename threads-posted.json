@@ -130197,6 +130197,25 @@
       "metadata_file": "output/2027-01-02/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1.json",
       "published_at_utc": "2027-01-01T21:10:50Z",
       "publisher": "buffer_threads"
+    },
+    "output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.png": {
+      "buffer_due_at_utc": "2027-01-02T02:42:54.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b385b3d7dc5efb2738ed3ed",
+      "caption_file": "output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-02T02:42:54.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b385b3d7dc5efb2738ed3ed",
+          "published_at_utc": "2027-01-02T02:04:45Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.png",
+      "metadata_file": "output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.json",
+      "published_at_utc": "2027-01-02T02:04:45Z",
+      "publisher": "buffer_threads"
     }
   }
 }
