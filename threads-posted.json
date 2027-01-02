@@ -130073,6 +130073,25 @@
       "published_at_utc": "2027-01-02T08:59:57Z",
       "publisher": "buffer_threads"
     },
+    "output/2027-01-02/bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-.png": {
+      "buffer_due_at_utc": "2027-01-02T09:19:30.000Z",
+      "buffer_mode": "customScheduled",
+      "buffer_post_id": "6b38bc956f411e80c7f40328",
+      "caption_file": "output/2027-01-02/bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-.txt",
+      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channels": {
+        "6a64c576e2638b94d7d25d01": {
+          "buffer_due_at_utc": "2027-01-02T09:19:30.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38bc956f411e80c7f40328",
+          "published_at_utc": "2027-01-02T09:00:08Z"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-.png",
+      "metadata_file": "output/2027-01-02/bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-.json",
+      "published_at_utc": "2027-01-02T09:00:08Z",
+      "publisher": "buffer_threads"
+    },
     "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png": {
       "buffer_due_at_utc": "2027-01-01T21:12:53.000Z",
       "buffer_mode": "customScheduled",
