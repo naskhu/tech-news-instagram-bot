@@ -130099,12 +130099,18 @@
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles.png": {
-      "buffer_due_at_utc": "2027-01-02T09:38:25.000Z",
+      "buffer_due_at_utc": "2027-01-02T09:40:25.000Z",
       "buffer_mode": "customScheduled",
-      "buffer_post_id": "6b38bcad6f411e80c7f42f5c",
+      "buffer_post_id": "6b38bcb685d68a419caebd5a",
       "caption_file": "output/2027-01-02/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles.txt",
-      "channel_id": "6a64c576e2638b94d7d25d01",
+      "channel_id": "6a63a4c9e2638b94d7ca2b3f",
       "channels": {
+        "6a63a4c9e2638b94d7ca2b3f": {
+          "buffer_due_at_utc": "2027-01-02T09:40:25.000Z",
+          "buffer_mode": "customScheduled",
+          "buffer_post_id": "6b38bcb685d68a419caebd5a",
+          "published_at_utc": "2027-01-02T09:00:39Z"
+        },
         "6a64c576e2638b94d7d25d01": {
           "buffer_due_at_utc": "2027-01-02T09:38:25.000Z",
           "buffer_mode": "customScheduled",
@@ -130114,7 +130120,7 @@
       },
       "image_url": "https://raw.githubusercontent.com/naskhu/tech-news-instagram-bot/main/output/2027-01-02/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles.png",
       "metadata_file": "output/2027-01-02/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles.json",
-      "published_at_utc": "2027-01-02T09:00:29Z",
+      "published_at_utc": "2027-01-02T09:00:39Z",
       "publisher": "buffer_threads"
     },
     "output/2027-01-02/how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi.png": {
