@@ -1,0 +1,23 @@
+{
+  "title": "‘Who said you can’t plug an eGPU into an Apple Silicon Mac?’",
+  "summary": "YouTuber Jeff Geerling has released Windfall, a Claude-coded driver that lets you plug Nvidia and AMD desktop GPUs into Arm-based Macs. It’s not the first such driver , but this one isn’t just for LLMs.",
+  "source": "The Verge",
+  "url": "https://theverge.com/tech/1064147/jeff-geerling-windfall-egpu-gpu-driver-arm-mac",
+  "published_utc": "2027-01-01T22:27:02+00:00",
+  "output_day": "2027-01-02",
+  "date_source": "meta",
+  "generated_utc": "2027-01-02T02:01:51.220730+00:00",
+  "maximum_news_age_hours": 24,
+  "hero_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Sean_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+  "hero_image_used": true,
+  "fallback_image_used": false,
+  "current_run_download_only": true,
+  "image_candidates_checked": 12,
+  "theme_accent_rgb": [
+    226,
+    42,
+    166
+  ],
+  "image": "output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.png",
+  "caption": "output/2027-01-02/who-said-you-can-t-plug-an-egpu-into-an-apple-silicon-mac.txt"
+}
